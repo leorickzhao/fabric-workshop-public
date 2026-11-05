@@ -1,0 +1,4 @@
+agent-framework
+azure-identity
+python-dotenv
+httpx>=0.27,<1

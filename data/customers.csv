@@ -1,0 +1,2001 @@
+﻿customer_id,name,email,date_of_birth,gender,postcode,地区,joined_date,loyalty_tier,preferred_channel
+CUS-00001,赵妍,customer1@example.com,1979-01-25,Female,293605,广东省,2024-05-27,Silver,None
+CUS-00002,钱宁,customer2@example.com,1958-07-28,Non-binary,852593,北京市,2025-06-03,Silver,SMS
+CUS-00003,吴明,customer3@example.com,1950-11-11,Male,681579,上海市,2018-04-02,Bronze,None
+CUS-00004,郑欣,customer4@example.com,1994-05-02,Male,397488,湖北省,2023-11-01,Silver,SMS
+CUS-00005,赵欣,customer5@example.com,2011-10-21,Prefer not to say,368607,广东省,2023-05-19,Bronze,App
+CUS-00006,李琳,customer6@example.com,2009-05-04,Female,621465,四川省,2019-04-13,Bronze,None
+CUS-00007,杨晨,customer7@example.com,1976-10-31,Non-binary,356303,浙江省,2022-06-11,Bronze,SMS
+CUS-00008,李宁,customer8@example.com,1985-05-04,Prefer not to say,508514,广东省,2023-06-24,Bronze,SMS
+CUS-00009,周妍,customer9@example.com,1994-09-12,Prefer not to say,764765,湖北省,2018-11-20,Silver,SMS
+CUS-00010,林博,customer10@example.com,2013-05-17,Non-binary,353739,陕西省,2019-06-06,Silver,None
+CUS-00011,吴宇,customer11@example.com,1999-04-23,Non-binary,463744,北京市,2023-01-13,Silver,Email
+CUS-00012,林宇,customer12@example.com,2017-05-06,Prefer not to say,468477,四川省,2022-02-26,Gold,SMS
+CUS-00013,钱博,customer13@example.com,1965-12-21,Prefer not to say,635390,湖北省,2020-04-07,Silver,SMS
+CUS-00014,杨远,customer14@example.com,1971-09-21,Male,633998,北京市,2022-09-13,Bronze,None
+CUS-00015,周远,customer15@example.com,2012-10-07,Non-binary,585657,湖北省,2020-01-12,Bronze,Email
+CUS-00016,郑悦,customer16@example.com,1984-05-19,Prefer not to say,745338,广东省,2021-01-16,Silver,App
+CUS-00017,王宁,customer17@example.com,2009-05-26,Male,700529,广东省,2022-08-19,Gold,SMS
+CUS-00018,吴明,customer18@example.com,1989-12-13,Male,197426,浙江省,2024-01-06,Silver,SMS
+CUS-00019,孙琳,customer19@example.com,1951-09-03,Male,297240,四川省,2020-02-24,Platinum,Email
+CUS-00020,林悦,customer20@example.com,1971-08-22,Non-binary,251855,四川省,2019-01-01,Bronze,SMS
+CUS-00021,林晨,customer21@example.com,2007-05-01,Male,330000,四川省,2023-04-09,Silver,SMS
+CUS-00022,吴晴,customer22@example.com,2008-01-29,Male,320804,北京市,2019-10-28,Bronze,Email
+CUS-00023,周博,customer23@example.com,1971-01-31,Male,842214,四川省,2022-12-04,Silver,App
+CUS-00024,周远,customer24@example.com,2011-06-05,Non-binary,349926,广东省,2018-09-29,Silver,App
+CUS-00025,杨悦,customer25@example.com,1998-06-21,Non-binary,400687,山东省,2020-12-26,Silver,App
+CUS-00026,赵航,customer26@example.com,2014-08-24,Male,258709,上海市,2022-06-18,Gold,None
+CUS-00027,陈航,customer27@example.com,1988-11-27,Non-binary,518862,陕西省,2020-02-12,Bronze,SMS
+CUS-00028,李宇,customer28@example.com,1979-06-03,Non-binary,522993,陕西省,2020-07-18,Gold,None
+CUS-00029,赵悦,customer29@example.com,1997-05-02,Non-binary,311018,陕西省,2019-04-12,Bronze,SMS
+CUS-00030,王悦,customer30@example.com,2008-08-21,Male,174259,上海市,2022-08-01,Bronze,None
+CUS-00031,赵博,customer31@example.com,2013-10-01,Prefer not to say,276555,山东省,2019-06-13,Gold,App
+CUS-00032,李宁,customer32@example.com,1967-07-27,Non-binary,629170,广东省,2024-03-02,Platinum,App
+CUS-00033,刘明,customer33@example.com,1961-02-09,Prefer not to say,565514,山东省,2024-11-24,Silver,App
+CUS-00034,陈晴,customer34@example.com,1953-01-27,Female,386454,广东省,2025-02-18,Platinum,App
+CUS-00035,林欣,customer35@example.com,1969-08-13,Non-binary,134713,上海市,2019-10-30,Silver,None
+CUS-00036,王宁,customer36@example.com,1968-12-28,Non-binary,409978,广东省,2025-05-31,Bronze,Email
+CUS-00037,杨博,customer37@example.com,1978-08-17,Female,868553,北京市,2024-02-21,Bronze,None
+CUS-00038,吴远,customer38@example.com,1991-03-22,Male,700829,上海市,2022-10-02,Silver,App
+CUS-00039,杨悦,customer39@example.com,1984-04-21,Non-binary,245226,湖北省,2019-08-14,Bronze,SMS
+CUS-00040,钱宁,customer40@example.com,1996-01-12,Prefer not to say,644831,四川省,2018-04-06,Silver,None
+CUS-00041,钱悦,customer41@example.com,2009-05-16,Female,405743,四川省,2020-01-18,Bronze,App
+CUS-00042,李宇,customer42@example.com,1979-09-01,Non-binary,363543,四川省,2024-01-17,Bronze,Email
+CUS-00043,钱博,customer43@example.com,1993-12-03,Female,764385,山东省,2021-04-24,Silver,SMS
+CUS-00044,陈远,customer44@example.com,1979-04-30,Prefer not to say,691677,四川省,2022-01-25,Bronze,Email
+CUS-00045,吴明,customer45@example.com,1997-06-25,Male,533914,山东省,2024-10-10,Bronze,None
+CUS-00046,吴远,customer46@example.com,1971-12-14,Non-binary,186684,广东省,2020-01-22,Bronze,SMS
+CUS-00047,钱宇,customer47@example.com,1988-01-11,Male,778623,上海市,2019-05-23,Bronze,App
+CUS-00048,赵琳,customer48@example.com,1985-12-18,Non-binary,153436,广东省,2025-06-16,Gold,Email
+CUS-00049,林博,customer49@example.com,2011-01-27,Non-binary,644893,广东省,2022-01-23,Gold,SMS
+CUS-00050,钱晨,customer50@example.com,1965-07-02,Non-binary,203005,陕西省,2022-07-11,Platinum,SMS
+CUS-00051,吴博,customer51@example.com,1991-12-20,Male,173009,四川省,2019-07-26,Bronze,SMS
+CUS-00052,钱宁,customer52@example.com,1950-04-24,Male,356632,山东省,2023-02-18,Bronze,None
+CUS-00053,吴航,customer53@example.com,2013-11-09,Female,696492,湖北省,2021-07-27,Platinum,Email
+CUS-00054,吴宁,customer54@example.com,1954-01-21,Prefer not to say,742340,上海市,2020-01-03,Silver,App
+CUS-00055,李明,customer55@example.com,2002-09-26,Male,661520,北京市,2023-11-08,Bronze,None
+CUS-00056,杨琳,customer56@example.com,1969-04-21,Non-binary,478075,山东省,2025-04-26,Bronze,SMS
+CUS-00057,郑欣,customer57@example.com,1960-03-12,Prefer not to say,117528,浙江省,2020-07-01,Gold,SMS
+CUS-00058,林晴,customer58@example.com,1971-05-10,Non-binary,633476,山东省,2024-10-13,Silver,None
+CUS-00059,周妍,customer59@example.com,1996-04-14,Non-binary,376973,北京市,2023-01-21,Gold,SMS
+CUS-00060,郑晨,customer60@example.com,1990-03-19,Non-binary,732627,陕西省,2023-03-24,Silver,Email
+CUS-00061,吴宇,customer61@example.com,1974-11-23,Prefer not to say,491181,山东省,2020-04-01,Silver,App
+CUS-00062,吴宇,customer62@example.com,1986-09-06,Male,609051,广东省,2023-02-20,Bronze,Email
+CUS-00063,杨琳,customer63@example.com,1964-07-03,Female,312964,湖北省,2020-06-19,Bronze,Email
+CUS-00064,郑晴,customer64@example.com,2016-08-05,Non-binary,485802,湖北省,2018-04-02,Silver,None
+CUS-00065,孙宁,customer65@example.com,2005-04-22,Non-binary,212908,北京市,2019-11-08,Bronze,App
+CUS-00066,钱琳,customer66@example.com,2018-03-21,Non-binary,390663,北京市,2024-12-02,Bronze,App
+CUS-00067,陈宇,customer67@example.com,1985-04-09,Prefer not to say,378272,湖北省,2022-10-04,Bronze,Email
+CUS-00068,孙悦,customer68@example.com,1975-07-29,Male,387070,北京市,2022-10-01,Gold,App
+CUS-00069,陈博,customer69@example.com,1952-11-25,Prefer not to say,731390,山东省,2020-11-20,Gold,Email
+CUS-00070,周博,customer70@example.com,1966-05-18,Non-binary,662484,上海市,2022-01-09,Bronze,None
+CUS-00071,孙博,customer71@example.com,1981-12-29,Non-binary,151117,四川省,2021-04-09,Silver,App
+CUS-00072,林宇,customer72@example.com,1964-08-13,Male,845678,湖北省,2022-01-02,Bronze,None
+CUS-00073,王远,customer73@example.com,1992-05-16,Non-binary,558959,山东省,2023-05-30,Bronze,SMS
+CUS-00074,孙琳,customer74@example.com,1982-03-09,Prefer not to say,656865,四川省,2019-08-24,Silver,SMS
+CUS-00075,李航,customer75@example.com,2004-11-25,Prefer not to say,797057,北京市,2024-01-06,Bronze,None
+CUS-00076,刘欣,customer76@example.com,1987-01-05,Female,682777,广东省,2024-07-08,Bronze,SMS
+CUS-00077,杨明,customer77@example.com,1998-04-17,Non-binary,162325,湖北省,2020-05-31,Platinum,Email
+CUS-00078,刘远,customer78@example.com,1951-02-15,Prefer not to say,387618,湖北省,2021-11-16,Gold,App
+CUS-00079,王博,customer79@example.com,1981-12-12,Male,139973,湖北省,2020-10-13,Silver,SMS
+CUS-00080,刘琳,customer80@example.com,1959-12-17,Female,483361,四川省,2024-10-20,Bronze,App
+CUS-00081,陈航,customer81@example.com,1975-03-19,Male,485063,北京市,2019-08-30,Bronze,SMS
+CUS-00082,林琳,customer82@example.com,1993-10-16,Prefer not to say,512879,湖北省,2021-05-23,Gold,SMS
+CUS-00083,赵航,customer83@example.com,1992-07-05,Prefer not to say,736403,陕西省,2025-04-26,Silver,App
+CUS-00084,周航,customer84@example.com,1988-03-09,Non-binary,598885,广东省,2024-10-13,Bronze,Email
+CUS-00085,郑欣,customer85@example.com,1997-04-29,Prefer not to say,761047,广东省,2021-09-25,Bronze,SMS
+CUS-00086,吴远,customer86@example.com,1962-07-02,Female,181327,陕西省,2022-03-16,Bronze,Email
+CUS-00087,郑妍,customer87@example.com,1970-05-21,Prefer not to say,552580,浙江省,2018-09-15,Silver,None
+CUS-00088,钱宁,customer88@example.com,1971-09-22,Non-binary,572445,四川省,2023-05-12,Gold,App
+CUS-00089,孙悦,customer89@example.com,2003-07-31,Male,487457,广东省,2024-02-15,Silver,None
+CUS-00090,孙宇,customer90@example.com,2001-07-06,Prefer not to say,845491,上海市,2023-06-29,Silver,None
+CUS-00091,钱宇,customer91@example.com,1959-03-19,Prefer not to say,809084,上海市,2024-08-05,Gold,None
+CUS-00092,王晴,customer92@example.com,1974-02-22,Non-binary,433912,上海市,2022-08-25,Bronze,SMS
+CUS-00093,赵悦,customer93@example.com,1964-10-11,Non-binary,469372,浙江省,2024-10-10,Bronze,App
+CUS-00094,刘博,customer94@example.com,1957-04-20,Female,816623,陕西省,2020-03-12,Silver,SMS
+CUS-00095,孙悦,customer95@example.com,1994-07-02,Female,595296,四川省,2020-08-09,Gold,Email
+CUS-00096,李琳,customer96@example.com,1966-08-22,Non-binary,503587,陕西省,2025-08-10,Bronze,Email
+CUS-00097,李琳,customer97@example.com,1998-04-11,Male,162169,上海市,2025-05-18,Bronze,None
+CUS-00098,孙晨,customer98@example.com,2009-04-26,Male,169239,浙江省,2022-05-26,Platinum,App
+CUS-00099,孙悦,customer99@example.com,1988-09-16,Prefer not to say,841360,上海市,2024-01-03,Silver,Email
+CUS-00100,郑博,customer100@example.com,1971-10-24,Non-binary,545072,浙江省,2020-08-03,Silver,App
+CUS-00101,周远,customer101@example.com,1976-12-12,Male,882986,湖北省,2019-06-23,Bronze,App
+CUS-00102,吴航,customer102@example.com,1965-07-26,Prefer not to say,190050,山东省,2024-12-15,Silver,Email
+CUS-00103,刘悦,customer103@example.com,2000-02-03,Non-binary,843388,四川省,2020-07-27,Platinum,None
+CUS-00104,周明,customer104@example.com,1959-07-03,Prefer not to say,848008,陕西省,2023-03-25,Bronze,SMS
+CUS-00105,吴博,customer105@example.com,1962-08-16,Male,120517,湖北省,2020-11-27,Bronze,App
+CUS-00106,赵明,customer106@example.com,1977-01-11,Male,333987,北京市,2018-05-05,Gold,App
+CUS-00107,林宇,customer107@example.com,1976-09-13,Non-binary,496431,广东省,2024-06-19,Bronze,App
+CUS-00108,李晨,customer108@example.com,1999-02-25,Prefer not to say,857144,浙江省,2021-12-30,Silver,App
+CUS-00109,杨欣,customer109@example.com,1960-01-21,Prefer not to say,210404,广东省,2021-09-27,Platinum,App
+CUS-00110,钱明,customer110@example.com,1989-01-21,Non-binary,171964,上海市,2020-04-23,Silver,None
+CUS-00111,李悦,customer111@example.com,1981-10-01,Non-binary,394834,陕西省,2021-09-09,Platinum,SMS
+CUS-00112,杨晴,customer112@example.com,1981-02-01,Prefer not to say,710220,浙江省,2024-02-15,Bronze,None
+CUS-00113,钱琳,customer113@example.com,1981-12-06,Male,275567,四川省,2024-11-16,Platinum,Email
+CUS-00114,钱琳,customer114@example.com,1960-11-07,Female,881933,上海市,2019-07-25,Platinum,SMS
+CUS-00115,陈航,customer115@example.com,1957-04-17,Male,197617,上海市,2020-06-24,Silver,App
+CUS-00116,郑琳,customer116@example.com,1982-10-12,Prefer not to say,757172,北京市,2018-05-04,Bronze,App
+CUS-00117,杨博,customer117@example.com,1978-03-24,Male,402840,陕西省,2024-09-20,Bronze,None
+CUS-00118,陈博,customer118@example.com,1963-02-26,Female,291517,陕西省,2018-05-09,Gold,None
+CUS-00119,吴晨,customer119@example.com,1963-08-01,Prefer not to say,152435,湖北省,2020-08-12,Platinum,Email
+CUS-00120,吴博,customer120@example.com,1992-02-23,Prefer not to say,860851,四川省,2018-02-16,Silver,None
+CUS-00121,吴宇,customer121@example.com,2006-06-15,Male,624331,山东省,2018-01-04,Silver,Email
+CUS-00122,李航,customer122@example.com,2005-09-28,Male,292519,北京市,2019-08-23,Silver,None
+CUS-00123,刘晴,customer123@example.com,1965-12-23,Prefer not to say,558764,四川省,2024-06-24,Gold,App
+CUS-00124,周晨,customer124@example.com,1987-05-20,Non-binary,873998,浙江省,2023-07-18,Platinum,None
+CUS-00125,赵琳,customer125@example.com,1955-03-07,Female,567496,浙江省,2025-11-03,Silver,SMS
+CUS-00126,周宇,customer126@example.com,1993-02-10,Female,787529,广东省,2020-06-15,Gold,App
+CUS-00127,周晨,customer127@example.com,1968-06-21,Female,672190,北京市,2024-05-13,Gold,None
+CUS-00128,李悦,customer128@example.com,2016-11-03,Prefer not to say,164855,广东省,2018-07-13,Silver,None
+CUS-00129,钱晨,customer129@example.com,2000-08-07,Non-binary,687121,北京市,2023-11-04,Silver,SMS
+CUS-00130,杨航,customer130@example.com,1952-11-03,Prefer not to say,193966,山东省,2018-01-21,Gold,App
+CUS-00131,孙宇,customer131@example.com,2005-08-25,Non-binary,258281,上海市,2021-03-13,Bronze,None
+CUS-00132,钱晨,customer132@example.com,1992-07-31,Female,496747,上海市,2023-09-05,Bronze,App
+CUS-00133,赵航,customer133@example.com,1970-01-27,Male,853080,上海市,2022-08-31,Bronze,None
+CUS-00134,赵琳,customer134@example.com,2005-07-15,Female,199591,陕西省,2023-10-25,Bronze,None
+CUS-00135,林悦,customer135@example.com,1997-11-20,Male,318361,广东省,2025-04-17,Platinum,None
+CUS-00136,林博,customer136@example.com,1953-12-29,Male,603707,四川省,2024-06-23,Silver,SMS
+CUS-00137,钱悦,customer137@example.com,2006-10-01,Prefer not to say,212398,上海市,2020-11-16,Platinum,Email
+CUS-00138,郑宇,customer138@example.com,1965-08-23,Male,863406,北京市,2019-08-25,Gold,SMS
+CUS-00139,郑博,customer139@example.com,1989-07-03,Male,242392,上海市,2019-12-20,Silver,SMS
+CUS-00140,林悦,customer140@example.com,2013-11-09,Male,837452,北京市,2018-09-07,Bronze,Email
+CUS-00141,杨远,customer141@example.com,1990-04-09,Male,345472,陕西省,2023-07-27,Bronze,None
+CUS-00142,周晴,customer142@example.com,1974-06-22,Non-binary,318900,陕西省,2020-09-25,Platinum,None
+CUS-00143,赵宁,customer143@example.com,2008-05-28,Female,294326,广东省,2025-01-20,Bronze,App
+CUS-00144,孙宇,customer144@example.com,1988-03-23,Female,569575,陕西省,2021-05-10,Bronze,Email
+CUS-00145,周妍,customer145@example.com,1965-07-14,Female,243421,广东省,2025-11-28,Silver,SMS
+CUS-00146,周宁,customer146@example.com,1966-09-15,Non-binary,363218,浙江省,2025-11-05,Silver,Email
+CUS-00147,杨琳,customer147@example.com,2001-07-06,Male,888129,四川省,2022-03-19,Silver,SMS
+CUS-00148,刘远,customer148@example.com,1977-11-25,Female,691117,湖北省,2021-03-09,Bronze,None
+CUS-00149,王宁,customer149@example.com,1988-09-09,Female,691203,浙江省,2018-04-22,Gold,Email
+CUS-00150,杨晨,customer150@example.com,1980-07-03,Prefer not to say,616565,陕西省,2022-07-26,Platinum,SMS
+CUS-00151,周晨,customer151@example.com,1953-01-04,Prefer not to say,467950,浙江省,2023-09-17,Silver,None
+CUS-00152,孙琳,customer152@example.com,1981-03-16,Male,193858,山东省,2021-11-17,Bronze,SMS
+CUS-00153,郑琳,customer153@example.com,1996-06-11,Male,270253,四川省,2019-11-21,Silver,None
+CUS-00154,林宇,customer154@example.com,2011-03-24,Non-binary,557605,陕西省,2025-01-27,Gold,App
+CUS-00155,吴明,customer155@example.com,1987-07-30,Male,810144,广东省,2024-05-26,Silver,SMS
+CUS-00156,陈宁,customer156@example.com,1982-06-02,Female,695422,广东省,2023-04-28,Silver,SMS
+CUS-00157,孙远,customer157@example.com,1975-06-16,Male,529016,广东省,2019-03-11,Silver,App
+CUS-00158,林琳,customer158@example.com,1969-11-02,Prefer not to say,175321,浙江省,2023-09-05,Silver,SMS
+CUS-00159,钱明,customer159@example.com,1996-01-04,Male,654224,湖北省,2021-12-29,Platinum,SMS
+CUS-00160,郑宇,customer160@example.com,1989-04-26,Prefer not to say,200089,陕西省,2025-06-16,Silver,Email
+CUS-00161,陈晴,customer161@example.com,1980-06-02,Non-binary,209638,广东省,2020-12-29,Silver,App
+CUS-00162,赵妍,customer162@example.com,1983-07-20,Prefer not to say,637180,四川省,2024-02-01,Silver,Email
+CUS-00163,林宁,customer163@example.com,1975-08-05,Female,583892,四川省,2021-02-21,Platinum,None
+CUS-00164,刘博,customer164@example.com,1952-03-09,Male,129442,浙江省,2025-03-31,Silver,None
+CUS-00165,王宁,customer165@example.com,1999-12-26,Prefer not to say,861348,广东省,2018-01-09,Bronze,Email
+CUS-00166,赵博,customer166@example.com,1994-06-17,Prefer not to say,677862,广东省,2022-02-24,Bronze,None
+CUS-00167,王琳,customer167@example.com,2003-09-30,Prefer not to say,351404,上海市,2021-11-21,Gold,SMS
+CUS-00168,周悦,customer168@example.com,1983-08-12,Non-binary,606022,北京市,2022-05-04,Silver,None
+CUS-00169,李晴,customer169@example.com,1984-09-15,Male,505724,浙江省,2025-10-10,Bronze,None
+CUS-00170,周航,customer170@example.com,1964-04-21,Female,118155,四川省,2023-04-04,Bronze,Email
+CUS-00171,王琳,customer171@example.com,2001-04-02,Male,718947,北京市,2018-05-16,Silver,App
+CUS-00172,王妍,customer172@example.com,1981-05-05,Female,176767,上海市,2021-04-12,Silver,None
+CUS-00173,周宇,customer173@example.com,1970-10-05,Female,269131,山东省,2019-03-12,Silver,Email
+CUS-00174,陈悦,customer174@example.com,1983-09-15,Prefer not to say,492800,山东省,2021-02-20,Silver,Email
+CUS-00175,王明,customer175@example.com,1981-01-14,Female,606560,山东省,2022-02-21,Bronze,None
+CUS-00176,李宁,customer176@example.com,1966-02-20,Non-binary,355793,陕西省,2019-10-21,Platinum,None
+CUS-00177,周明,customer177@example.com,2017-05-01,Female,672163,广东省,2019-01-17,Bronze,SMS
+CUS-00178,钱晴,customer178@example.com,1953-01-11,Non-binary,261577,陕西省,2021-08-01,Silver,Email
+CUS-00179,郑悦,customer179@example.com,1996-11-30,Male,248367,上海市,2024-11-26,Platinum,Email
+CUS-00180,赵悦,customer180@example.com,1966-10-08,Female,193593,广东省,2025-09-08,Gold,SMS
+CUS-00181,周悦,customer181@example.com,1959-02-17,Female,486321,山东省,2020-04-16,Bronze,None
+CUS-00182,周晨,customer182@example.com,2003-10-07,Non-binary,790862,山东省,2023-07-26,Bronze,App
+CUS-00183,郑妍,customer183@example.com,1976-07-21,Prefer not to say,734460,湖北省,2022-02-09,Bronze,None
+CUS-00184,陈琳,customer184@example.com,2005-08-20,Non-binary,104832,上海市,2021-12-19,Bronze,SMS
+CUS-00185,王晨,customer185@example.com,1976-09-07,Prefer not to say,826461,浙江省,2025-11-07,Silver,SMS
+CUS-00186,吴博,customer186@example.com,1979-03-28,Non-binary,340397,浙江省,2018-04-24,Platinum,Email
+CUS-00187,李航,customer187@example.com,1950-02-01,Male,698968,浙江省,2025-09-20,Bronze,Email
+CUS-00188,杨悦,customer188@example.com,1992-11-26,Male,458923,北京市,2025-12-05,Bronze,None
+CUS-00189,孙宁,customer189@example.com,1997-11-18,Non-binary,221928,四川省,2018-02-05,Bronze,None
+CUS-00190,李欣,customer190@example.com,2004-11-03,Non-binary,449124,陕西省,2024-03-10,Bronze,SMS
+CUS-00191,陈远,customer191@example.com,2011-06-23,Prefer not to say,338369,湖北省,2025-09-07,Bronze,Email
+CUS-00192,孙琳,customer192@example.com,1988-08-24,Male,458716,北京市,2025-12-05,Bronze,Email
+CUS-00193,钱琳,customer193@example.com,1982-01-17,Female,894863,上海市,2025-04-28,Bronze,None
+CUS-00194,吴晴,customer194@example.com,1986-02-19,Non-binary,510299,山东省,2023-08-19,Silver,None
+CUS-00195,李琳,customer195@example.com,1951-01-29,Prefer not to say,781228,陕西省,2019-07-28,Silver,Email
+CUS-00196,陈航,customer196@example.com,2015-01-05,Female,582532,上海市,2024-09-05,Bronze,None
+CUS-00197,林欣,customer197@example.com,2014-12-16,Female,478003,浙江省,2019-07-24,Silver,None
+CUS-00198,孙欣,customer198@example.com,1971-10-10,Non-binary,784276,上海市,2023-02-11,Bronze,None
+CUS-00199,杨悦,customer199@example.com,1999-01-22,Male,574036,山东省,2023-02-09,Silver,Email
+CUS-00200,孙宁,customer200@example.com,1996-02-14,Male,398077,四川省,2022-07-08,Gold,Email
+CUS-00201,吴宁,customer201@example.com,1997-08-03,Prefer not to say,449040,上海市,2022-10-06,Bronze,Email
+CUS-00202,孙妍,customer202@example.com,1956-04-24,Female,525346,北京市,2022-11-26,Silver,None
+CUS-00203,钱欣,customer203@example.com,1987-09-17,Male,562102,四川省,2023-01-04,Bronze,None
+CUS-00204,陈琳,customer204@example.com,1975-03-08,Prefer not to say,594306,北京市,2018-06-05,Gold,None
+CUS-00205,李航,customer205@example.com,1951-12-09,Non-binary,395790,浙江省,2024-07-25,Silver,App
+CUS-00206,吴晴,customer206@example.com,2015-12-21,Male,176513,四川省,2023-07-29,Bronze,None
+CUS-00207,郑博,customer207@example.com,1993-05-25,Non-binary,625377,陕西省,2023-11-03,Bronze,None
+CUS-00208,赵妍,customer208@example.com,1986-05-23,Non-binary,105864,上海市,2024-06-13,Silver,SMS
+CUS-00209,陈欣,customer209@example.com,1983-05-16,Prefer not to say,801268,上海市,2023-05-22,Gold,App
+CUS-00210,李悦,customer210@example.com,2009-09-25,Non-binary,651895,湖北省,2021-07-21,Gold,SMS
+CUS-00211,吴宇,customer211@example.com,2014-03-21,Female,603489,北京市,2018-08-14,Silver,Email
+CUS-00212,李悦,customer212@example.com,1964-11-06,Non-binary,416131,四川省,2018-12-18,Platinum,None
+CUS-00213,刘宇,customer213@example.com,1991-11-26,Non-binary,331745,广东省,2021-09-02,Platinum,App
+CUS-00214,杨宇,customer214@example.com,1967-05-24,Prefer not to say,493996,陕西省,2020-04-03,Bronze,App
+CUS-00215,王琳,customer215@example.com,1983-02-23,Female,700620,浙江省,2020-11-12,Silver,SMS
+CUS-00216,刘明,customer216@example.com,1980-05-04,Non-binary,260299,浙江省,2019-03-09,Gold,App
+CUS-00217,林妍,customer217@example.com,2007-12-17,Male,299924,湖北省,2023-11-22,Silver,App
+CUS-00218,周博,customer218@example.com,1971-12-22,Non-binary,370803,湖北省,2018-06-19,Bronze,Email
+CUS-00219,陈远,customer219@example.com,1961-04-16,Male,237492,四川省,2019-10-18,Silver,None
+CUS-00220,钱欣,customer220@example.com,1995-04-13,Male,424834,上海市,2020-08-26,Bronze,Email
+CUS-00221,郑晨,customer221@example.com,1954-07-15,Male,666474,浙江省,2020-10-09,Gold,None
+CUS-00222,陈博,customer222@example.com,1971-09-13,Prefer not to say,367682,山东省,2020-09-20,Gold,None
+CUS-00223,周博,customer223@example.com,1967-03-23,Female,459953,广东省,2020-07-16,Silver,App
+CUS-00224,赵航,customer224@example.com,1958-10-17,Prefer not to say,680223,浙江省,2024-08-06,Bronze,None
+CUS-00225,孙妍,customer225@example.com,1973-01-01,Male,613121,四川省,2023-04-06,Silver,Email
+CUS-00226,林琳,customer226@example.com,1968-08-15,Male,774974,广东省,2022-08-22,Gold,App
+CUS-00227,郑宇,customer227@example.com,1954-07-27,Male,264206,上海市,2018-07-21,Platinum,Email
+CUS-00228,郑晴,customer228@example.com,1972-06-22,Prefer not to say,152452,陕西省,2018-07-13,Bronze,SMS
+CUS-00229,林琳,customer229@example.com,2010-06-27,Non-binary,390232,湖北省,2023-06-30,Gold,App
+CUS-00230,李晨,customer230@example.com,1999-09-25,Female,717333,广东省,2020-11-23,Bronze,Email
+CUS-00231,王妍,customer231@example.com,1968-02-07,Prefer not to say,763679,广东省,2019-07-20,Bronze,None
+CUS-00232,周明,customer232@example.com,1968-12-06,Female,711333,陕西省,2019-10-31,Bronze,Email
+CUS-00233,王宁,customer233@example.com,2012-01-26,Female,217307,陕西省,2021-07-06,Platinum,Email
+CUS-00234,刘琳,customer234@example.com,1952-11-26,Non-binary,145875,陕西省,2021-03-08,Silver,None
+CUS-00235,赵琳,customer235@example.com,2010-04-25,Prefer not to say,561112,湖北省,2020-08-24,Silver,App
+CUS-00236,赵明,customer236@example.com,1950-03-13,Non-binary,882018,北京市,2025-08-20,Gold,SMS
+CUS-00237,吴欣,customer237@example.com,1997-01-22,Prefer not to say,404202,广东省,2025-01-15,Silver,None
+CUS-00238,钱远,customer238@example.com,2010-04-28,Male,376683,浙江省,2024-04-15,Gold,Email
+CUS-00239,林妍,customer239@example.com,1966-01-08,Male,280059,湖北省,2020-12-26,Bronze,SMS
+CUS-00240,钱远,customer240@example.com,1972-02-13,Female,587877,上海市,2019-12-20,Silver,Email
+CUS-00241,钱晴,customer241@example.com,1979-08-20,Male,410768,陕西省,2019-06-08,Gold,App
+CUS-00242,杨宁,customer242@example.com,1993-04-06,Prefer not to say,824813,广东省,2021-05-08,Platinum,SMS
+CUS-00243,孙晴,customer243@example.com,1974-11-02,Male,733711,广东省,2019-04-24,Silver,App
+CUS-00244,吴明,customer244@example.com,2003-07-04,Non-binary,442693,山东省,2018-07-21,Platinum,Email
+CUS-00245,郑明,customer245@example.com,1969-08-05,Non-binary,881564,陕西省,2018-09-02,Platinum,App
+CUS-00246,王晨,customer246@example.com,1995-08-04,Prefer not to say,887078,山东省,2022-10-06,Gold,None
+CUS-00247,赵琳,customer247@example.com,2012-07-14,Female,629840,上海市,2021-03-22,Bronze,Email
+CUS-00248,李博,customer248@example.com,1991-04-15,Male,286457,上海市,2019-10-23,Platinum,Email
+CUS-00249,王明,customer249@example.com,2012-11-02,Prefer not to say,504493,四川省,2021-01-22,Silver,SMS
+CUS-00250,林航,customer250@example.com,1969-05-16,Male,783359,广东省,2025-02-26,Silver,SMS
+CUS-00251,刘宁,customer251@example.com,1960-10-03,Non-binary,554001,山东省,2025-08-21,Bronze,SMS
+CUS-00252,林远,customer252@example.com,1987-04-28,Non-binary,293781,四川省,2020-04-21,Bronze,Email
+CUS-00253,吴远,customer253@example.com,1960-08-13,Male,667825,北京市,2024-12-30,Bronze,App
+CUS-00254,陈欣,customer254@example.com,2008-12-11,Prefer not to say,193007,湖北省,2025-08-28,Gold,Email
+CUS-00255,赵宇,customer255@example.com,1974-05-11,Female,421573,北京市,2019-09-21,Platinum,Email
+CUS-00256,李明,customer256@example.com,2006-06-12,Prefer not to say,799652,四川省,2020-03-30,Bronze,SMS
+CUS-00257,郑远,customer257@example.com,2008-07-28,Prefer not to say,369087,湖北省,2023-08-28,Bronze,Email
+CUS-00258,周琳,customer258@example.com,1987-11-29,Male,676787,陕西省,2018-11-21,Silver,None
+CUS-00259,周博,customer259@example.com,2003-07-09,Male,577114,北京市,2018-08-13,Bronze,App
+CUS-00260,周远,customer260@example.com,1985-08-17,Non-binary,104876,四川省,2023-10-02,Gold,None
+CUS-00261,孙欣,customer261@example.com,1969-03-19,Female,527853,北京市,2025-11-30,Silver,App
+CUS-00262,王晨,customer262@example.com,1978-06-30,Male,473250,北京市,2024-04-21,Silver,App
+CUS-00263,陈明,customer263@example.com,1982-05-04,Prefer not to say,203902,四川省,2021-07-17,Silver,App
+CUS-00264,林远,customer264@example.com,2008-01-29,Prefer not to say,622522,陕西省,2022-09-07,Gold,App
+CUS-00265,赵航,customer265@example.com,2001-11-02,Female,737146,广东省,2020-04-08,Silver,Email
+CUS-00266,林博,customer266@example.com,2008-06-01,Male,507442,陕西省,2020-11-11,Bronze,App
+CUS-00267,赵晴,customer267@example.com,2004-06-24,Non-binary,433832,四川省,2019-01-04,Platinum,SMS
+CUS-00268,郑晨,customer268@example.com,2016-11-10,Prefer not to say,837882,湖北省,2024-02-08,Silver,SMS
+CUS-00269,刘航,customer269@example.com,1966-09-21,Female,687107,四川省,2019-06-16,Silver,Email
+CUS-00270,周博,customer270@example.com,1994-02-13,Non-binary,713536,广东省,2025-03-03,Silver,SMS
+CUS-00271,孙晴,customer271@example.com,1961-11-08,Non-binary,331275,陕西省,2024-12-28,Silver,None
+CUS-00272,李晴,customer272@example.com,1989-07-20,Female,869217,上海市,2025-01-30,Platinum,SMS
+CUS-00273,刘悦,customer273@example.com,1985-05-22,Non-binary,467206,上海市,2024-11-21,Silver,Email
+CUS-00274,王欣,customer274@example.com,2009-06-13,Female,829036,山东省,2023-06-30,Silver,Email
+CUS-00275,李欣,customer275@example.com,2007-04-11,Prefer not to say,234678,四川省,2024-10-28,Bronze,None
+CUS-00276,陈晨,customer276@example.com,1973-03-07,Male,686700,浙江省,2025-01-05,Bronze,None
+CUS-00277,孙妍,customer277@example.com,1975-04-10,Non-binary,222945,湖北省,2020-04-19,Gold,SMS
+CUS-00278,钱宁,customer278@example.com,1970-03-21,Male,537182,北京市,2024-04-01,Silver,Email
+CUS-00279,吴航,customer279@example.com,2006-03-13,Male,784677,山东省,2019-10-04,Silver,App
+CUS-00280,郑晨,customer280@example.com,1976-05-03,Non-binary,530364,山东省,2019-12-10,Gold,App
+CUS-00281,孙明,customer281@example.com,1954-10-11,Non-binary,307120,湖北省,2020-05-18,Bronze,SMS
+CUS-00282,孙远,customer282@example.com,1998-08-13,Female,233685,四川省,2021-07-31,Platinum,SMS
+CUS-00283,杨宁,customer283@example.com,2011-02-17,Prefer not to say,124573,北京市,2023-05-20,Bronze,SMS
+CUS-00284,陈宇,customer284@example.com,1983-07-19,Male,140647,浙江省,2022-08-18,Bronze,None
+CUS-00285,陈远,customer285@example.com,1984-11-04,Non-binary,192700,广东省,2025-02-26,Silver,Email
+CUS-00286,杨欣,customer286@example.com,1977-03-07,Prefer not to say,186275,广东省,2025-08-05,Bronze,Email
+CUS-00287,郑明,customer287@example.com,1961-03-01,Non-binary,242447,湖北省,2023-04-05,Platinum,Email
+CUS-00288,钱晨,customer288@example.com,1973-08-10,Male,331044,北京市,2020-04-29,Gold,None
+CUS-00289,周宁,customer289@example.com,1989-09-05,Female,661889,陕西省,2020-12-08,Silver,None
+CUS-00290,陈航,customer290@example.com,2011-06-03,Male,205621,陕西省,2022-09-03,Gold,App
+CUS-00291,赵晴,customer291@example.com,1971-11-08,Prefer not to say,778226,北京市,2023-08-10,Gold,App
+CUS-00292,王晨,customer292@example.com,1955-01-10,Prefer not to say,283625,上海市,2022-10-16,Silver,SMS
+CUS-00293,李妍,customer293@example.com,2016-12-26,Male,281338,湖北省,2022-10-25,Bronze,SMS
+CUS-00294,孙博,customer294@example.com,1957-04-12,Prefer not to say,352656,北京市,2025-02-03,Silver,SMS
+CUS-00295,李宁,customer295@example.com,1962-06-12,Prefer not to say,309672,北京市,2024-07-31,Silver,App
+CUS-00296,刘航,customer296@example.com,2001-06-01,Non-binary,502632,山东省,2018-05-15,Bronze,SMS
+CUS-00297,周远,customer297@example.com,1982-01-15,Non-binary,114788,浙江省,2022-07-21,Gold,SMS
+CUS-00298,陈晨,customer298@example.com,1957-09-09,Male,736626,上海市,2024-05-15,Bronze,SMS
+CUS-00299,钱悦,customer299@example.com,2002-04-03,Male,564011,广东省,2023-04-22,Bronze,None
+CUS-00300,钱晴,customer300@example.com,1972-01-25,Male,251441,四川省,2025-06-29,Gold,Email
+CUS-00301,陈晴,customer301@example.com,1993-01-31,Non-binary,321401,山东省,2025-04-26,Silver,App
+CUS-00302,吴远,customer302@example.com,2006-12-12,Prefer not to say,418462,上海市,2018-07-24,Silver,SMS
+CUS-00303,杨航,customer303@example.com,1999-08-01,Non-binary,232888,山东省,2021-11-22,Bronze,Email
+CUS-00304,吴航,customer304@example.com,1959-06-15,Non-binary,636210,浙江省,2022-05-22,Gold,Email
+CUS-00305,王晴,customer305@example.com,1990-04-07,Female,604465,四川省,2021-10-08,Bronze,Email
+CUS-00306,林宁,customer306@example.com,2008-11-04,Prefer not to say,891142,山东省,2018-12-23,Bronze,None
+CUS-00307,钱琳,customer307@example.com,1977-04-11,Female,184487,陕西省,2022-06-29,Platinum,None
+CUS-00308,周远,customer308@example.com,1957-01-22,Non-binary,542702,广东省,2021-06-27,Bronze,None
+CUS-00309,陈欣,customer309@example.com,2005-02-17,Prefer not to say,664917,广东省,2024-12-10,Silver,App
+CUS-00310,王悦,customer310@example.com,2015-08-04,Non-binary,220114,陕西省,2020-11-06,Bronze,App
+CUS-00311,李悦,customer311@example.com,2005-03-17,Female,843772,广东省,2018-01-08,Platinum,None
+CUS-00312,周妍,customer312@example.com,1983-01-01,Prefer not to say,807831,湖北省,2024-07-04,Silver,App
+CUS-00313,陈晨,customer313@example.com,1963-09-02,Non-binary,156309,上海市,2023-02-05,Platinum,Email
+CUS-00314,郑妍,customer314@example.com,1975-12-20,Prefer not to say,867110,湖北省,2025-08-20,Platinum,App
+CUS-00315,林航,customer315@example.com,1973-06-12,Female,656077,湖北省,2022-10-19,Platinum,Email
+CUS-00316,钱欣,customer316@example.com,1975-11-17,Male,128248,湖北省,2021-08-31,Bronze,Email
+CUS-00317,郑远,customer317@example.com,1959-12-17,Prefer not to say,813364,广东省,2022-02-05,Platinum,None
+CUS-00318,刘远,customer318@example.com,1965-08-11,Prefer not to say,290057,广东省,2019-03-24,Platinum,App
+CUS-00319,钱悦,customer319@example.com,2005-05-23,Non-binary,552420,四川省,2019-01-23,Bronze,App
+CUS-00320,郑晴,customer320@example.com,1986-05-08,Female,139761,广东省,2024-09-28,Platinum,Email
+CUS-00321,李晨,customer321@example.com,1991-12-12,Male,325847,四川省,2020-02-08,Gold,Email
+CUS-00322,赵明,customer322@example.com,1988-12-17,Female,798325,北京市,2025-05-03,Bronze,Email
+CUS-00323,钱宇,customer323@example.com,2014-06-25,Prefer not to say,470678,山东省,2020-05-21,Gold,Email
+CUS-00324,刘欣,customer324@example.com,1952-05-12,Prefer not to say,487579,陕西省,2025-11-19,Silver,Email
+CUS-00325,陈博,customer325@example.com,2009-05-19,Female,373685,四川省,2025-08-16,Bronze,SMS
+CUS-00326,赵博,customer326@example.com,1954-05-05,Prefer not to say,860480,浙江省,2018-01-10,Platinum,SMS
+CUS-00327,赵琳,customer327@example.com,1974-04-04,Male,516226,湖北省,2024-08-26,Silver,App
+CUS-00328,王悦,customer328@example.com,1966-03-09,Prefer not to say,152554,上海市,2024-04-14,Silver,None
+CUS-00329,赵晴,customer329@example.com,2002-12-23,Non-binary,873210,广东省,2021-06-03,Bronze,App
+CUS-00330,陈宇,customer330@example.com,1954-09-29,Male,225807,湖北省,2024-12-18,Bronze,None
+CUS-00331,吴明,customer331@example.com,1976-03-13,Male,379946,浙江省,2018-06-18,Platinum,SMS
+CUS-00332,赵欣,customer332@example.com,2011-02-25,Non-binary,504474,广东省,2023-05-01,Bronze,Email
+CUS-00333,郑博,customer333@example.com,1978-03-03,Male,359583,浙江省,2022-08-01,Gold,Email
+CUS-00334,赵欣,customer334@example.com,1973-08-01,Male,895330,四川省,2020-10-27,Platinum,App
+CUS-00335,钱晨,customer335@example.com,1986-09-13,Prefer not to say,243105,浙江省,2022-06-26,Silver,None
+CUS-00336,杨明,customer336@example.com,2010-01-24,Non-binary,498102,上海市,2021-10-15,Gold,App
+CUS-00337,郑琳,customer337@example.com,2009-09-12,Non-binary,704863,湖北省,2022-07-17,Bronze,None
+CUS-00338,李航,customer338@example.com,1990-10-20,Female,667214,广东省,2023-04-30,Silver,None
+CUS-00339,刘博,customer339@example.com,1966-09-07,Prefer not to say,568116,北京市,2023-11-10,Bronze,SMS
+CUS-00340,钱远,customer340@example.com,2004-04-10,Female,483682,浙江省,2023-08-12,Platinum,Email
+CUS-00341,周琳,customer341@example.com,1965-04-07,Female,670181,北京市,2018-07-20,Silver,None
+CUS-00342,李晴,customer342@example.com,2006-06-16,Non-binary,162943,四川省,2021-10-05,Gold,SMS
+CUS-00343,李琳,customer343@example.com,1973-03-06,Male,147290,北京市,2018-06-23,Bronze,Email
+CUS-00344,孙晨,customer344@example.com,1955-10-31,Female,598508,山东省,2022-02-09,Silver,App
+CUS-00345,郑琳,customer345@example.com,2017-12-26,Non-binary,583505,山东省,2018-09-28,Silver,App
+CUS-00346,孙妍,customer346@example.com,2008-12-11,Female,661719,广东省,2018-08-24,Bronze,App
+CUS-00347,杨琳,customer347@example.com,1996-12-19,Prefer not to say,895381,陕西省,2018-04-23,Platinum,SMS
+CUS-00348,孙明,customer348@example.com,2003-05-16,Non-binary,515531,四川省,2023-07-08,Silver,App
+CUS-00349,杨悦,customer349@example.com,1952-05-13,Prefer not to say,840443,广东省,2018-03-17,Platinum,SMS
+CUS-00350,郑琳,customer350@example.com,1963-02-15,Female,758388,北京市,2024-06-08,Bronze,Email
+CUS-00351,王悦,customer351@example.com,1959-08-20,Female,754566,湖北省,2020-12-05,Bronze,None
+CUS-00352,陈晨,customer352@example.com,1969-10-16,Prefer not to say,585218,浙江省,2018-06-02,Silver,Email
+CUS-00353,孙明,customer353@example.com,1984-11-11,Prefer not to say,110095,四川省,2024-06-02,Platinum,None
+CUS-00354,李晨,customer354@example.com,1973-10-03,Prefer not to say,733260,浙江省,2024-05-28,Bronze,Email
+CUS-00355,钱博,customer355@example.com,1971-02-03,Male,492886,四川省,2022-05-16,Silver,Email
+CUS-00356,刘琳,customer356@example.com,1993-01-07,Prefer not to say,597911,湖北省,2020-07-30,Bronze,SMS
+CUS-00357,钱明,customer357@example.com,1956-11-26,Female,462514,湖北省,2020-11-19,Bronze,Email
+CUS-00358,钱晨,customer358@example.com,2010-06-11,Male,737904,湖北省,2021-05-03,Platinum,SMS
+CUS-00359,郑宁,customer359@example.com,2012-10-11,Female,270654,广东省,2024-01-06,Bronze,Email
+CUS-00360,吴远,customer360@example.com,1974-08-25,Non-binary,344118,浙江省,2019-09-22,Gold,Email
+CUS-00361,李明,customer361@example.com,2010-02-12,Non-binary,249782,浙江省,2019-01-24,Bronze,App
+CUS-00362,李晴,customer362@example.com,1965-08-06,Female,734527,上海市,2021-01-20,Platinum,App
+CUS-00363,刘宇,customer363@example.com,1967-11-01,Prefer not to say,518695,四川省,2024-11-03,Platinum,App
+CUS-00364,王博,customer364@example.com,2008-10-24,Prefer not to say,295111,北京市,2020-10-16,Bronze,App
+CUS-00365,杨琳,customer365@example.com,1959-09-11,Prefer not to say,367937,北京市,2018-03-28,Silver,None
+CUS-00366,吴明,customer366@example.com,1998-02-03,Prefer not to say,400205,湖北省,2024-12-19,Bronze,None
+CUS-00367,杨悦,customer367@example.com,1955-08-17,Female,322904,陕西省,2021-12-17,Gold,None
+CUS-00368,林宇,customer368@example.com,1974-06-19,Male,824223,上海市,2022-02-12,Gold,App
+CUS-00369,陈琳,customer369@example.com,1987-09-14,Non-binary,155055,浙江省,2018-07-06,Silver,SMS
+CUS-00370,赵博,customer370@example.com,2009-11-19,Female,743879,北京市,2019-01-14,Platinum,None
+CUS-00371,吴航,customer371@example.com,2007-10-19,Female,305655,山东省,2022-06-21,Bronze,App
+CUS-00372,周晴,customer372@example.com,1952-09-01,Prefer not to say,544337,上海市,2018-09-03,Platinum,Email
+CUS-00373,李妍,customer373@example.com,1971-01-04,Non-binary,618545,山东省,2021-03-24,Bronze,Email
+CUS-00374,吴明,customer374@example.com,1999-11-28,Prefer not to say,412428,湖北省,2024-06-28,Silver,App
+CUS-00375,杨妍,customer375@example.com,1974-04-15,Non-binary,267169,山东省,2022-01-21,Silver,None
+CUS-00376,刘晨,customer376@example.com,1995-12-30,Female,649273,浙江省,2024-09-12,Bronze,Email
+CUS-00377,陈悦,customer377@example.com,1961-04-15,Female,508482,广东省,2023-03-15,Bronze,App
+CUS-00378,周宇,customer378@example.com,1964-07-18,Female,405367,浙江省,2021-12-06,Bronze,App
+CUS-00379,吴博,customer379@example.com,2010-10-29,Non-binary,756480,广东省,2022-05-31,Bronze,App
+CUS-00380,孙明,customer380@example.com,1996-06-17,Prefer not to say,596382,北京市,2021-04-12,Bronze,SMS
+CUS-00381,王博,customer381@example.com,1983-04-20,Prefer not to say,445573,上海市,2020-10-17,Bronze,None
+CUS-00382,孙明,customer382@example.com,2009-04-27,Male,327395,广东省,2023-09-04,Gold,SMS
+CUS-00383,陈琳,customer383@example.com,1980-05-09,Non-binary,824373,浙江省,2019-03-23,Silver,None
+CUS-00384,林宁,customer384@example.com,2007-10-03,Female,740680,上海市,2020-09-27,Silver,Email
+CUS-00385,郑妍,customer385@example.com,1999-09-08,Female,156684,北京市,2021-12-05,Bronze,None
+CUS-00386,周晴,customer386@example.com,1997-11-02,Male,670941,北京市,2021-11-13,Silver,Email
+CUS-00387,杨明,customer387@example.com,1967-08-14,Prefer not to say,301315,陕西省,2020-05-17,Silver,None
+CUS-00388,吴悦,customer388@example.com,1988-06-12,Male,809234,山东省,2023-07-16,Silver,SMS
+CUS-00389,王妍,customer389@example.com,2018-06-02,Female,409260,广东省,2023-09-05,Bronze,Email
+CUS-00390,周晴,customer390@example.com,2003-04-20,Male,445383,四川省,2019-08-06,Gold,App
+CUS-00391,杨琳,customer391@example.com,1965-04-12,Female,621035,陕西省,2024-02-25,Platinum,Email
+CUS-00392,杨欣,customer392@example.com,1987-08-24,Prefer not to say,710461,上海市,2025-03-03,Silver,None
+CUS-00393,杨琳,customer393@example.com,1961-12-18,Prefer not to say,791568,陕西省,2021-01-03,Gold,None
+CUS-00394,王欣,customer394@example.com,2012-08-18,Prefer not to say,783736,四川省,2020-11-08,Bronze,SMS
+CUS-00395,钱妍,customer395@example.com,2000-02-15,Prefer not to say,551887,北京市,2022-01-31,Platinum,App
+CUS-00396,李悦,customer396@example.com,1958-08-06,Female,697279,广东省,2020-01-20,Gold,SMS
+CUS-00397,吴远,customer397@example.com,1970-03-21,Prefer not to say,316624,上海市,2023-11-13,Silver,None
+CUS-00398,周琳,customer398@example.com,1966-01-07,Female,829704,山东省,2023-09-01,Platinum,None
+CUS-00399,孙晨,customer399@example.com,1950-11-02,Prefer not to say,207096,湖北省,2025-11-16,Platinum,App
+CUS-00400,杨远,customer400@example.com,1971-01-29,Male,108458,四川省,2020-02-03,Silver,Email
+CUS-00401,刘航,customer401@example.com,1980-05-16,Female,597509,广东省,2021-09-14,Silver,Email
+CUS-00402,王妍,customer402@example.com,2018-04-05,Male,151830,湖北省,2019-11-07,Platinum,Email
+CUS-00403,赵晴,customer403@example.com,2011-08-20,Non-binary,513018,陕西省,2025-02-20,Silver,None
+CUS-00404,赵晴,customer404@example.com,1992-11-04,Male,237949,山东省,2020-05-02,Platinum,Email
+CUS-00405,林航,customer405@example.com,1960-05-14,Non-binary,456312,浙江省,2020-06-20,Bronze,App
+CUS-00406,郑悦,customer406@example.com,1964-05-31,Male,197243,山东省,2022-12-01,Platinum,None
+CUS-00407,刘晨,customer407@example.com,1968-06-25,Non-binary,394594,浙江省,2024-06-17,Bronze,Email
+CUS-00408,李远,customer408@example.com,2013-07-01,Prefer not to say,434597,浙江省,2024-03-03,Bronze,SMS
+CUS-00409,郑晴,customer409@example.com,1963-04-30,Female,418940,北京市,2022-04-19,Silver,SMS
+CUS-00410,陈晨,customer410@example.com,1976-08-07,Male,314053,四川省,2024-04-13,Silver,Email
+CUS-00411,吴宇,customer411@example.com,1956-12-22,Prefer not to say,779496,湖北省,2023-07-28,Silver,Email
+CUS-00412,刘宇,customer412@example.com,1996-10-19,Non-binary,720945,山东省,2023-05-08,Bronze,App
+CUS-00413,王远,customer413@example.com,2002-02-10,Female,415092,山东省,2018-04-15,Silver,None
+CUS-00414,杨欣,customer414@example.com,1971-05-18,Male,506487,上海市,2022-11-23,Bronze,SMS
+CUS-00415,钱晨,customer415@example.com,2014-12-24,Female,396354,山东省,2018-11-30,Platinum,SMS
+CUS-00416,陈宇,customer416@example.com,1968-10-14,Male,633243,北京市,2019-03-06,Bronze,None
+CUS-00417,钱宁,customer417@example.com,1983-09-18,Female,340081,四川省,2025-05-22,Gold,None
+CUS-00418,杨悦,customer418@example.com,2011-05-31,Non-binary,418649,广东省,2020-03-08,Bronze,SMS
+CUS-00419,陈博,customer419@example.com,1956-02-20,Prefer not to say,631634,广东省,2024-02-08,Silver,None
+CUS-00420,刘宁,customer420@example.com,2011-12-11,Male,879249,上海市,2021-11-05,Silver,Email
+CUS-00421,郑晴,customer421@example.com,1968-07-01,Male,760798,广东省,2025-02-19,Bronze,SMS
+CUS-00422,林悦,customer422@example.com,1969-10-23,Female,855115,北京市,2023-05-05,Bronze,Email
+CUS-00423,林远,customer423@example.com,2006-11-23,Non-binary,488544,湖北省,2024-08-17,Bronze,None
+CUS-00424,王晨,customer424@example.com,1975-08-22,Non-binary,775620,湖北省,2019-05-15,Silver,SMS
+CUS-00425,李远,customer425@example.com,1994-01-22,Non-binary,399192,广东省,2018-05-26,Silver,SMS
+CUS-00426,郑宇,customer426@example.com,1984-08-26,Non-binary,438670,陕西省,2020-12-28,Silver,None
+CUS-00427,孙晴,customer427@example.com,1977-06-22,Female,386404,广东省,2018-02-12,Silver,None
+CUS-00428,李悦,customer428@example.com,1984-03-20,Male,468683,上海市,2020-10-12,Platinum,Email
+CUS-00429,刘宇,customer429@example.com,1978-03-20,Prefer not to say,200768,广东省,2018-10-08,Gold,None
+CUS-00430,孙远,customer430@example.com,1978-12-29,Male,805827,四川省,2019-12-11,Platinum,App
+CUS-00431,孙欣,customer431@example.com,2008-11-03,Female,396814,北京市,2020-11-04,Silver,Email
+CUS-00432,林晴,customer432@example.com,1977-11-11,Non-binary,535576,山东省,2018-01-05,Platinum,None
+CUS-00433,王晨,customer433@example.com,1953-02-04,Prefer not to say,266497,浙江省,2023-06-30,Bronze,Email
+CUS-00434,孙妍,customer434@example.com,2015-01-06,Female,601714,陕西省,2023-09-02,Bronze,App
+CUS-00435,郑琳,customer435@example.com,1952-10-22,Female,653340,浙江省,2019-05-15,Platinum,Email
+CUS-00436,赵妍,customer436@example.com,1978-05-06,Prefer not to say,300886,湖北省,2018-05-15,Silver,Email
+CUS-00437,刘欣,customer437@example.com,2006-07-24,Female,358862,上海市,2023-08-27,Platinum,SMS
+CUS-00438,杨琳,customer438@example.com,1969-01-26,Male,291304,湖北省,2023-11-24,Gold,None
+CUS-00439,李晨,customer439@example.com,1989-04-28,Female,661615,广东省,2022-04-17,Bronze,None
+CUS-00440,吴博,customer440@example.com,1955-03-22,Male,703902,广东省,2022-05-30,Platinum,None
+CUS-00441,孙晨,customer441@example.com,1998-11-12,Female,563299,湖北省,2018-07-05,Silver,None
+CUS-00442,王宁,customer442@example.com,2005-07-30,Male,611056,四川省,2021-11-08,Gold,App
+CUS-00443,钱明,customer443@example.com,2011-01-05,Non-binary,398711,广东省,2025-08-01,Bronze,Email
+CUS-00444,刘悦,customer444@example.com,2014-09-01,Prefer not to say,858874,上海市,2019-04-04,Silver,SMS
+CUS-00445,林宁,customer445@example.com,1990-08-03,Male,521152,上海市,2020-10-27,Bronze,Email
+CUS-00446,孙晨,customer446@example.com,1951-04-23,Prefer not to say,627720,浙江省,2018-08-28,Gold,None
+CUS-00447,杨航,customer447@example.com,1977-07-31,Non-binary,793874,湖北省,2024-01-19,Bronze,None
+CUS-00448,李欣,customer448@example.com,1956-02-11,Female,786990,浙江省,2021-07-13,Gold,Email
+CUS-00449,钱妍,customer449@example.com,2003-01-11,Prefer not to say,614375,浙江省,2021-04-22,Silver,SMS
+CUS-00450,孙博,customer450@example.com,2008-12-12,Non-binary,291268,四川省,2024-06-29,Platinum,SMS
+CUS-00451,郑悦,customer451@example.com,2015-11-24,Male,755108,湖北省,2022-12-28,Silver,SMS
+CUS-00452,王宇,customer452@example.com,2011-01-20,Prefer not to say,202594,四川省,2020-05-19,Bronze,App
+CUS-00453,吴航,customer453@example.com,2016-04-25,Male,839743,湖北省,2020-08-09,Bronze,None
+CUS-00454,刘宇,customer454@example.com,1970-08-17,Male,765563,北京市,2023-11-10,Platinum,Email
+CUS-00455,林航,customer455@example.com,1972-11-17,Prefer not to say,747816,广东省,2021-01-19,Silver,App
+CUS-00456,杨晴,customer456@example.com,1968-11-08,Non-binary,395258,广东省,2020-07-19,Bronze,App
+CUS-00457,林晨,customer457@example.com,1953-08-17,Non-binary,456777,上海市,2021-10-07,Silver,App
+CUS-00458,周欣,customer458@example.com,1962-02-23,Female,297616,陕西省,2024-07-29,Bronze,App
+CUS-00459,陈航,customer459@example.com,1988-03-26,Female,106714,北京市,2024-08-19,Bronze,None
+CUS-00460,钱宁,customer460@example.com,2004-03-11,Non-binary,720275,广东省,2019-05-29,Silver,App
+CUS-00461,孙远,customer461@example.com,1995-06-07,Male,259122,四川省,2022-09-11,Bronze,Email
+CUS-00462,杨晴,customer462@example.com,1983-07-19,Female,853741,四川省,2022-01-06,Platinum,SMS
+CUS-00463,赵晴,customer463@example.com,2004-09-30,Male,181484,北京市,2023-01-10,Bronze,SMS
+CUS-00464,杨宁,customer464@example.com,1962-01-09,Prefer not to say,224921,上海市,2019-08-10,Platinum,SMS
+CUS-00465,郑悦,customer465@example.com,1950-09-29,Male,839162,湖北省,2022-12-02,Silver,App
+CUS-00466,刘明,customer466@example.com,2013-05-24,Non-binary,585520,上海市,2018-08-24,Silver,App
+CUS-00467,林远,customer467@example.com,1967-09-08,Non-binary,347806,山东省,2019-05-17,Gold,App
+CUS-00468,林远,customer468@example.com,1971-03-07,Male,499700,浙江省,2021-07-10,Silver,Email
+CUS-00469,孙博,customer469@example.com,2009-06-25,Non-binary,870322,湖北省,2023-10-30,Platinum,SMS
+CUS-00470,李欣,customer470@example.com,1985-06-11,Prefer not to say,542847,北京市,2021-10-24,Bronze,Email
+CUS-00471,吴晴,customer471@example.com,2008-05-25,Non-binary,235450,四川省,2022-07-18,Bronze,Email
+CUS-00472,陈航,customer472@example.com,1963-06-21,Non-binary,505922,浙江省,2021-10-28,Silver,None
+CUS-00473,吴悦,customer473@example.com,1975-01-16,Female,598845,浙江省,2025-01-17,Bronze,None
+CUS-00474,刘航,customer474@example.com,1977-02-09,Female,112488,北京市,2023-09-21,Gold,Email
+CUS-00475,杨宇,customer475@example.com,1958-09-08,Female,221072,陕西省,2021-06-01,Silver,None
+CUS-00476,吴航,customer476@example.com,1964-09-14,Female,533497,湖北省,2020-08-14,Gold,App
+CUS-00477,李晴,customer477@example.com,1962-11-06,Non-binary,279067,湖北省,2024-04-22,Silver,SMS
+CUS-00478,郑博,customer478@example.com,1997-06-05,Non-binary,315204,四川省,2020-06-09,Bronze,SMS
+CUS-00479,郑远,customer479@example.com,1968-09-30,Prefer not to say,599774,四川省,2023-09-29,Bronze,SMS
+CUS-00480,刘宁,customer480@example.com,1958-11-26,Non-binary,738634,北京市,2023-12-18,Bronze,Email
+CUS-00481,陈远,customer481@example.com,1976-02-14,Non-binary,771706,四川省,2024-05-09,Bronze,App
+CUS-00482,吴宁,customer482@example.com,1959-10-03,Prefer not to say,534518,山东省,2018-01-17,Bronze,SMS
+CUS-00483,吴宁,customer483@example.com,1992-11-28,Non-binary,467007,湖北省,2025-02-19,Gold,App
+CUS-00484,刘宇,customer484@example.com,1975-01-24,Prefer not to say,350531,湖北省,2022-06-05,Silver,SMS
+CUS-00485,赵晴,customer485@example.com,1987-12-28,Male,607119,湖北省,2020-07-08,Platinum,Email
+CUS-00486,周宇,customer486@example.com,1971-08-27,Non-binary,730538,广东省,2023-05-02,Silver,App
+CUS-00487,钱宁,customer487@example.com,1962-11-30,Non-binary,679618,陕西省,2022-08-04,Bronze,Email
+CUS-00488,赵悦,customer488@example.com,1993-06-02,Non-binary,877805,湖北省,2021-11-22,Bronze,SMS
+CUS-00489,赵欣,customer489@example.com,2008-10-07,Non-binary,324215,上海市,2021-02-13,Platinum,Email
+CUS-00490,陈远,customer490@example.com,2006-08-02,Prefer not to say,629501,湖北省,2025-01-06,Gold,None
+CUS-00491,吴晨,customer491@example.com,1965-07-19,Non-binary,667747,浙江省,2018-09-21,Gold,Email
+CUS-00492,赵琳,customer492@example.com,1980-08-20,Prefer not to say,728730,湖北省,2024-12-25,Silver,SMS
+CUS-00493,赵妍,customer493@example.com,1953-02-01,Non-binary,774953,广东省,2021-12-19,Gold,App
+CUS-00494,刘远,customer494@example.com,2003-11-21,Prefer not to say,326616,上海市,2020-03-24,Platinum,None
+CUS-00495,王远,customer495@example.com,2011-07-01,Female,322998,北京市,2023-08-09,Gold,App
+CUS-00496,林晨,customer496@example.com,1967-08-16,Non-binary,221335,上海市,2022-07-23,Bronze,Email
+CUS-00497,吴欣,customer497@example.com,1980-09-13,Prefer not to say,265690,浙江省,2024-05-03,Silver,None
+CUS-00498,杨远,customer498@example.com,1988-09-25,Prefer not to say,661700,北京市,2025-03-28,Bronze,SMS
+CUS-00499,林晨,customer499@example.com,1967-08-23,Non-binary,238455,浙江省,2019-08-11,Gold,None
+CUS-00500,孙悦,customer500@example.com,1976-06-29,Prefer not to say,305424,北京市,2022-04-09,Gold,SMS
+CUS-00501,林明,customer501@example.com,1952-11-22,Non-binary,441909,浙江省,2019-02-14,Bronze,SMS
+CUS-00502,吴宇,customer502@example.com,1954-08-02,Male,685102,浙江省,2024-01-10,Silver,App
+CUS-00503,钱航,customer503@example.com,1965-08-11,Non-binary,273599,四川省,2022-12-04,Gold,SMS
+CUS-00504,李航,customer504@example.com,1966-12-14,Male,642939,陕西省,2021-02-18,Silver,Email
+CUS-00505,吴宇,customer505@example.com,2003-04-30,Prefer not to say,334469,湖北省,2022-12-15,Silver,SMS
+CUS-00506,郑妍,customer506@example.com,1995-11-15,Male,609061,陕西省,2021-01-31,Silver,Email
+CUS-00507,周欣,customer507@example.com,2017-06-19,Prefer not to say,664674,上海市,2024-02-19,Gold,SMS
+CUS-00508,周宇,customer508@example.com,1969-06-12,Male,599919,上海市,2023-09-12,Bronze,Email
+CUS-00509,刘晴,customer509@example.com,1986-07-04,Non-binary,818519,陕西省,2022-12-19,Silver,None
+CUS-00510,刘欣,customer510@example.com,1992-04-22,Non-binary,326805,北京市,2023-04-02,Silver,App
+CUS-00511,钱航,customer511@example.com,1992-08-12,Male,373326,四川省,2023-11-11,Gold,Email
+CUS-00512,刘晴,customer512@example.com,1982-01-10,Non-binary,703834,浙江省,2019-10-23,Silver,Email
+CUS-00513,吴宇,customer513@example.com,1991-05-30,Non-binary,519151,四川省,2018-07-10,Gold,App
+CUS-00514,杨博,customer514@example.com,1971-08-16,Female,690241,湖北省,2024-04-19,Bronze,SMS
+CUS-00515,吴航,customer515@example.com,1992-08-25,Female,345875,北京市,2020-04-12,Platinum,App
+CUS-00516,周琳,customer516@example.com,1958-05-10,Non-binary,688204,浙江省,2019-08-20,Platinum,SMS
+CUS-00517,杨博,customer517@example.com,2010-02-04,Female,323153,陕西省,2023-05-29,Bronze,SMS
+CUS-00518,林琳,customer518@example.com,2009-10-12,Non-binary,854731,浙江省,2023-06-05,Platinum,Email
+CUS-00519,李宇,customer519@example.com,2015-12-26,Prefer not to say,389367,广东省,2024-09-07,Silver,Email
+CUS-00520,孙宁,customer520@example.com,2017-10-13,Prefer not to say,319004,山东省,2025-03-11,Gold,App
+CUS-00521,吴晴,customer521@example.com,2002-02-06,Prefer not to say,279477,广东省,2021-07-14,Bronze,None
+CUS-00522,杨悦,customer522@example.com,1964-12-01,Female,582958,陕西省,2022-12-27,Bronze,App
+CUS-00523,陈妍,customer523@example.com,2013-09-29,Non-binary,113778,上海市,2018-08-15,Platinum,Email
+CUS-00524,刘宁,customer524@example.com,1989-04-05,Non-binary,386023,陕西省,2024-09-01,Bronze,SMS
+CUS-00525,郑琳,customer525@example.com,1993-04-08,Non-binary,484639,广东省,2023-04-29,Silver,None
+CUS-00526,杨远,customer526@example.com,1987-12-13,Male,785371,湖北省,2025-06-25,Silver,App
+CUS-00527,陈琳,customer527@example.com,1971-07-12,Non-binary,213571,湖北省,2022-03-24,Platinum,None
+CUS-00528,周宇,customer528@example.com,1973-05-12,Non-binary,596149,山东省,2025-07-25,Silver,SMS
+CUS-00529,陈宁,customer529@example.com,1965-08-06,Male,891015,浙江省,2024-08-02,Bronze,App
+CUS-00530,钱航,customer530@example.com,1950-02-26,Prefer not to say,142884,湖北省,2020-09-07,Silver,App
+CUS-00531,刘晨,customer531@example.com,2015-06-17,Female,798424,上海市,2021-09-15,Silver,App
+CUS-00532,林明,customer532@example.com,1961-07-25,Female,463946,北京市,2020-09-04,Platinum,App
+CUS-00533,周远,customer533@example.com,1990-12-07,Male,187919,湖北省,2019-05-17,Silver,SMS
+CUS-00534,孙妍,customer534@example.com,2006-11-12,Prefer not to say,534804,四川省,2021-04-05,Silver,SMS
+CUS-00535,赵航,customer535@example.com,2000-10-25,Prefer not to say,766797,广东省,2024-10-20,Silver,None
+CUS-00536,杨航,customer536@example.com,1987-03-08,Prefer not to say,806598,广东省,2021-01-12,Platinum,SMS
+CUS-00537,周航,customer537@example.com,2002-07-05,Prefer not to say,858708,陕西省,2025-01-13,Gold,App
+CUS-00538,杨宇,customer538@example.com,1954-08-03,Non-binary,159974,湖北省,2022-03-10,Bronze,Email
+CUS-00539,刘明,customer539@example.com,1999-07-20,Male,720752,北京市,2020-02-17,Silver,SMS
+CUS-00540,林航,customer540@example.com,1953-06-13,Female,424243,湖北省,2024-07-04,Bronze,App
+CUS-00541,赵悦,customer541@example.com,1979-10-24,Non-binary,726090,北京市,2022-07-10,Bronze,Email
+CUS-00542,郑琳,customer542@example.com,2004-07-12,Female,614619,北京市,2024-07-19,Silver,None
+CUS-00543,林妍,customer543@example.com,1972-08-28,Non-binary,287057,浙江省,2020-11-21,Platinum,SMS
+CUS-00544,周欣,customer544@example.com,1987-12-15,Female,472575,四川省,2018-02-10,Bronze,App
+CUS-00545,周欣,customer545@example.com,1987-02-23,Prefer not to say,125724,北京市,2025-08-02,Gold,SMS
+CUS-00546,钱博,customer546@example.com,1993-03-10,Male,446418,上海市,2023-05-22,Silver,App
+CUS-00547,杨航,customer547@example.com,2012-03-10,Male,671354,浙江省,2021-02-25,Gold,Email
+CUS-00548,杨博,customer548@example.com,1955-07-06,Female,100093,浙江省,2023-02-17,Bronze,None
+CUS-00549,王宇,customer549@example.com,1974-01-10,Female,424123,湖北省,2018-02-12,Gold,SMS
+CUS-00550,王琳,customer550@example.com,2017-10-14,Female,536167,四川省,2018-05-10,Silver,App
+CUS-00551,王欣,customer551@example.com,1986-05-02,Non-binary,449443,湖北省,2022-08-22,Bronze,Email
+CUS-00552,刘晨,customer552@example.com,1967-10-04,Non-binary,314009,湖北省,2021-10-21,Bronze,SMS
+CUS-00553,吴远,customer553@example.com,2004-03-23,Male,260718,北京市,2021-07-26,Silver,None
+CUS-00554,赵欣,customer554@example.com,1963-05-13,Prefer not to say,206651,浙江省,2025-01-23,Platinum,App
+CUS-00555,孙宇,customer555@example.com,2000-12-08,Non-binary,787811,湖北省,2023-08-13,Bronze,None
+CUS-00556,吴晨,customer556@example.com,1986-12-11,Female,508177,上海市,2023-10-07,Gold,None
+CUS-00557,杨博,customer557@example.com,1960-11-25,Non-binary,782999,浙江省,2023-07-16,Silver,SMS
+CUS-00558,林博,customer558@example.com,2018-03-05,Male,423045,湖北省,2024-09-26,Platinum,SMS
+CUS-00559,林宁,customer559@example.com,1951-06-13,Male,516278,北京市,2023-10-16,Platinum,App
+CUS-00560,周晴,customer560@example.com,1983-04-06,Prefer not to say,508443,北京市,2020-12-08,Bronze,App
+CUS-00561,杨宇,customer561@example.com,1961-02-21,Male,203151,北京市,2022-08-12,Platinum,None
+CUS-00562,钱博,customer562@example.com,1951-12-18,Female,519274,上海市,2024-09-11,Silver,None
+CUS-00563,王欣,customer563@example.com,1954-05-16,Non-binary,244320,山东省,2022-08-06,Bronze,None
+CUS-00564,周晴,customer564@example.com,2006-08-17,Female,741744,上海市,2018-05-26,Platinum,SMS
+CUS-00565,刘欣,customer565@example.com,1958-08-20,Male,819609,北京市,2018-02-07,Bronze,None
+CUS-00566,杨远,customer566@example.com,2013-04-04,Non-binary,273212,广东省,2021-05-24,Bronze,None
+CUS-00567,孙晴,customer567@example.com,1967-12-05,Female,286385,陕西省,2025-07-08,Bronze,Email
+CUS-00568,刘晨,customer568@example.com,1963-01-13,Prefer not to say,682100,浙江省,2020-02-17,Gold,Email
+CUS-00569,李远,customer569@example.com,1959-08-28,Prefer not to say,737017,湖北省,2019-08-22,Bronze,None
+CUS-00570,郑悦,customer570@example.com,2007-12-28,Male,223603,山东省,2024-08-07,Silver,SMS
+CUS-00571,杨明,customer571@example.com,1953-08-30,Female,713987,浙江省,2022-03-18,Bronze,SMS
+CUS-00572,孙欣,customer572@example.com,2012-01-30,Non-binary,571601,广东省,2018-05-22,Silver,App
+CUS-00573,刘妍,customer573@example.com,1985-07-20,Female,294507,浙江省,2025-05-29,Bronze,App
+CUS-00574,陈明,customer574@example.com,2007-09-25,Prefer not to say,715406,广东省,2025-04-05,Bronze,SMS
+CUS-00575,李琳,customer575@example.com,1970-06-05,Non-binary,189777,陕西省,2025-07-07,Silver,Email
+CUS-00576,孙妍,customer576@example.com,1950-09-03,Male,690749,浙江省,2022-04-01,Gold,Email
+CUS-00577,陈航,customer577@example.com,1990-01-30,Female,864810,山东省,2018-02-15,Platinum,None
+CUS-00578,吴博,customer578@example.com,1964-12-03,Prefer not to say,563805,四川省,2021-09-15,Bronze,None
+CUS-00579,杨悦,customer579@example.com,1955-11-21,Female,332584,湖北省,2023-11-30,Bronze,Email
+CUS-00580,赵明,customer580@example.com,2014-05-20,Non-binary,229284,北京市,2025-10-24,Bronze,App
+CUS-00581,赵妍,customer581@example.com,2010-01-06,Non-binary,172451,山东省,2021-09-17,Bronze,SMS
+CUS-00582,王宇,customer582@example.com,1981-04-15,Male,612975,上海市,2018-05-10,Silver,SMS
+CUS-00583,周妍,customer583@example.com,1989-07-31,Non-binary,883142,山东省,2020-12-09,Platinum,Email
+CUS-00584,杨宇,customer584@example.com,1965-05-01,Male,534177,四川省,2020-02-22,Bronze,Email
+CUS-00585,陈宇,customer585@example.com,2017-04-03,Non-binary,835806,湖北省,2021-07-02,Silver,App
+CUS-00586,孙宇,customer586@example.com,1976-01-09,Male,492348,北京市,2025-12-01,Platinum,SMS
+CUS-00587,陈悦,customer587@example.com,1970-11-13,Prefer not to say,712372,山东省,2024-08-07,Silver,None
+CUS-00588,杨悦,customer588@example.com,1970-03-03,Female,223962,北京市,2024-07-14,Bronze,SMS
+CUS-00589,林琳,customer589@example.com,1969-03-05,Non-binary,347531,山东省,2023-11-05,Platinum,Email
+CUS-00590,孙航,customer590@example.com,1978-01-24,Non-binary,194558,四川省,2023-12-08,Silver,SMS
+CUS-00591,吴宇,customer591@example.com,1977-09-29,Prefer not to say,642268,山东省,2019-02-22,Silver,None
+CUS-00592,刘悦,customer592@example.com,1959-01-14,Female,689645,浙江省,2025-06-16,Bronze,App
+CUS-00593,吴悦,customer593@example.com,1985-12-07,Prefer not to say,359283,四川省,2023-12-11,Silver,SMS
+CUS-00594,郑晨,customer594@example.com,2011-08-10,Prefer not to say,332558,上海市,2019-12-14,Bronze,SMS
+CUS-00595,孙明,customer595@example.com,1990-06-08,Prefer not to say,143716,广东省,2022-08-05,Silver,None
+CUS-00596,赵晨,customer596@example.com,2004-01-12,Female,758515,湖北省,2018-07-04,Gold,SMS
+CUS-00597,王宇,customer597@example.com,1987-08-03,Prefer not to say,746591,北京市,2018-11-02,Bronze,Email
+CUS-00598,李悦,customer598@example.com,1964-10-10,Non-binary,636114,山东省,2023-07-01,Bronze,None
+CUS-00599,钱航,customer599@example.com,1977-04-26,Male,188080,浙江省,2021-07-03,Silver,Email
+CUS-00600,赵宇,customer600@example.com,1992-12-19,Non-binary,775065,上海市,2018-06-23,Gold,App
+CUS-00601,钱晴,customer601@example.com,2003-04-26,Male,410577,北京市,2025-02-25,Silver,SMS
+CUS-00602,王琳,customer602@example.com,2012-05-26,Non-binary,169757,浙江省,2020-05-04,Silver,App
+CUS-00603,陈宇,customer603@example.com,2009-04-22,Male,144563,上海市,2020-04-29,Bronze,Email
+CUS-00604,郑宁,customer604@example.com,1966-11-02,Female,108088,山东省,2022-09-18,Silver,Email
+CUS-00605,杨远,customer605@example.com,1996-05-13,Male,328227,北京市,2024-08-13,Platinum,Email
+CUS-00606,陈远,customer606@example.com,2017-05-01,Female,618123,四川省,2022-09-06,Platinum,App
+CUS-00607,孙悦,customer607@example.com,1992-08-02,Prefer not to say,510769,四川省,2021-12-17,Platinum,App
+CUS-00608,周欣,customer608@example.com,1971-04-05,Non-binary,439503,湖北省,2020-10-28,Silver,SMS
+CUS-00609,林琳,customer609@example.com,1975-03-16,Female,165112,广东省,2023-08-03,Silver,Email
+CUS-00610,李晨,customer610@example.com,2005-01-31,Male,293909,浙江省,2024-06-12,Platinum,Email
+CUS-00611,吴悦,customer611@example.com,1991-02-21,Non-binary,512662,四川省,2024-01-09,Bronze,Email
+CUS-00612,郑宁,customer612@example.com,1974-05-20,Female,419787,陕西省,2019-08-04,Silver,SMS
+CUS-00613,钱宁,customer613@example.com,2012-04-23,Male,445109,上海市,2022-03-14,Gold,Email
+CUS-00614,王悦,customer614@example.com,2000-08-27,Female,563985,广东省,2023-07-26,Bronze,SMS
+CUS-00615,吴宁,customer615@example.com,1974-01-15,Prefer not to say,857629,广东省,2023-11-12,Gold,None
+CUS-00616,陈晴,customer616@example.com,1969-02-19,Female,799122,湖北省,2018-07-03,Gold,SMS
+CUS-00617,孙博,customer617@example.com,2004-07-07,Prefer not to say,691742,上海市,2020-02-24,Bronze,None
+CUS-00618,周悦,customer618@example.com,1984-09-19,Non-binary,612296,上海市,2019-12-17,Silver,None
+CUS-00619,刘宇,customer619@example.com,1993-01-14,Non-binary,346141,山东省,2018-01-20,Silver,SMS
+CUS-00620,杨博,customer620@example.com,1999-08-03,Prefer not to say,599751,山东省,2024-09-05,Gold,Email
+CUS-00621,郑晨,customer621@example.com,2012-08-22,Female,503748,上海市,2023-10-18,Silver,None
+CUS-00622,周晴,customer622@example.com,1974-07-12,Non-binary,366945,浙江省,2018-09-12,Silver,None
+CUS-00623,吴妍,customer623@example.com,1954-10-20,Male,259770,广东省,2018-11-26,Gold,Email
+CUS-00624,林欣,customer624@example.com,2010-02-24,Non-binary,699134,浙江省,2022-10-18,Bronze,Email
+CUS-00625,陈晴,customer625@example.com,2010-12-09,Male,545665,湖北省,2021-07-23,Platinum,Email
+CUS-00626,陈远,customer626@example.com,1964-08-15,Male,753861,湖北省,2021-06-02,Bronze,App
+CUS-00627,杨宇,customer627@example.com,1956-06-17,Female,548599,上海市,2018-09-03,Gold,App
+CUS-00628,林悦,customer628@example.com,2007-09-24,Male,879923,四川省,2018-01-06,Silver,SMS
+CUS-00629,赵博,customer629@example.com,2005-03-26,Prefer not to say,205562,广东省,2023-09-01,Silver,App
+CUS-00630,李悦,customer630@example.com,1990-01-14,Male,544622,浙江省,2025-06-15,Bronze,None
+CUS-00631,刘明,customer631@example.com,1967-10-16,Male,469062,广东省,2022-08-24,Bronze,SMS
+CUS-00632,陈琳,customer632@example.com,1987-06-03,Female,847775,上海市,2019-04-23,Bronze,SMS
+CUS-00633,林妍,customer633@example.com,1970-04-26,Female,462308,湖北省,2022-11-20,Silver,App
+CUS-00634,李宇,customer634@example.com,1979-03-06,Female,725666,四川省,2021-09-18,Bronze,SMS
+CUS-00635,杨琳,customer635@example.com,1972-01-22,Male,833520,浙江省,2020-11-23,Bronze,Email
+CUS-00636,李晴,customer636@example.com,1967-06-09,Female,757623,山东省,2023-09-21,Bronze,None
+CUS-00637,林悦,customer637@example.com,1994-03-05,Non-binary,152756,上海市,2023-11-28,Bronze,SMS
+CUS-00638,李明,customer638@example.com,1995-04-03,Male,591875,广东省,2023-05-07,Bronze,Email
+CUS-00639,刘明,customer639@example.com,1986-07-16,Male,352655,湖北省,2023-05-26,Silver,Email
+CUS-00640,钱远,customer640@example.com,1974-08-25,Non-binary,688630,山东省,2024-02-18,Platinum,None
+CUS-00641,吴欣,customer641@example.com,1953-04-03,Non-binary,572909,浙江省,2023-07-01,Silver,SMS
+CUS-00642,杨晨,customer642@example.com,2009-04-12,Prefer not to say,194995,上海市,2024-02-03,Silver,SMS
+CUS-00643,孙宇,customer643@example.com,2000-04-29,Male,566477,山东省,2022-12-20,Silver,SMS
+CUS-00644,吴明,customer644@example.com,2012-01-24,Prefer not to say,297393,山东省,2024-01-03,Platinum,App
+CUS-00645,刘宁,customer645@example.com,1994-11-14,Prefer not to say,231533,浙江省,2025-04-25,Bronze,None
+CUS-00646,周欣,customer646@example.com,2003-11-30,Male,687322,北京市,2022-03-26,Bronze,None
+CUS-00647,郑博,customer647@example.com,1998-01-30,Male,370602,上海市,2018-03-12,Bronze,App
+CUS-00648,陈博,customer648@example.com,2012-12-01,Prefer not to say,311736,北京市,2025-09-26,Silver,None
+CUS-00649,吴宇,customer649@example.com,1962-08-09,Female,842433,北京市,2020-05-08,Gold,None
+CUS-00650,孙欣,customer650@example.com,2018-05-28,Prefer not to say,788136,北京市,2022-07-12,Gold,App
+CUS-00651,钱远,customer651@example.com,1984-05-19,Female,198660,广东省,2022-09-02,Bronze,None
+CUS-00652,钱晨,customer652@example.com,1993-12-15,Prefer not to say,580672,上海市,2018-01-06,Bronze,None
+CUS-00653,郑琳,customer653@example.com,1973-03-19,Non-binary,299841,陕西省,2022-03-11,Bronze,None
+CUS-00654,钱晴,customer654@example.com,1952-05-06,Prefer not to say,727556,陕西省,2022-01-20,Silver,Email
+CUS-00655,赵远,customer655@example.com,1952-12-03,Female,325750,山东省,2025-04-14,Bronze,None
+CUS-00656,李宇,customer656@example.com,1990-07-29,Non-binary,449110,山东省,2023-08-08,Bronze,SMS
+CUS-00657,林欣,customer657@example.com,1979-03-18,Prefer not to say,826834,上海市,2019-07-23,Gold,SMS
+CUS-00658,赵博,customer658@example.com,1967-05-11,Male,548388,上海市,2024-06-23,Bronze,Email
+CUS-00659,钱晨,customer659@example.com,1971-11-20,Male,694184,上海市,2019-12-02,Platinum,SMS
+CUS-00660,陈琳,customer660@example.com,1969-11-17,Female,180578,广东省,2019-06-23,Bronze,Email
+CUS-00661,孙悦,customer661@example.com,1999-04-30,Male,120022,北京市,2022-08-03,Platinum,App
+CUS-00662,周明,customer662@example.com,1965-12-18,Female,526783,上海市,2024-09-28,Gold,SMS
+CUS-00663,杨博,customer663@example.com,2008-09-04,Female,215963,山东省,2018-09-10,Silver,SMS
+CUS-00664,赵晴,customer664@example.com,1962-10-13,Male,173955,四川省,2025-03-19,Bronze,None
+CUS-00665,李宇,customer665@example.com,2001-05-17,Prefer not to say,808658,北京市,2019-09-26,Gold,None
+CUS-00666,周博,customer666@example.com,2012-08-16,Female,833228,广东省,2021-09-05,Gold,App
+CUS-00667,刘航,customer667@example.com,1963-02-14,Non-binary,748931,陕西省,2025-03-10,Bronze,App
+CUS-00668,陈远,customer668@example.com,2002-07-09,Prefer not to say,849703,广东省,2019-01-01,Silver,Email
+CUS-00669,李远,customer669@example.com,2003-07-22,Female,127658,山东省,2020-07-31,Gold,App
+CUS-00670,林远,customer670@example.com,1957-09-18,Female,573121,山东省,2019-07-22,Silver,None
+CUS-00671,王晴,customer671@example.com,1999-12-24,Female,282534,陕西省,2023-11-23,Gold,App
+CUS-00672,孙远,customer672@example.com,2017-02-10,Female,290260,陕西省,2022-01-10,Platinum,SMS
+CUS-00673,林悦,customer673@example.com,1995-01-01,Female,474072,浙江省,2019-09-16,Silver,SMS
+CUS-00674,吴晴,customer674@example.com,1982-01-31,Male,887312,山东省,2024-01-05,Bronze,SMS
+CUS-00675,郑航,customer675@example.com,2016-04-04,Non-binary,468961,北京市,2018-02-12,Bronze,SMS
+CUS-00676,吴明,customer676@example.com,1975-12-24,Non-binary,294943,北京市,2024-03-05,Silver,None
+CUS-00677,陈远,customer677@example.com,1987-07-13,Female,420967,北京市,2023-12-25,Silver,SMS
+CUS-00678,林妍,customer678@example.com,1970-05-03,Prefer not to say,698313,四川省,2023-12-13,Gold,None
+CUS-00679,陈宁,customer679@example.com,1976-06-25,Prefer not to say,319476,湖北省,2019-09-20,Silver,Email
+CUS-00680,刘宁,customer680@example.com,2005-01-13,Non-binary,194853,湖北省,2020-05-03,Gold,SMS
+CUS-00681,王远,customer681@example.com,1986-01-22,Male,899834,山东省,2022-08-06,Silver,Email
+CUS-00682,周晴,customer682@example.com,1998-06-28,Male,366846,四川省,2018-09-16,Bronze,None
+CUS-00683,周航,customer683@example.com,1971-10-30,Non-binary,341697,山东省,2020-03-01,Bronze,App
+CUS-00684,陈宁,customer684@example.com,1974-11-05,Male,368704,浙江省,2024-12-30,Silver,App
+CUS-00685,钱博,customer685@example.com,1994-12-05,Non-binary,650238,上海市,2021-02-22,Bronze,App
+CUS-00686,王宇,customer686@example.com,2008-07-10,Prefer not to say,125931,四川省,2024-11-07,Bronze,None
+CUS-00687,林明,customer687@example.com,1968-12-28,Prefer not to say,484393,湖北省,2020-08-16,Bronze,Email
+CUS-00688,杨悦,customer688@example.com,1971-02-08,Prefer not to say,283906,山东省,2019-07-21,Bronze,Email
+CUS-00689,孙宁,customer689@example.com,1975-11-07,Male,106992,上海市,2024-12-15,Gold,None
+CUS-00690,赵明,customer690@example.com,2016-10-10,Female,205379,北京市,2019-12-13,Bronze,None
+CUS-00691,林博,customer691@example.com,1988-03-30,Non-binary,558771,山东省,2019-10-26,Platinum,None
+CUS-00692,周欣,customer692@example.com,2005-03-30,Male,459835,山东省,2021-11-09,Silver,App
+CUS-00693,吴明,customer693@example.com,1995-08-30,Non-binary,102186,山东省,2019-03-10,Bronze,Email
+CUS-00694,杨欣,customer694@example.com,1974-04-15,Prefer not to say,792127,山东省,2022-05-20,Bronze,None
+CUS-00695,李欣,customer695@example.com,1977-01-29,Female,448071,山东省,2019-07-11,Gold,Email
+CUS-00696,钱晴,customer696@example.com,1962-10-02,Non-binary,150199,陕西省,2021-06-06,Silver,App
+CUS-00697,杨晴,customer697@example.com,1979-01-29,Female,195256,广东省,2020-03-17,Silver,None
+CUS-00698,钱航,customer698@example.com,2015-10-05,Non-binary,782633,北京市,2025-12-03,Bronze,SMS
+CUS-00699,李晴,customer699@example.com,1954-08-30,Prefer not to say,246862,陕西省,2024-07-05,Platinum,SMS
+CUS-00700,杨航,customer700@example.com,1965-02-11,Non-binary,781471,广东省,2024-05-11,Silver,None
+CUS-00701,林航,customer701@example.com,1998-09-05,Non-binary,258747,湖北省,2024-08-19,Bronze,SMS
+CUS-00702,孙晨,customer702@example.com,1978-05-16,Non-binary,388838,上海市,2021-08-28,Silver,Email
+CUS-00703,李宇,customer703@example.com,2002-12-04,Prefer not to say,880797,陕西省,2022-06-06,Gold,App
+CUS-00704,吴明,customer704@example.com,1956-10-01,Prefer not to say,444648,陕西省,2022-04-21,Silver,None
+CUS-00705,刘宁,customer705@example.com,2016-03-11,Prefer not to say,584801,四川省,2021-01-27,Silver,App
+CUS-00706,赵妍,customer706@example.com,2014-09-27,Female,864041,浙江省,2019-11-10,Gold,App
+CUS-00707,钱远,customer707@example.com,1955-02-14,Prefer not to say,851995,湖北省,2018-10-03,Silver,None
+CUS-00708,郑航,customer708@example.com,1997-05-17,Female,862982,北京市,2024-02-01,Bronze,SMS
+CUS-00709,刘欣,customer709@example.com,1967-10-19,Female,859642,山东省,2022-04-16,Silver,Email
+CUS-00710,赵晴,customer710@example.com,1954-04-09,Non-binary,310658,山东省,2020-06-02,Gold,Email
+CUS-00711,郑晴,customer711@example.com,1987-12-22,Prefer not to say,851729,陕西省,2025-06-19,Silver,None
+CUS-00712,王妍,customer712@example.com,1956-01-25,Male,216943,浙江省,2019-12-15,Bronze,SMS
+CUS-00713,钱悦,customer713@example.com,2010-08-27,Non-binary,157103,上海市,2025-01-19,Platinum,App
+CUS-00714,王晴,customer714@example.com,1966-02-26,Female,759245,山东省,2022-04-29,Silver,Email
+CUS-00715,钱晨,customer715@example.com,1952-04-07,Female,587528,上海市,2021-02-14,Bronze,App
+CUS-00716,王博,customer716@example.com,1981-03-02,Female,152742,北京市,2022-06-23,Bronze,None
+CUS-00717,孙欣,customer717@example.com,1956-11-28,Female,112585,浙江省,2023-10-20,Bronze,SMS
+CUS-00718,周宁,customer718@example.com,1955-11-09,Male,764248,北京市,2024-09-25,Bronze,Email
+CUS-00719,郑宁,customer719@example.com,1998-07-21,Male,295416,广东省,2020-09-10,Bronze,Email
+CUS-00720,刘博,customer720@example.com,1975-04-29,Male,283413,北京市,2022-03-07,Silver,SMS
+CUS-00721,陈琳,customer721@example.com,1986-04-12,Non-binary,883224,北京市,2025-07-12,Platinum,None
+CUS-00722,孙悦,customer722@example.com,1951-07-20,Non-binary,325529,四川省,2023-11-04,Silver,Email
+CUS-00723,赵悦,customer723@example.com,1955-12-20,Prefer not to say,114842,北京市,2019-09-06,Platinum,App
+CUS-00724,杨晨,customer724@example.com,1955-01-05,Male,357442,北京市,2023-06-11,Silver,SMS
+CUS-00725,陈悦,customer725@example.com,2016-05-08,Non-binary,602100,四川省,2020-03-15,Platinum,None
+CUS-00726,钱悦,customer726@example.com,1972-09-26,Prefer not to say,268053,山东省,2023-10-01,Silver,App
+CUS-00727,钱远,customer727@example.com,1969-10-08,Prefer not to say,539668,陕西省,2019-09-29,Gold,Email
+CUS-00728,杨晨,customer728@example.com,2009-10-19,Female,461889,四川省,2019-09-27,Bronze,Email
+CUS-00729,王晴,customer729@example.com,1980-03-18,Female,105050,山东省,2024-05-16,Bronze,Email
+CUS-00730,赵宇,customer730@example.com,2000-02-19,Female,851814,四川省,2024-01-21,Silver,Email
+CUS-00731,林琳,customer731@example.com,2013-09-13,Female,732665,北京市,2023-05-27,Bronze,Email
+CUS-00732,林妍,customer732@example.com,2011-05-03,Male,842792,陕西省,2022-09-04,Platinum,SMS
+CUS-00733,吴航,customer733@example.com,2015-04-26,Female,547916,四川省,2025-01-30,Gold,SMS
+CUS-00734,郑远,customer734@example.com,1977-01-31,Non-binary,782532,山东省,2024-01-13,Bronze,SMS
+CUS-00735,林琳,customer735@example.com,1993-07-28,Female,266848,湖北省,2020-09-12,Silver,SMS
+CUS-00736,刘远,customer736@example.com,1966-06-25,Male,541294,四川省,2019-05-18,Bronze,None
+CUS-00737,王晨,customer737@example.com,1982-11-04,Male,597559,北京市,2025-11-08,Platinum,None
+CUS-00738,王晴,customer738@example.com,1975-10-24,Prefer not to say,541496,四川省,2018-09-08,Gold,Email
+CUS-00739,钱博,customer739@example.com,2005-02-08,Male,456276,山东省,2018-03-02,Bronze,SMS
+CUS-00740,孙宁,customer740@example.com,2008-12-15,Non-binary,862747,北京市,2018-07-15,Bronze,Email
+CUS-00741,孙宇,customer741@example.com,1970-09-30,Non-binary,416790,四川省,2020-11-19,Bronze,App
+CUS-00742,周宁,customer742@example.com,1998-07-01,Male,877022,湖北省,2020-12-31,Gold,App
+CUS-00743,郑宁,customer743@example.com,1963-04-16,Male,677964,浙江省,2024-09-26,Silver,Email
+CUS-00744,赵妍,customer744@example.com,1960-07-29,Female,814583,浙江省,2024-01-01,Bronze,None
+CUS-00745,林远,customer745@example.com,1968-03-29,Female,276752,湖北省,2023-01-23,Silver,None
+CUS-00746,李妍,customer746@example.com,1976-02-11,Male,738483,上海市,2019-10-24,Silver,None
+CUS-00747,孙欣,customer747@example.com,2017-06-20,Non-binary,505762,山东省,2020-08-07,Gold,App
+CUS-00748,王悦,customer748@example.com,1961-11-23,Male,804047,山东省,2019-12-10,Bronze,SMS
+CUS-00749,吴欣,customer749@example.com,1964-08-03,Female,185586,湖北省,2020-05-24,Gold,None
+CUS-00750,陈晴,customer750@example.com,1986-03-11,Male,666447,湖北省,2019-04-06,Gold,None
+CUS-00751,王晴,customer751@example.com,1978-06-15,Male,711474,湖北省,2018-08-18,Silver,App
+CUS-00752,钱欣,customer752@example.com,2012-11-20,Female,210999,陕西省,2018-05-27,Platinum,Email
+CUS-00753,李晨,customer753@example.com,1981-06-15,Prefer not to say,406301,湖北省,2021-04-25,Silver,App
+CUS-00754,杨妍,customer754@example.com,1971-12-01,Female,336752,上海市,2018-10-31,Gold,None
+CUS-00755,赵晴,customer755@example.com,1979-11-03,Female,519362,上海市,2024-11-17,Platinum,Email
+CUS-00756,王悦,customer756@example.com,2004-03-08,Non-binary,270052,陕西省,2025-09-20,Silver,App
+CUS-00757,林明,customer757@example.com,1977-04-27,Female,665876,北京市,2020-05-01,Gold,None
+CUS-00758,吴宇,customer758@example.com,1990-09-03,Male,897334,湖北省,2024-06-22,Silver,None
+CUS-00759,周远,customer759@example.com,1974-08-15,Female,670570,北京市,2023-12-30,Bronze,Email
+CUS-00760,钱悦,customer760@example.com,1968-09-22,Male,358254,陕西省,2019-03-08,Silver,SMS
+CUS-00761,杨宇,customer761@example.com,1962-09-09,Non-binary,320713,山东省,2018-06-08,Gold,None
+CUS-00762,林明,customer762@example.com,1979-02-04,Prefer not to say,165513,山东省,2023-12-03,Silver,Email
+CUS-00763,孙琳,customer763@example.com,1992-10-09,Male,219689,陕西省,2025-08-19,Bronze,App
+CUS-00764,孙妍,customer764@example.com,1951-10-06,Non-binary,302762,北京市,2020-08-09,Gold,App
+CUS-00765,赵博,customer765@example.com,1965-11-18,Female,337218,上海市,2018-07-11,Bronze,None
+CUS-00766,杨博,customer766@example.com,1994-04-03,Prefer not to say,620877,浙江省,2021-09-07,Silver,SMS
+CUS-00767,李航,customer767@example.com,1997-11-14,Prefer not to say,597054,浙江省,2020-08-11,Platinum,Email
+CUS-00768,王宁,customer768@example.com,1971-12-14,Prefer not to say,538115,浙江省,2022-07-15,Gold,Email
+CUS-00769,孙宇,customer769@example.com,1965-07-08,Female,158769,北京市,2025-09-09,Platinum,App
+CUS-00770,吴航,customer770@example.com,1983-03-20,Female,571761,湖北省,2024-11-01,Silver,App
+CUS-00771,王妍,customer771@example.com,1996-05-06,Prefer not to say,266336,上海市,2019-08-11,Silver,Email
+CUS-00772,吴晨,customer772@example.com,1989-03-04,Prefer not to say,347764,浙江省,2023-03-05,Platinum,Email
+CUS-00773,赵航,customer773@example.com,2001-12-13,Male,839712,浙江省,2022-06-18,Gold,Email
+CUS-00774,杨明,customer774@example.com,1979-05-09,Female,703800,山东省,2024-02-22,Silver,Email
+CUS-00775,李悦,customer775@example.com,1975-04-27,Prefer not to say,105984,山东省,2024-10-16,Bronze,None
+CUS-00776,孙明,customer776@example.com,2007-12-23,Prefer not to say,353125,陕西省,2024-02-20,Gold,SMS
+CUS-00777,王航,customer777@example.com,2002-11-19,Male,399404,广东省,2022-04-18,Silver,None
+CUS-00778,赵晴,customer778@example.com,1964-10-22,Female,871730,湖北省,2021-11-28,Bronze,None
+CUS-00779,李晴,customer779@example.com,1966-01-09,Prefer not to say,339912,四川省,2023-10-13,Bronze,None
+CUS-00780,钱欣,customer780@example.com,1980-03-25,Male,515131,湖北省,2025-07-01,Gold,Email
+CUS-00781,杨晴,customer781@example.com,2008-04-14,Male,366417,浙江省,2022-01-12,Bronze,Email
+CUS-00782,陈悦,customer782@example.com,1988-12-07,Prefer not to say,525675,陕西省,2025-11-17,Bronze,App
+CUS-00783,赵航,customer783@example.com,1969-03-31,Female,783081,湖北省,2019-03-20,Bronze,None
+CUS-00784,郑欣,customer784@example.com,1982-12-16,Male,499740,广东省,2020-03-06,Silver,SMS
+CUS-00785,李欣,customer785@example.com,2007-04-23,Non-binary,834275,北京市,2018-10-15,Silver,None
+CUS-00786,钱博,customer786@example.com,1970-08-14,Female,240343,湖北省,2023-12-20,Silver,None
+CUS-00787,赵晴,customer787@example.com,1983-12-27,Male,130855,广东省,2020-03-25,Bronze,App
+CUS-00788,周晴,customer788@example.com,1973-12-11,Female,483794,浙江省,2018-09-01,Bronze,SMS
+CUS-00789,吴航,customer789@example.com,1965-03-07,Male,418878,上海市,2024-06-05,Silver,SMS
+CUS-00790,孙悦,customer790@example.com,1954-07-30,Prefer not to say,877886,广东省,2022-01-14,Gold,None
+CUS-00791,王晴,customer791@example.com,2008-11-21,Prefer not to say,385219,北京市,2018-10-10,Silver,Email
+CUS-00792,孙博,customer792@example.com,2016-07-10,Male,210935,上海市,2022-02-17,Gold,App
+CUS-00793,刘晨,customer793@example.com,1990-05-07,Non-binary,724862,湖北省,2018-03-01,Platinum,None
+CUS-00794,吴远,customer794@example.com,1986-06-04,Prefer not to say,529960,湖北省,2025-07-23,Gold,Email
+CUS-00795,郑远,customer795@example.com,1955-03-15,Non-binary,666437,北京市,2024-06-06,Bronze,SMS
+CUS-00796,吴宁,customer796@example.com,1975-03-09,Male,506725,广东省,2022-10-15,Gold,App
+CUS-00797,林远,customer797@example.com,1996-08-03,Non-binary,573735,上海市,2023-06-12,Gold,SMS
+CUS-00798,吴明,customer798@example.com,1989-10-06,Male,274333,上海市,2022-08-14,Platinum,None
+CUS-00799,林琳,customer799@example.com,1970-05-20,Female,391996,四川省,2021-09-02,Gold,Email
+CUS-00800,林宁,customer800@example.com,1976-10-30,Female,855538,四川省,2025-06-09,Silver,None
+CUS-00801,林欣,customer801@example.com,2009-08-15,Female,405717,山东省,2023-06-24,Platinum,SMS
+CUS-00802,吴欣,customer802@example.com,2013-03-12,Prefer not to say,852964,浙江省,2025-07-29,Gold,Email
+CUS-00803,郑远,customer803@example.com,1956-04-04,Female,265481,上海市,2020-11-11,Platinum,App
+CUS-00804,林航,customer804@example.com,2015-11-13,Male,733529,陕西省,2023-03-02,Bronze,None
+CUS-00805,刘航,customer805@example.com,2003-11-08,Non-binary,723137,浙江省,2025-03-03,Silver,App
+CUS-00806,杨晴,customer806@example.com,1999-02-19,Non-binary,630738,山东省,2020-08-07,Platinum,App
+CUS-00807,吴欣,customer807@example.com,1959-06-11,Female,831337,浙江省,2023-05-05,Gold,SMS
+CUS-00808,赵妍,customer808@example.com,1999-02-25,Male,112053,湖北省,2020-02-03,Bronze,Email
+CUS-00809,杨明,customer809@example.com,1972-11-18,Non-binary,207007,陕西省,2018-08-07,Silver,None
+CUS-00810,孙明,customer810@example.com,1982-01-09,Male,664578,广东省,2022-05-13,Silver,None
+CUS-00811,王明,customer811@example.com,1997-08-20,Female,247870,北京市,2020-06-04,Silver,SMS
+CUS-00812,孙航,customer812@example.com,1978-05-18,Male,837332,四川省,2020-04-08,Bronze,App
+CUS-00813,刘宁,customer813@example.com,1980-01-05,Prefer not to say,802085,陕西省,2018-08-01,Silver,Email
+CUS-00814,李妍,customer814@example.com,2009-04-05,Prefer not to say,331400,广东省,2020-01-28,Silver,Email
+CUS-00815,林博,customer815@example.com,1970-03-04,Non-binary,511461,浙江省,2022-05-18,Platinum,SMS
+CUS-00816,赵琳,customer816@example.com,1958-09-05,Prefer not to say,188195,山东省,2024-05-23,Bronze,None
+CUS-00817,赵博,customer817@example.com,2017-03-03,Non-binary,128139,湖北省,2020-04-03,Gold,Email
+CUS-00818,刘悦,customer818@example.com,1989-08-12,Non-binary,417439,浙江省,2024-09-26,Bronze,Email
+CUS-00819,郑悦,customer819@example.com,1951-01-20,Non-binary,352449,上海市,2019-10-23,Gold,Email
+CUS-00820,钱远,customer820@example.com,2009-10-04,Male,546205,山东省,2024-12-18,Bronze,Email
+CUS-00821,赵博,customer821@example.com,1985-05-03,Prefer not to say,638675,湖北省,2023-09-14,Bronze,SMS
+CUS-00822,杨宇,customer822@example.com,2016-04-01,Prefer not to say,851996,山东省,2019-09-01,Platinum,SMS
+CUS-00823,钱晨,customer823@example.com,2004-05-07,Male,530871,山东省,2018-03-02,Silver,None
+CUS-00824,李航,customer824@example.com,1996-05-14,Female,140000,四川省,2020-08-09,Gold,Email
+CUS-00825,赵远,customer825@example.com,1951-06-12,Female,595444,广东省,2020-10-14,Gold,SMS
+CUS-00826,陈晴,customer826@example.com,1960-05-10,Non-binary,520047,北京市,2019-06-01,Platinum,Email
+CUS-00827,林宁,customer827@example.com,1996-02-19,Female,401602,四川省,2021-10-25,Platinum,SMS
+CUS-00828,李宁,customer828@example.com,2013-07-16,Female,501346,陕西省,2020-08-04,Silver,SMS
+CUS-00829,吴欣,customer829@example.com,1967-07-27,Non-binary,653038,山东省,2023-04-11,Platinum,App
+CUS-00830,吴欣,customer830@example.com,1951-09-01,Non-binary,375697,北京市,2021-03-22,Bronze,None
+CUS-00831,刘晴,customer831@example.com,1977-01-03,Non-binary,730274,湖北省,2021-07-19,Bronze,Email
+CUS-00832,王博,customer832@example.com,1961-03-13,Non-binary,484010,四川省,2023-01-06,Platinum,Email
+CUS-00833,吴宁,customer833@example.com,2006-12-09,Prefer not to say,418951,四川省,2018-04-09,Bronze,Email
+CUS-00834,刘欣,customer834@example.com,1975-07-17,Prefer not to say,100167,湖北省,2025-08-11,Silver,None
+CUS-00835,周悦,customer835@example.com,1950-08-06,Prefer not to say,807254,浙江省,2019-03-06,Silver,App
+CUS-00836,杨妍,customer836@example.com,1980-12-19,Male,338568,上海市,2023-12-09,Bronze,App
+CUS-00837,刘航,customer837@example.com,1970-05-04,Male,145366,四川省,2022-08-18,Gold,Email
+CUS-00838,刘远,customer838@example.com,2014-10-23,Non-binary,239209,四川省,2021-09-20,Silver,Email
+CUS-00839,王琳,customer839@example.com,1992-03-11,Prefer not to say,814284,北京市,2022-04-08,Platinum,App
+CUS-00840,吴琳,customer840@example.com,2015-10-25,Prefer not to say,200292,上海市,2022-11-12,Bronze,App
+CUS-00841,郑明,customer841@example.com,1969-03-11,Female,239400,湖北省,2025-01-03,Silver,App
+CUS-00842,陈博,customer842@example.com,1972-08-28,Non-binary,691502,北京市,2025-05-16,Gold,None
+CUS-00843,李琳,customer843@example.com,2003-05-23,Male,392904,山东省,2024-03-04,Platinum,SMS
+CUS-00844,赵博,customer844@example.com,1977-01-09,Prefer not to say,589971,陕西省,2022-04-27,Bronze,SMS
+CUS-00845,吴宇,customer845@example.com,2004-08-20,Female,153370,广东省,2022-08-13,Bronze,SMS
+CUS-00846,孙悦,customer846@example.com,1992-01-31,Non-binary,456498,山东省,2022-10-09,Bronze,SMS
+CUS-00847,郑琳,customer847@example.com,1984-06-12,Prefer not to say,689753,北京市,2018-06-01,Bronze,SMS
+CUS-00848,王晨,customer848@example.com,1950-06-06,Non-binary,518070,山东省,2020-08-20,Silver,Email
+CUS-00849,钱晨,customer849@example.com,1983-11-06,Prefer not to say,583909,上海市,2018-03-04,Bronze,App
+CUS-00850,赵悦,customer850@example.com,2009-05-08,Female,776412,湖北省,2020-09-16,Platinum,Email
+CUS-00851,杨欣,customer851@example.com,2002-10-08,Prefer not to say,313750,湖北省,2020-10-25,Gold,App
+CUS-00852,陈欣,customer852@example.com,2001-11-07,Male,444637,湖北省,2025-04-29,Gold,Email
+CUS-00853,刘远,customer853@example.com,1971-10-10,Prefer not to say,809181,四川省,2022-08-05,Silver,None
+CUS-00854,周航,customer854@example.com,1970-07-19,Prefer not to say,772222,上海市,2018-07-13,Bronze,App
+CUS-00855,陈晨,customer855@example.com,1966-08-12,Male,507119,浙江省,2020-10-28,Gold,SMS
+CUS-00856,赵悦,customer856@example.com,1955-10-09,Non-binary,158562,浙江省,2020-10-30,Platinum,App
+CUS-00857,郑妍,customer857@example.com,1962-04-02,Female,843993,北京市,2024-05-31,Bronze,App
+CUS-00858,赵晴,customer858@example.com,1994-07-16,Female,243015,北京市,2020-01-25,Platinum,SMS
+CUS-00859,赵琳,customer859@example.com,2009-11-01,Prefer not to say,425867,上海市,2020-06-08,Silver,Email
+CUS-00860,王晴,customer860@example.com,1998-04-05,Prefer not to say,575705,广东省,2024-12-14,Bronze,Email
+CUS-00861,王宇,customer861@example.com,2001-03-24,Male,390735,上海市,2019-07-01,Gold,Email
+CUS-00862,林明,customer862@example.com,2003-06-02,Male,265036,北京市,2024-04-10,Silver,None
+CUS-00863,周晨,customer863@example.com,1989-08-01,Non-binary,772534,浙江省,2023-09-04,Silver,None
+CUS-00864,杨航,customer864@example.com,1992-12-26,Non-binary,122582,广东省,2023-05-14,Bronze,App
+CUS-00865,孙明,customer865@example.com,1955-03-27,Prefer not to say,176164,上海市,2018-07-03,Bronze,Email
+CUS-00866,赵航,customer866@example.com,2002-10-14,Female,801678,上海市,2022-02-04,Gold,None
+CUS-00867,李晨,customer867@example.com,1969-02-03,Female,105014,浙江省,2024-03-23,Gold,None
+CUS-00868,王明,customer868@example.com,1959-08-20,Female,358762,广东省,2025-02-02,Bronze,SMS
+CUS-00869,钱远,customer869@example.com,2009-06-21,Prefer not to say,650056,北京市,2025-01-04,Platinum,App
+CUS-00870,李宁,customer870@example.com,1955-12-19,Prefer not to say,564087,山东省,2022-10-06,Silver,None
+CUS-00871,孙宁,customer871@example.com,1991-11-15,Prefer not to say,403725,山东省,2023-04-18,Silver,App
+CUS-00872,周琳,customer872@example.com,1998-10-28,Prefer not to say,152288,陕西省,2024-11-18,Platinum,SMS
+CUS-00873,钱晨,customer873@example.com,1976-09-23,Prefer not to say,659838,广东省,2022-01-25,Gold,Email
+CUS-00874,吴宇,customer874@example.com,1990-10-16,Male,809447,浙江省,2018-09-01,Bronze,SMS
+CUS-00875,林明,customer875@example.com,1969-04-02,Male,377867,北京市,2020-10-29,Bronze,None
+CUS-00876,王晨,customer876@example.com,1978-02-10,Female,746049,四川省,2021-09-28,Platinum,SMS
+CUS-00877,林明,customer877@example.com,1991-11-30,Female,858778,湖北省,2020-05-31,Bronze,App
+CUS-00878,周航,customer878@example.com,1955-10-31,Non-binary,606505,浙江省,2025-07-31,Bronze,App
+CUS-00879,杨远,customer879@example.com,1983-03-25,Prefer not to say,816587,浙江省,2024-12-18,Platinum,SMS
+CUS-00880,王明,customer880@example.com,1994-01-08,Non-binary,424365,山东省,2024-11-18,Bronze,SMS
+CUS-00881,王琳,customer881@example.com,1998-09-10,Male,707516,山东省,2021-12-22,Bronze,SMS
+CUS-00882,周欣,customer882@example.com,2013-01-14,Non-binary,867290,陕西省,2022-10-12,Platinum,None
+CUS-00883,陈悦,customer883@example.com,1979-11-29,Male,715992,湖北省,2020-08-18,Platinum,Email
+CUS-00884,钱宁,customer884@example.com,1959-06-12,Male,219428,陕西省,2024-08-05,Gold,Email
+CUS-00885,钱妍,customer885@example.com,1953-05-19,Prefer not to say,431343,湖北省,2020-03-20,Bronze,None
+CUS-00886,林宁,customer886@example.com,1958-11-30,Prefer not to say,547890,上海市,2021-06-12,Gold,None
+CUS-00887,刘明,customer887@example.com,1973-07-25,Prefer not to say,572481,陕西省,2019-12-30,Silver,None
+CUS-00888,钱琳,customer888@example.com,1996-01-08,Female,708000,北京市,2022-10-11,Platinum,SMS
+CUS-00889,李晴,customer889@example.com,1996-05-10,Male,887542,浙江省,2019-11-18,Gold,None
+CUS-00890,李博,customer890@example.com,1970-05-30,Female,550482,四川省,2024-11-15,Gold,None
+CUS-00891,周宇,customer891@example.com,2005-12-02,Prefer not to say,638381,北京市,2023-02-16,Gold,App
+CUS-00892,赵明,customer892@example.com,1977-06-28,Prefer not to say,463119,山东省,2024-07-22,Bronze,None
+CUS-00893,李宇,customer893@example.com,1971-03-24,Non-binary,403612,陕西省,2025-05-12,Bronze,SMS
+CUS-00894,周远,customer894@example.com,2003-05-07,Female,659678,山东省,2022-12-18,Silver,None
+CUS-00895,杨妍,customer895@example.com,2007-08-28,Female,484629,浙江省,2019-11-02,Gold,SMS
+CUS-00896,王晴,customer896@example.com,2016-01-14,Female,651875,四川省,2018-03-01,Silver,Email
+CUS-00897,杨博,customer897@example.com,1955-03-05,Female,276601,广东省,2018-04-27,Bronze,App
+CUS-00898,孙欣,customer898@example.com,1994-08-06,Male,841188,湖北省,2024-08-05,Bronze,None
+CUS-00899,钱欣,customer899@example.com,2007-10-21,Female,119823,浙江省,2021-04-23,Bronze,App
+CUS-00900,郑宁,customer900@example.com,2006-04-16,Male,368579,山东省,2024-12-30,Bronze,App
+CUS-00901,孙远,customer901@example.com,1999-03-20,Male,695256,浙江省,2020-05-04,Bronze,App
+CUS-00902,孙欣,customer902@example.com,1974-12-14,Male,400696,山东省,2024-03-17,Bronze,App
+CUS-00903,孙欣,customer903@example.com,1982-10-04,Prefer not to say,816483,湖北省,2020-05-30,Gold,App
+CUS-00904,林妍,customer904@example.com,1973-12-17,Non-binary,645701,陕西省,2018-06-01,Platinum,SMS
+CUS-00905,王远,customer905@example.com,1984-09-13,Non-binary,231043,湖北省,2023-10-26,Bronze,Email
+CUS-00906,钱宁,customer906@example.com,2016-01-29,Non-binary,482884,湖北省,2022-05-07,Silver,SMS
+CUS-00907,钱博,customer907@example.com,2007-01-23,Non-binary,249158,山东省,2021-03-10,Platinum,App
+CUS-00908,孙晴,customer908@example.com,1970-11-16,Prefer not to say,552622,陕西省,2025-11-15,Bronze,App
+CUS-00909,吴宇,customer909@example.com,2015-04-16,Prefer not to say,819835,湖北省,2021-05-14,Platinum,SMS
+CUS-00910,刘宇,customer910@example.com,2012-12-15,Non-binary,532569,北京市,2024-03-06,Gold,None
+CUS-00911,孙悦,customer911@example.com,1965-10-28,Female,140406,北京市,2018-12-29,Gold,App
+CUS-00912,孙欣,customer912@example.com,2007-08-31,Prefer not to say,112214,广东省,2018-10-27,Bronze,Email
+CUS-00913,刘博,customer913@example.com,2014-08-05,Prefer not to say,456843,陕西省,2022-11-16,Platinum,None
+CUS-00914,周妍,customer914@example.com,1985-11-29,Male,221868,湖北省,2023-06-18,Silver,None
+CUS-00915,赵宇,customer915@example.com,2003-04-19,Female,440876,四川省,2023-02-11,Silver,SMS
+CUS-00916,赵明,customer916@example.com,1989-10-30,Male,543708,湖北省,2020-05-04,Silver,Email
+CUS-00917,林航,customer917@example.com,1953-03-01,Prefer not to say,334044,四川省,2024-03-18,Silver,SMS
+CUS-00918,赵宇,customer918@example.com,2006-05-16,Prefer not to say,125534,湖北省,2023-03-23,Silver,None
+CUS-00919,吴远,customer919@example.com,1958-05-06,Male,259358,北京市,2022-02-14,Silver,Email
+CUS-00920,赵远,customer920@example.com,1966-02-19,Male,286767,广东省,2022-12-12,Bronze,App
+CUS-00921,周悦,customer921@example.com,1953-02-01,Male,654832,山东省,2021-04-07,Platinum,SMS
+CUS-00922,赵欣,customer922@example.com,1953-08-30,Non-binary,148529,北京市,2025-01-30,Gold,SMS
+CUS-00923,孙航,customer923@example.com,1992-03-26,Female,644783,四川省,2018-10-15,Platinum,None
+CUS-00924,钱晨,customer924@example.com,1999-06-28,Male,560975,陕西省,2023-06-05,Platinum,None
+CUS-00925,李远,customer925@example.com,2012-09-10,Non-binary,221691,上海市,2024-04-25,Bronze,None
+CUS-00926,刘航,customer926@example.com,1998-10-13,Prefer not to say,365995,上海市,2020-05-03,Bronze,None
+CUS-00927,吴妍,customer927@example.com,1954-10-23,Female,684202,湖北省,2021-02-05,Gold,None
+CUS-00928,刘宇,customer928@example.com,2017-10-01,Female,166502,广东省,2024-04-09,Platinum,App
+CUS-00929,孙晴,customer929@example.com,1999-02-26,Non-binary,755661,山东省,2022-05-19,Gold,App
+CUS-00930,杨欣,customer930@example.com,2003-03-04,Prefer not to say,429168,山东省,2018-02-04,Platinum,None
+CUS-00931,陈晨,customer931@example.com,1985-06-10,Non-binary,818193,北京市,2024-07-15,Silver,App
+CUS-00932,钱宁,customer932@example.com,1958-03-18,Prefer not to say,728378,山东省,2023-04-02,Bronze,None
+CUS-00933,周晨,customer933@example.com,1989-06-03,Female,729081,浙江省,2025-10-11,Platinum,App
+CUS-00934,赵远,customer934@example.com,1988-08-19,Female,236314,北京市,2020-11-02,Silver,None
+CUS-00935,林晨,customer935@example.com,1962-12-11,Non-binary,458757,湖北省,2024-07-21,Bronze,Email
+CUS-00936,陈博,customer936@example.com,1967-03-20,Prefer not to say,323377,山东省,2022-11-15,Silver,Email
+CUS-00937,林悦,customer937@example.com,1984-01-26,Prefer not to say,483356,湖北省,2024-10-26,Bronze,Email
+CUS-00938,钱欣,customer938@example.com,1997-09-06,Female,371132,陕西省,2018-11-01,Silver,Email
+CUS-00939,刘宁,customer939@example.com,2008-09-20,Female,883562,山东省,2021-01-24,Gold,App
+CUS-00940,王晴,customer940@example.com,1999-06-29,Female,348326,广东省,2021-11-01,Silver,SMS
+CUS-00941,吴明,customer941@example.com,1971-03-22,Prefer not to say,833852,湖北省,2023-05-30,Gold,SMS
+CUS-00942,李宇,customer942@example.com,1976-07-30,Male,423370,陕西省,2019-05-05,Silver,Email
+CUS-00943,郑晴,customer943@example.com,1977-10-14,Male,266744,四川省,2025-04-29,Bronze,App
+CUS-00944,李晴,customer944@example.com,1963-06-19,Non-binary,669472,陕西省,2022-04-11,Platinum,App
+CUS-00945,吴航,customer945@example.com,1973-01-08,Female,721938,湖北省,2025-10-13,Platinum,Email
+CUS-00946,陈欣,customer946@example.com,2001-01-16,Male,519722,山东省,2024-12-30,Bronze,None
+CUS-00947,王宁,customer947@example.com,1997-09-27,Non-binary,725175,浙江省,2024-02-20,Gold,SMS
+CUS-00948,杨航,customer948@example.com,1989-11-22,Female,738138,山东省,2024-12-20,Silver,None
+CUS-00949,吴博,customer949@example.com,1968-02-05,Male,733318,湖北省,2018-02-01,Platinum,SMS
+CUS-00950,李晨,customer950@example.com,2001-12-22,Prefer not to say,131496,陕西省,2025-05-17,Silver,None
+CUS-00951,孙航,customer951@example.com,2004-02-18,Male,858645,山东省,2019-11-09,Silver,App
+CUS-00952,王宇,customer952@example.com,1982-10-20,Female,496416,山东省,2019-05-23,Bronze,SMS
+CUS-00953,吴博,customer953@example.com,1994-10-12,Female,193170,北京市,2018-11-08,Platinum,None
+CUS-00954,王悦,customer954@example.com,1989-03-23,Female,766353,陕西省,2020-05-22,Platinum,None
+CUS-00955,孙晴,customer955@example.com,2014-09-22,Male,588981,北京市,2024-05-01,Bronze,Email
+CUS-00956,杨远,customer956@example.com,1982-01-20,Prefer not to say,228949,湖北省,2022-06-24,Bronze,Email
+CUS-00957,李琳,customer957@example.com,1989-12-11,Female,422714,四川省,2025-05-26,Silver,App
+CUS-00958,陈晨,customer958@example.com,1979-04-13,Prefer not to say,600747,山东省,2024-01-05,Silver,App
+CUS-00959,赵远,customer959@example.com,1955-09-08,Non-binary,176965,陕西省,2018-08-30,Bronze,None
+CUS-00960,周晴,customer960@example.com,1973-10-19,Prefer not to say,437767,上海市,2021-06-05,Gold,SMS
+CUS-00961,孙明,customer961@example.com,2003-03-25,Female,283930,浙江省,2020-12-31,Bronze,Email
+CUS-00962,吴欣,customer962@example.com,1985-05-23,Prefer not to say,408950,四川省,2020-07-14,Platinum,Email
+CUS-00963,钱晨,customer963@example.com,1992-05-20,Prefer not to say,286525,湖北省,2021-05-03,Silver,App
+CUS-00964,林晨,customer964@example.com,1964-11-30,Female,863475,浙江省,2025-10-30,Platinum,App
+CUS-00965,杨博,customer965@example.com,1963-05-26,Female,634599,陕西省,2024-02-17,Platinum,Email
+CUS-00966,刘妍,customer966@example.com,1957-05-24,Prefer not to say,583284,四川省,2019-04-21,Bronze,App
+CUS-00967,李博,customer967@example.com,2007-11-10,Male,249552,广东省,2020-11-26,Platinum,App
+CUS-00968,周晨,customer968@example.com,2018-01-20,Male,754622,湖北省,2021-02-19,Silver,None
+CUS-00969,陈晴,customer969@example.com,1990-09-30,Female,719966,陕西省,2019-04-17,Silver,SMS
+CUS-00970,孙琳,customer970@example.com,2014-08-07,Prefer not to say,174835,广东省,2022-04-30,Gold,App
+CUS-00971,孙晴,customer971@example.com,2004-05-05,Female,822424,广东省,2018-10-03,Bronze,SMS
+CUS-00972,孙欣,customer972@example.com,1993-12-03,Prefer not to say,875248,陕西省,2023-03-27,Platinum,Email
+CUS-00973,王悦,customer973@example.com,1958-03-28,Male,150446,陕西省,2018-07-15,Platinum,App
+CUS-00974,刘欣,customer974@example.com,1986-02-01,Male,840502,山东省,2022-09-20,Bronze,App
+CUS-00975,赵航,customer975@example.com,1951-11-09,Non-binary,404863,陕西省,2018-11-13,Silver,None
+CUS-00976,吴航,customer976@example.com,2017-11-23,Female,830636,湖北省,2023-07-06,Bronze,App
+CUS-00977,吴宁,customer977@example.com,1981-11-24,Male,396131,山东省,2019-09-12,Platinum,Email
+CUS-00978,杨琳,customer978@example.com,1994-10-10,Prefer not to say,581045,四川省,2020-06-30,Platinum,SMS
+CUS-00979,孙远,customer979@example.com,1950-03-26,Non-binary,644994,浙江省,2018-01-14,Bronze,Email
+CUS-00980,吴博,customer980@example.com,1961-04-09,Male,830774,湖北省,2024-11-06,Silver,Email
+CUS-00981,孙宁,customer981@example.com,2010-12-13,Non-binary,461973,四川省,2018-09-11,Bronze,None
+CUS-00982,陈航,customer982@example.com,2010-11-01,Prefer not to say,462673,四川省,2022-11-22,Gold,None
+CUS-00983,孙博,customer983@example.com,1955-04-05,Male,779402,山东省,2022-10-21,Platinum,App
+CUS-00984,钱妍,customer984@example.com,1959-08-06,Non-binary,624547,山东省,2018-01-26,Gold,App
+CUS-00985,杨欣,customer985@example.com,2016-08-26,Male,689865,四川省,2020-11-24,Silver,None
+CUS-00986,郑晨,customer986@example.com,2004-07-21,Male,889290,北京市,2019-09-17,Gold,App
+CUS-00987,王悦,customer987@example.com,1983-02-15,Prefer not to say,282314,上海市,2024-02-19,Bronze,None
+CUS-00988,林航,customer988@example.com,1988-08-31,Female,303245,北京市,2023-11-30,Bronze,Email
+CUS-00989,林宇,customer989@example.com,1975-02-05,Male,407488,北京市,2019-05-23,Silver,SMS
+CUS-00990,杨远,customer990@example.com,1953-06-07,Male,531110,上海市,2023-11-11,Silver,None
+CUS-00991,吴明,customer991@example.com,1965-11-06,Male,868101,北京市,2020-12-08,Silver,App
+CUS-00992,郑明,customer992@example.com,1955-12-03,Non-binary,142967,广东省,2022-04-13,Silver,App
+CUS-00993,郑晨,customer993@example.com,1986-03-15,Prefer not to say,810204,上海市,2021-12-03,Silver,None
+CUS-00994,林欣,customer994@example.com,1987-11-04,Female,563661,山东省,2025-02-04,Silver,None
+CUS-00995,吴琳,customer995@example.com,1974-05-09,Prefer not to say,139147,上海市,2025-11-23,Silver,Email
+CUS-00996,杨妍,customer996@example.com,1991-06-07,Female,374679,北京市,2020-09-27,Gold,SMS
+CUS-00997,刘明,customer997@example.com,1982-03-18,Non-binary,797254,陕西省,2024-11-27,Silver,None
+CUS-00998,赵宁,customer998@example.com,1991-07-17,Prefer not to say,303588,北京市,2018-03-20,Silver,None
+CUS-00999,钱琳,customer999@example.com,1993-11-21,Female,504210,上海市,2024-06-08,Gold,None
+CUS-01000,钱妍,customer1000@example.com,1957-03-08,Male,357578,四川省,2021-11-03,Platinum,SMS
+CUS-01001,吴航,customer1001@example.com,1968-08-23,Male,412462,北京市,2023-08-31,Platinum,App
+CUS-01002,李航,customer1002@example.com,1989-02-03,Female,324063,山东省,2022-06-08,Silver,SMS
+CUS-01003,郑欣,customer1003@example.com,1962-06-01,Male,181311,北京市,2025-09-16,Gold,App
+CUS-01004,刘悦,customer1004@example.com,2005-02-25,Female,105263,山东省,2025-03-07,Silver,None
+CUS-01005,周明,customer1005@example.com,2015-09-04,Male,687655,上海市,2023-09-06,Silver,Email
+CUS-01006,钱欣,customer1006@example.com,1983-03-22,Male,334495,广东省,2019-02-06,Gold,SMS
+CUS-01007,李晨,customer1007@example.com,1988-07-21,Male,580671,上海市,2025-02-09,Gold,Email
+CUS-01008,李明,customer1008@example.com,1961-06-20,Female,315184,山东省,2023-09-27,Silver,Email
+CUS-01009,杨博,customer1009@example.com,1985-09-29,Prefer not to say,283742,陕西省,2024-11-16,Gold,Email
+CUS-01010,王博,customer1010@example.com,1972-04-05,Female,420128,湖北省,2020-03-08,Bronze,Email
+CUS-01011,孙悦,customer1011@example.com,2006-10-03,Prefer not to say,322038,陕西省,2018-02-07,Bronze,SMS
+CUS-01012,刘妍,customer1012@example.com,1961-09-22,Prefer not to say,253487,广东省,2025-06-09,Silver,SMS
+CUS-01013,杨宁,customer1013@example.com,1995-03-29,Non-binary,210048,浙江省,2018-05-09,Gold,Email
+CUS-01014,钱宇,customer1014@example.com,1950-05-02,Female,467517,广东省,2025-07-10,Silver,App
+CUS-01015,王远,customer1015@example.com,2012-04-27,Prefer not to say,456674,湖北省,2022-02-05,Bronze,None
+CUS-01016,陈航,customer1016@example.com,1950-08-04,Female,594736,广东省,2021-08-18,Platinum,App
+CUS-01017,陈晴,customer1017@example.com,1999-04-05,Male,740542,上海市,2019-06-01,Bronze,App
+CUS-01018,刘晴,customer1018@example.com,1993-08-09,Prefer not to say,654142,湖北省,2021-01-02,Silver,App
+CUS-01019,李妍,customer1019@example.com,1972-08-25,Prefer not to say,783468,广东省,2019-08-25,Platinum,App
+CUS-01020,陈晴,customer1020@example.com,2003-07-05,Non-binary,183865,四川省,2021-07-29,Bronze,Email
+CUS-01021,杨宁,customer1021@example.com,1995-09-18,Non-binary,656010,湖北省,2018-11-13,Gold,App
+CUS-01022,孙宇,customer1022@example.com,1960-07-13,Female,267699,广东省,2019-06-18,Bronze,App
+CUS-01023,钱明,customer1023@example.com,1999-02-22,Male,750225,四川省,2021-09-27,Silver,Email
+CUS-01024,陈航,customer1024@example.com,1988-05-22,Male,245864,湖北省,2018-10-21,Silver,SMS
+CUS-01025,周远,customer1025@example.com,1989-01-30,Non-binary,789468,陕西省,2025-08-02,Bronze,Email
+CUS-01026,李宇,customer1026@example.com,1964-12-17,Female,298386,四川省,2025-10-27,Silver,Email
+CUS-01027,林欣,customer1027@example.com,2000-03-26,Male,618299,山东省,2020-03-30,Silver,Email
+CUS-01028,郑宁,customer1028@example.com,1968-04-08,Female,890682,北京市,2021-07-31,Gold,App
+CUS-01029,孙宁,customer1029@example.com,2017-07-10,Male,363549,四川省,2024-02-27,Bronze,Email
+CUS-01030,钱航,customer1030@example.com,2010-12-09,Female,245165,上海市,2019-07-27,Bronze,App
+CUS-01031,孙晨,customer1031@example.com,2011-05-24,Female,790212,陕西省,2018-07-04,Gold,SMS
+CUS-01032,周博,customer1032@example.com,2016-02-19,Male,758517,四川省,2022-06-30,Silver,Email
+CUS-01033,钱宇,customer1033@example.com,1954-10-14,Prefer not to say,528328,上海市,2018-05-31,Gold,SMS
+CUS-01034,刘远,customer1034@example.com,1950-09-26,Female,121994,广东省,2024-11-03,Silver,None
+CUS-01035,杨宇,customer1035@example.com,1970-09-17,Prefer not to say,200247,浙江省,2019-09-04,Platinum,App
+CUS-01036,李博,customer1036@example.com,1989-08-08,Non-binary,594392,北京市,2022-06-28,Gold,SMS
+CUS-01037,周晴,customer1037@example.com,1987-10-03,Non-binary,647037,四川省,2023-11-27,Gold,None
+CUS-01038,王晴,customer1038@example.com,1961-04-19,Female,288776,浙江省,2023-06-05,Bronze,None
+CUS-01039,王宁,customer1039@example.com,1989-06-01,Non-binary,580327,北京市,2025-01-24,Bronze,App
+CUS-01040,郑远,customer1040@example.com,1955-08-20,Non-binary,869426,山东省,2023-08-06,Bronze,None
+CUS-01041,林博,customer1041@example.com,1971-07-25,Non-binary,600471,四川省,2022-08-20,Gold,None
+CUS-01042,钱晴,customer1042@example.com,1960-06-09,Prefer not to say,537800,北京市,2021-08-31,Platinum,None
+CUS-01043,钱宁,customer1043@example.com,2003-05-10,Prefer not to say,862846,山东省,2024-05-14,Silver,SMS
+CUS-01044,杨妍,customer1044@example.com,1953-06-19,Prefer not to say,150011,浙江省,2023-08-18,Gold,Email
+CUS-01045,林明,customer1045@example.com,1973-10-31,Female,881239,浙江省,2025-09-28,Gold,App
+CUS-01046,吴晴,customer1046@example.com,1970-12-17,Non-binary,343797,山东省,2022-03-28,Bronze,App
+CUS-01047,孙航,customer1047@example.com,2005-02-15,Female,612782,浙江省,2019-05-27,Gold,Email
+CUS-01048,赵远,customer1048@example.com,1952-02-28,Prefer not to say,649412,山东省,2024-10-07,Silver,SMS
+CUS-01049,郑远,customer1049@example.com,2011-08-16,Female,772689,陕西省,2024-05-01,Bronze,App
+CUS-01050,孙琳,customer1050@example.com,1980-02-15,Prefer not to say,713206,陕西省,2018-09-10,Platinum,None
+CUS-01051,李博,customer1051@example.com,1983-12-18,Non-binary,350882,北京市,2025-04-01,Platinum,Email
+CUS-01052,林悦,customer1052@example.com,2005-12-28,Female,332725,广东省,2024-05-29,Bronze,None
+CUS-01053,钱宁,customer1053@example.com,2015-01-03,Non-binary,174028,山东省,2025-01-31,Bronze,Email
+CUS-01054,赵晴,customer1054@example.com,2000-08-21,Non-binary,811157,上海市,2024-07-23,Silver,SMS
+CUS-01055,赵晴,customer1055@example.com,1990-10-18,Non-binary,389073,北京市,2025-06-11,Gold,None
+CUS-01056,林明,customer1056@example.com,1956-06-26,Female,861331,陕西省,2019-03-28,Silver,None
+CUS-01057,郑远,customer1057@example.com,1954-04-23,Non-binary,851063,山东省,2019-05-13,Gold,SMS
+CUS-01058,周悦,customer1058@example.com,1990-10-03,Male,419577,浙江省,2023-07-16,Bronze,None
+CUS-01059,林航,customer1059@example.com,1981-11-22,Prefer not to say,157670,上海市,2024-09-23,Silver,SMS
+CUS-01060,吴宁,customer1060@example.com,1980-05-03,Non-binary,332204,上海市,2022-05-24,Platinum,Email
+CUS-01061,陈宇,customer1061@example.com,2013-01-25,Male,376471,湖北省,2019-06-17,Gold,SMS
+CUS-01062,周晨,customer1062@example.com,1982-11-20,Non-binary,631582,北京市,2025-06-01,Bronze,SMS
+CUS-01063,周欣,customer1063@example.com,1956-11-29,Prefer not to say,263740,北京市,2025-03-18,Bronze,SMS
+CUS-01064,李妍,customer1064@example.com,2004-11-06,Female,589681,湖北省,2024-02-13,Bronze,Email
+CUS-01065,林航,customer1065@example.com,1951-03-29,Prefer not to say,528369,广东省,2024-04-27,Gold,Email
+CUS-01066,李妍,customer1066@example.com,1955-07-27,Male,545544,四川省,2019-07-19,Silver,SMS
+CUS-01067,钱琳,customer1067@example.com,1981-10-10,Female,103302,湖北省,2020-09-26,Platinum,App
+CUS-01068,李悦,customer1068@example.com,1987-06-08,Prefer not to say,796122,山东省,2018-01-13,Silver,Email
+CUS-01069,赵悦,customer1069@example.com,1978-08-10,Female,697212,山东省,2024-01-25,Gold,Email
+CUS-01070,孙晨,customer1070@example.com,1962-07-08,Non-binary,358856,北京市,2020-06-21,Bronze,Email
+CUS-01071,郑远,customer1071@example.com,1991-03-18,Non-binary,218857,广东省,2020-12-09,Silver,SMS
+CUS-01072,吴琳,customer1072@example.com,2006-05-23,Non-binary,757900,陕西省,2023-09-18,Silver,Email
+CUS-01073,周琳,customer1073@example.com,1957-07-05,Prefer not to say,642113,山东省,2021-05-29,Bronze,Email
+CUS-01074,周悦,customer1074@example.com,1978-10-06,Female,877169,浙江省,2024-06-25,Silver,App
+CUS-01075,杨琳,customer1075@example.com,2016-11-24,Female,465591,湖北省,2018-10-14,Silver,SMS
+CUS-01076,陈琳,customer1076@example.com,1964-07-25,Male,482708,北京市,2018-11-06,Bronze,None
+CUS-01077,孙晨,customer1077@example.com,1990-10-16,Prefer not to say,159297,广东省,2025-04-16,Bronze,None
+CUS-01078,杨博,customer1078@example.com,2012-11-08,Prefer not to say,251741,四川省,2019-11-10,Platinum,None
+CUS-01079,钱欣,customer1079@example.com,2008-01-08,Prefer not to say,547717,陕西省,2021-12-24,Gold,None
+CUS-01080,赵博,customer1080@example.com,2011-04-30,Male,185867,北京市,2025-09-13,Platinum,App
+CUS-01081,刘博,customer1081@example.com,2000-03-12,Male,663756,浙江省,2025-02-19,Bronze,None
+CUS-01082,郑欣,customer1082@example.com,2009-08-15,Non-binary,733482,湖北省,2022-04-25,Bronze,None
+CUS-01083,陈远,customer1083@example.com,2011-11-13,Male,419500,四川省,2018-02-13,Silver,SMS
+CUS-01084,林明,customer1084@example.com,1999-07-31,Non-binary,810036,陕西省,2023-08-05,Bronze,Email
+CUS-01085,杨悦,customer1085@example.com,2012-01-05,Non-binary,411103,浙江省,2025-06-02,Silver,SMS
+CUS-01086,孙琳,customer1086@example.com,1991-12-21,Non-binary,769691,湖北省,2024-10-10,Gold,SMS
+CUS-01087,吴悦,customer1087@example.com,1993-04-09,Prefer not to say,407240,上海市,2022-11-30,Platinum,App
+CUS-01088,郑欣,customer1088@example.com,2006-01-20,Prefer not to say,440518,四川省,2021-12-16,Silver,SMS
+CUS-01089,刘妍,customer1089@example.com,2008-02-27,Male,584930,陕西省,2020-06-29,Bronze,SMS
+CUS-01090,杨琳,customer1090@example.com,2014-12-05,Male,605581,广东省,2018-11-18,Silver,None
+CUS-01091,李晨,customer1091@example.com,1957-03-17,Female,858664,广东省,2025-05-21,Bronze,App
+CUS-01092,赵航,customer1092@example.com,1994-11-22,Prefer not to say,761738,上海市,2023-11-15,Gold,None
+CUS-01093,赵琳,customer1093@example.com,1968-03-11,Non-binary,365453,浙江省,2019-05-19,Gold,None
+CUS-01094,林航,customer1094@example.com,2018-03-25,Non-binary,262215,上海市,2022-12-15,Gold,None
+CUS-01095,刘琳,customer1095@example.com,2007-08-15,Female,859048,浙江省,2021-05-28,Silver,SMS
+CUS-01096,钱琳,customer1096@example.com,1998-11-29,Prefer not to say,424382,浙江省,2021-01-12,Bronze,Email
+CUS-01097,林航,customer1097@example.com,1991-01-28,Prefer not to say,180947,陕西省,2025-06-12,Gold,None
+CUS-01098,周宁,customer1098@example.com,1970-11-11,Male,828247,广东省,2022-03-23,Bronze,Email
+CUS-01099,刘晴,customer1099@example.com,1967-06-17,Non-binary,688343,湖北省,2018-04-03,Gold,Email
+CUS-01100,王琳,customer1100@example.com,2014-10-19,Male,340955,四川省,2024-12-12,Bronze,None
+CUS-01101,郑宁,customer1101@example.com,2011-01-09,Prefer not to say,471578,陕西省,2020-03-27,Platinum,None
+CUS-01102,陈航,customer1102@example.com,2002-02-24,Male,324640,山东省,2020-03-23,Gold,Email
+CUS-01103,赵欣,customer1103@example.com,1989-10-08,Female,739919,陕西省,2025-09-18,Platinum,SMS
+CUS-01104,孙欣,customer1104@example.com,1955-06-11,Prefer not to say,362346,广东省,2022-11-03,Gold,SMS
+CUS-01105,周妍,customer1105@example.com,2017-07-26,Female,449316,北京市,2019-07-29,Gold,Email
+CUS-01106,李琳,customer1106@example.com,2005-09-15,Non-binary,329891,上海市,2018-04-20,Silver,App
+CUS-01107,刘晴,customer1107@example.com,1987-07-06,Prefer not to say,160588,山东省,2025-08-24,Gold,None
+CUS-01108,刘远,customer1108@example.com,1966-12-08,Male,744026,北京市,2020-01-31,Platinum,SMS
+CUS-01109,吴博,customer1109@example.com,1978-03-26,Prefer not to say,513170,陕西省,2022-10-16,Silver,None
+CUS-01110,赵晨,customer1110@example.com,1956-02-19,Male,486333,广东省,2024-12-08,Silver,None
+CUS-01111,周远,customer1111@example.com,1996-09-30,Non-binary,421449,广东省,2019-03-08,Platinum,Email
+CUS-01112,杨妍,customer1112@example.com,1952-02-12,Female,855882,山东省,2020-07-08,Bronze,None
+CUS-01113,赵宁,customer1113@example.com,2017-04-07,Prefer not to say,440480,湖北省,2020-12-31,Silver,Email
+CUS-01114,李妍,customer1114@example.com,1973-07-06,Non-binary,282026,湖北省,2023-12-21,Silver,Email
+CUS-01115,赵妍,customer1115@example.com,1955-06-15,Prefer not to say,112469,广东省,2021-04-17,Silver,None
+CUS-01116,李明,customer1116@example.com,2000-08-10,Male,218009,浙江省,2022-08-05,Platinum,None
+CUS-01117,王远,customer1117@example.com,2014-03-16,Prefer not to say,219374,湖北省,2020-02-19,Bronze,Email
+CUS-01118,赵琳,customer1118@example.com,1956-08-01,Male,481684,湖北省,2018-12-06,Gold,Email
+CUS-01119,陈妍,customer1119@example.com,2002-07-03,Male,521523,陕西省,2021-09-28,Platinum,SMS
+CUS-01120,周宁,customer1120@example.com,1961-02-16,Prefer not to say,382818,北京市,2022-08-24,Silver,Email
+CUS-01121,孙晨,customer1121@example.com,1981-12-31,Female,659893,浙江省,2025-02-08,Silver,Email
+CUS-01122,钱远,customer1122@example.com,1992-01-15,Prefer not to say,806720,山东省,2023-06-24,Silver,App
+CUS-01123,陈悦,customer1123@example.com,1950-07-14,Prefer not to say,414322,陕西省,2021-01-06,Gold,Email
+CUS-01124,林航,customer1124@example.com,1978-10-03,Prefer not to say,535277,山东省,2024-10-23,Bronze,None
+CUS-01125,孙航,customer1125@example.com,1960-08-01,Non-binary,302515,北京市,2021-07-06,Silver,App
+CUS-01126,陈悦,customer1126@example.com,1974-11-26,Male,521873,四川省,2020-05-02,Bronze,Email
+CUS-01127,孙欣,customer1127@example.com,1998-03-20,Male,421245,四川省,2018-05-14,Gold,App
+CUS-01128,吴妍,customer1128@example.com,1970-12-04,Female,722311,广东省,2024-01-23,Silver,App
+CUS-01129,钱琳,customer1129@example.com,1962-12-15,Male,520165,北京市,2022-01-27,Silver,None
+CUS-01130,钱远,customer1130@example.com,1995-12-31,Female,594436,广东省,2025-02-02,Silver,SMS
+CUS-01131,林明,customer1131@example.com,1965-06-05,Non-binary,180977,四川省,2023-11-29,Silver,None
+CUS-01132,陈悦,customer1132@example.com,1992-06-03,Non-binary,511799,上海市,2025-06-19,Bronze,None
+CUS-01133,孙航,customer1133@example.com,1964-07-02,Male,275429,北京市,2021-04-11,Bronze,None
+CUS-01134,林晴,customer1134@example.com,2001-03-11,Prefer not to say,789301,山东省,2018-04-16,Silver,Email
+CUS-01135,郑航,customer1135@example.com,2008-02-22,Female,159482,四川省,2022-04-05,Silver,Email
+CUS-01136,刘妍,customer1136@example.com,1998-03-19,Non-binary,352395,上海市,2023-10-18,Silver,None
+CUS-01137,李悦,customer1137@example.com,1997-08-26,Prefer not to say,328234,陕西省,2022-07-29,Silver,None
+CUS-01138,郑航,customer1138@example.com,1996-11-19,Female,563178,四川省,2020-04-29,Gold,Email
+CUS-01139,王宁,customer1139@example.com,1997-05-23,Non-binary,316051,浙江省,2019-05-09,Silver,None
+CUS-01140,赵晨,customer1140@example.com,1959-10-14,Female,729177,四川省,2025-01-25,Bronze,None
+CUS-01141,钱妍,customer1141@example.com,2010-03-24,Female,642407,湖北省,2023-09-03,Bronze,None
+CUS-01142,刘航,customer1142@example.com,1976-10-04,Female,633088,浙江省,2024-07-05,Bronze,SMS
+CUS-01143,周悦,customer1143@example.com,1973-11-05,Male,459869,四川省,2025-08-02,Bronze,SMS
+CUS-01144,王晴,customer1144@example.com,2018-02-02,Prefer not to say,321228,广东省,2020-01-31,Silver,Email
+CUS-01145,王宇,customer1145@example.com,2006-09-24,Female,858682,北京市,2018-06-09,Gold,App
+CUS-01146,周晨,customer1146@example.com,2009-02-12,Male,827508,北京市,2021-07-24,Silver,Email
+CUS-01147,林欣,customer1147@example.com,1955-12-03,Male,288765,湖北省,2024-02-15,Silver,None
+CUS-01148,陈晨,customer1148@example.com,1988-06-03,Female,566489,上海市,2021-06-28,Gold,SMS
+CUS-01149,王琳,customer1149@example.com,1954-04-02,Prefer not to say,101726,上海市,2020-03-03,Gold,App
+CUS-01150,陈远,customer1150@example.com,2002-05-25,Non-binary,599010,陕西省,2024-07-22,Bronze,App
+CUS-01151,周悦,customer1151@example.com,1999-08-16,Male,358820,北京市,2024-06-25,Platinum,SMS
+CUS-01152,钱宁,customer1152@example.com,1990-02-18,Male,607661,陕西省,2024-01-09,Platinum,SMS
+CUS-01153,李琳,customer1153@example.com,1970-08-22,Female,312857,山东省,2023-03-29,Silver,App
+CUS-01154,赵妍,customer1154@example.com,1985-03-31,Male,343178,陕西省,2023-07-01,Silver,Email
+CUS-01155,陈宁,customer1155@example.com,1978-04-14,Prefer not to say,519513,四川省,2021-05-06,Bronze,App
+CUS-01156,刘欣,customer1156@example.com,1981-02-24,Female,876952,四川省,2022-08-02,Gold,None
+CUS-01157,陈明,customer1157@example.com,1977-05-17,Prefer not to say,607859,上海市,2025-02-15,Gold,App
+CUS-01158,陈妍,customer1158@example.com,1980-08-07,Male,195146,北京市,2019-08-05,Bronze,SMS
+CUS-01159,赵晨,customer1159@example.com,1963-07-14,Male,356431,北京市,2024-11-03,Bronze,SMS
+CUS-01160,周博,customer1160@example.com,2009-03-31,Non-binary,329408,北京市,2024-12-16,Platinum,Email
+CUS-01161,赵欣,customer1161@example.com,2013-10-25,Female,773128,四川省,2020-05-01,Silver,SMS
+CUS-01162,钱琳,customer1162@example.com,1978-12-16,Female,637781,广东省,2019-09-03,Gold,None
+CUS-01163,王晨,customer1163@example.com,2008-10-15,Prefer not to say,461953,浙江省,2020-10-25,Silver,None
+CUS-01164,周晴,customer1164@example.com,1970-02-18,Male,674015,山东省,2022-03-15,Bronze,None
+CUS-01165,陈远,customer1165@example.com,1962-01-11,Non-binary,838072,浙江省,2025-09-28,Bronze,SMS
+CUS-01166,孙明,customer1166@example.com,2008-10-01,Female,829557,山东省,2021-09-11,Bronze,None
+CUS-01167,赵欣,customer1167@example.com,1986-10-16,Female,473034,上海市,2023-10-15,Gold,App
+CUS-01168,吴晴,customer1168@example.com,1998-01-06,Non-binary,103589,广东省,2019-06-03,Gold,None
+CUS-01169,孙晴,customer1169@example.com,2016-03-23,Prefer not to say,650331,浙江省,2021-04-17,Gold,None
+CUS-01170,陈欣,customer1170@example.com,1960-03-27,Non-binary,813955,四川省,2020-03-01,Silver,App
+CUS-01171,孙明,customer1171@example.com,1953-06-29,Female,315088,广东省,2023-01-23,Silver,App
+CUS-01172,钱明,customer1172@example.com,2012-07-25,Male,298839,四川省,2023-07-28,Platinum,Email
+CUS-01173,李晨,customer1173@example.com,2013-04-07,Male,136937,四川省,2021-02-17,Bronze,SMS
+CUS-01174,王琳,customer1174@example.com,2015-11-16,Male,649584,四川省,2023-06-27,Bronze,Email
+CUS-01175,林悦,customer1175@example.com,1990-11-12,Prefer not to say,885114,上海市,2019-06-09,Platinum,Email
+CUS-01176,吴宇,customer1176@example.com,1991-05-14,Prefer not to say,720596,湖北省,2025-10-27,Platinum,Email
+CUS-01177,陈晴,customer1177@example.com,1979-12-08,Prefer not to say,477037,北京市,2022-04-12,Silver,None
+CUS-01178,刘博,customer1178@example.com,1960-08-30,Male,538445,山东省,2021-06-10,Silver,None
+CUS-01179,赵航,customer1179@example.com,1972-11-10,Non-binary,412668,四川省,2019-11-01,Bronze,App
+CUS-01180,杨妍,customer1180@example.com,1992-03-27,Male,177447,湖北省,2019-11-09,Gold,None
+CUS-01181,钱妍,customer1181@example.com,1989-02-04,Male,751599,广东省,2023-02-24,Silver,Email
+CUS-01182,钱悦,customer1182@example.com,1957-01-27,Prefer not to say,510162,湖北省,2018-02-25,Platinum,Email
+CUS-01183,李欣,customer1183@example.com,2014-12-12,Prefer not to say,122866,山东省,2025-07-20,Gold,Email
+CUS-01184,钱妍,customer1184@example.com,2003-12-15,Male,371226,广东省,2018-12-06,Silver,SMS
+CUS-01185,郑航,customer1185@example.com,1961-10-19,Female,239422,四川省,2018-12-26,Platinum,None
+CUS-01186,郑悦,customer1186@example.com,2006-09-30,Female,471310,北京市,2018-03-06,Silver,None
+CUS-01187,王博,customer1187@example.com,1950-12-26,Prefer not to say,680530,浙江省,2022-05-18,Bronze,None
+CUS-01188,林琳,customer1188@example.com,1986-04-07,Prefer not to say,152840,湖北省,2024-07-04,Silver,SMS
+CUS-01189,赵悦,customer1189@example.com,2011-08-12,Male,868104,浙江省,2019-11-09,Silver,Email
+CUS-01190,王博,customer1190@example.com,1993-12-12,Prefer not to say,632648,陕西省,2019-03-01,Silver,SMS
+CUS-01191,孙博,customer1191@example.com,1997-03-21,Prefer not to say,609836,北京市,2021-02-02,Silver,Email
+CUS-01192,郑晴,customer1192@example.com,1981-02-12,Female,577455,北京市,2021-08-07,Silver,App
+CUS-01193,郑妍,customer1193@example.com,1961-08-09,Non-binary,726397,四川省,2020-05-19,Silver,App
+CUS-01194,周悦,customer1194@example.com,1989-07-24,Female,752455,山东省,2018-08-20,Platinum,App
+CUS-01195,郑琳,customer1195@example.com,2007-11-15,Female,590992,广东省,2021-12-20,Platinum,App
+CUS-01196,刘明,customer1196@example.com,1954-11-11,Non-binary,726220,湖北省,2018-10-22,Bronze,SMS
+CUS-01197,郑明,customer1197@example.com,1965-01-06,Non-binary,726065,上海市,2024-08-02,Silver,App
+CUS-01198,郑晴,customer1198@example.com,1973-01-22,Female,541998,上海市,2018-09-26,Gold,SMS
+CUS-01199,赵明,customer1199@example.com,1958-01-14,Non-binary,369597,北京市,2021-03-03,Silver,None
+CUS-01200,林晴,customer1200@example.com,1966-11-04,Female,663482,广东省,2022-01-31,Bronze,App
+CUS-01201,郑远,customer1201@example.com,1999-02-05,Prefer not to say,814447,上海市,2019-02-23,Bronze,Email
+CUS-01202,郑宇,customer1202@example.com,1971-04-16,Non-binary,500577,浙江省,2020-01-06,Bronze,App
+CUS-01203,杨宁,customer1203@example.com,1986-01-19,Non-binary,193170,广东省,2022-02-16,Bronze,App
+CUS-01204,赵欣,customer1204@example.com,2016-01-09,Prefer not to say,190258,上海市,2018-03-09,Gold,SMS
+CUS-01205,赵明,customer1205@example.com,1952-06-22,Male,850875,广东省,2022-08-10,Gold,App
+CUS-01206,孙妍,customer1206@example.com,2002-02-25,Prefer not to say,562581,广东省,2021-01-17,Silver,Email
+CUS-01207,陈宇,customer1207@example.com,1975-05-31,Male,605786,山东省,2025-07-25,Bronze,App
+CUS-01208,王欣,customer1208@example.com,1994-06-02,Female,862993,山东省,2023-01-13,Platinum,None
+CUS-01209,赵航,customer1209@example.com,2004-08-24,Non-binary,352991,广东省,2018-03-11,Gold,None
+CUS-01210,刘远,customer1210@example.com,1996-11-25,Prefer not to say,486245,北京市,2025-03-19,Bronze,SMS
+CUS-01211,赵宇,customer1211@example.com,1996-02-19,Male,369037,陕西省,2018-08-01,Silver,App
+CUS-01212,郑晨,customer1212@example.com,1960-04-22,Female,290325,湖北省,2023-02-02,Bronze,Email
+CUS-01213,陈明,customer1213@example.com,1966-07-30,Female,549828,浙江省,2020-10-14,Bronze,SMS
+CUS-01214,林琳,customer1214@example.com,2001-09-22,Non-binary,801895,湖北省,2023-03-29,Bronze,Email
+CUS-01215,林妍,customer1215@example.com,1968-02-09,Non-binary,760157,四川省,2024-06-18,Bronze,App
+CUS-01216,郑晴,customer1216@example.com,2002-04-06,Male,618050,广东省,2023-08-15,Platinum,App
+CUS-01217,李宇,customer1217@example.com,1956-03-24,Non-binary,672123,湖北省,2024-11-22,Silver,Email
+CUS-01218,李博,customer1218@example.com,1974-11-26,Non-binary,579597,湖北省,2021-12-25,Bronze,App
+CUS-01219,钱宁,customer1219@example.com,2014-04-13,Female,419585,广东省,2018-09-04,Bronze,App
+CUS-01220,钱宇,customer1220@example.com,1997-01-25,Non-binary,629907,湖北省,2025-12-03,Silver,SMS
+CUS-01221,刘明,customer1221@example.com,2011-07-08,Non-binary,756801,浙江省,2025-01-15,Platinum,None
+CUS-01222,李远,customer1222@example.com,1983-05-04,Female,116866,山东省,2025-08-28,Gold,None
+CUS-01223,赵晴,customer1223@example.com,1966-05-23,Male,589588,陕西省,2019-10-25,Gold,Email
+CUS-01224,陈晨,customer1224@example.com,1964-02-07,Male,645882,陕西省,2019-06-20,Silver,SMS
+CUS-01225,吴悦,customer1225@example.com,1980-06-20,Male,888690,浙江省,2024-10-07,Gold,Email
+CUS-01226,杨琳,customer1226@example.com,2013-10-28,Female,817672,广东省,2022-07-22,Silver,App
+CUS-01227,周琳,customer1227@example.com,2018-03-13,Female,161365,浙江省,2025-10-31,Silver,None
+CUS-01228,刘博,customer1228@example.com,2010-01-21,Female,734704,湖北省,2023-06-20,Silver,Email
+CUS-01229,李明,customer1229@example.com,1983-04-11,Male,100741,山东省,2018-04-30,Gold,App
+CUS-01230,刘欣,customer1230@example.com,1966-03-11,Prefer not to say,467014,四川省,2025-07-07,Platinum,SMS
+CUS-01231,林晨,customer1231@example.com,1980-05-08,Female,569937,北京市,2025-01-10,Bronze,Email
+CUS-01232,林航,customer1232@example.com,2002-05-22,Female,896519,上海市,2021-04-16,Bronze,Email
+CUS-01233,钱晨,customer1233@example.com,1961-09-23,Non-binary,400993,山东省,2023-01-24,Silver,App
+CUS-01234,郑明,customer1234@example.com,1957-11-04,Non-binary,397212,陕西省,2025-04-12,Bronze,None
+CUS-01235,林航,customer1235@example.com,1979-11-02,Male,178474,山东省,2024-01-09,Platinum,SMS
+CUS-01236,郑琳,customer1236@example.com,1966-06-27,Non-binary,373447,陕西省,2025-06-16,Silver,App
+CUS-01237,郑宁,customer1237@example.com,1987-07-31,Prefer not to say,613866,浙江省,2018-04-18,Bronze,None
+CUS-01238,杨明,customer1238@example.com,1984-03-04,Female,445780,广东省,2019-11-24,Gold,None
+CUS-01239,刘妍,customer1239@example.com,2010-03-14,Prefer not to say,846489,广东省,2025-05-05,Bronze,None
+CUS-01240,陈远,customer1240@example.com,1958-08-20,Male,202134,陕西省,2021-04-08,Gold,Email
+CUS-01241,刘宁,customer1241@example.com,1952-06-13,Non-binary,347460,上海市,2023-12-12,Platinum,None
+CUS-01242,王航,customer1242@example.com,1992-10-04,Male,836509,山东省,2025-11-11,Gold,None
+CUS-01243,郑博,customer1243@example.com,2002-02-25,Prefer not to say,443908,北京市,2018-05-26,Silver,App
+CUS-01244,王晨,customer1244@example.com,1983-10-23,Male,298445,山东省,2023-02-15,Bronze,Email
+CUS-01245,周航,customer1245@example.com,1952-05-03,Prefer not to say,357137,上海市,2024-05-29,Platinum,App
+CUS-01246,郑博,customer1246@example.com,1993-11-28,Prefer not to say,522122,陕西省,2023-01-08,Bronze,App
+CUS-01247,陈晴,customer1247@example.com,1980-06-17,Non-binary,155785,陕西省,2025-04-25,Bronze,None
+CUS-01248,林妍,customer1248@example.com,2006-09-02,Male,410234,湖北省,2020-03-05,Silver,App
+CUS-01249,王晨,customer1249@example.com,1994-03-12,Non-binary,414113,湖北省,2021-01-10,Bronze,None
+CUS-01250,林晨,customer1250@example.com,2007-07-18,Male,697826,湖北省,2018-08-06,Bronze,None
+CUS-01251,赵欣,customer1251@example.com,1963-10-04,Female,408991,山东省,2018-11-02,Silver,None
+CUS-01252,陈航,customer1252@example.com,1980-08-06,Female,359885,上海市,2019-01-14,Bronze,App
+CUS-01253,王航,customer1253@example.com,2011-05-09,Female,126294,湖北省,2019-04-13,Bronze,App
+CUS-01254,刘明,customer1254@example.com,1976-08-18,Non-binary,437614,浙江省,2025-08-06,Silver,None
+CUS-01255,杨明,customer1255@example.com,2001-05-03,Prefer not to say,544317,浙江省,2020-01-01,Platinum,None
+CUS-01256,吴晴,customer1256@example.com,2005-06-07,Non-binary,542005,山东省,2020-07-25,Bronze,App
+CUS-01257,钱欣,customer1257@example.com,1957-04-06,Male,461622,北京市,2018-07-09,Platinum,None
+CUS-01258,周晴,customer1258@example.com,1992-11-23,Male,629698,湖北省,2018-09-10,Gold,App
+CUS-01259,吴晴,customer1259@example.com,1955-11-22,Prefer not to say,500992,浙江省,2018-01-31,Platinum,App
+CUS-01260,陈晴,customer1260@example.com,1968-05-30,Male,689968,陕西省,2025-10-30,Silver,None
+CUS-01261,赵欣,customer1261@example.com,1988-09-26,Prefer not to say,152844,陕西省,2020-05-22,Bronze,App
+CUS-01262,赵晨,customer1262@example.com,1961-05-12,Non-binary,407686,湖北省,2022-08-26,Bronze,SMS
+CUS-01263,林悦,customer1263@example.com,1999-01-05,Female,889800,陕西省,2021-10-31,Gold,Email
+CUS-01264,陈晨,customer1264@example.com,1989-02-11,Prefer not to say,381081,北京市,2020-11-01,Bronze,None
+CUS-01265,郑晨,customer1265@example.com,1954-02-08,Male,613033,四川省,2024-10-02,Silver,None
+CUS-01266,陈欣,customer1266@example.com,1965-08-09,Female,898416,四川省,2021-11-03,Bronze,Email
+CUS-01267,杨晴,customer1267@example.com,1974-04-28,Non-binary,794144,浙江省,2022-11-02,Bronze,SMS
+CUS-01268,王妍,customer1268@example.com,1994-06-12,Prefer not to say,162153,广东省,2025-04-03,Silver,App
+CUS-01269,李远,customer1269@example.com,1989-08-24,Prefer not to say,803070,浙江省,2020-04-19,Silver,App
+CUS-01270,孙琳,customer1270@example.com,1963-10-28,Female,899745,北京市,2019-03-27,Bronze,None
+CUS-01271,杨航,customer1271@example.com,1972-09-30,Male,203435,浙江省,2025-08-02,Bronze,App
+CUS-01272,王妍,customer1272@example.com,1975-09-14,Non-binary,217099,浙江省,2021-04-12,Bronze,Email
+CUS-01273,赵博,customer1273@example.com,1974-06-26,Prefer not to say,380925,山东省,2021-11-26,Bronze,App
+CUS-01274,孙宁,customer1274@example.com,1970-06-27,Female,854516,广东省,2021-06-14,Gold,Email
+CUS-01275,吴悦,customer1275@example.com,2004-09-20,Non-binary,648600,广东省,2023-03-27,Silver,App
+CUS-01276,吴悦,customer1276@example.com,1969-12-16,Prefer not to say,813010,山东省,2022-09-14,Bronze,App
+CUS-01277,周航,customer1277@example.com,1995-11-23,Non-binary,455908,浙江省,2021-08-27,Bronze,SMS
+CUS-01278,杨欣,customer1278@example.com,1964-11-12,Male,526570,四川省,2018-06-17,Gold,App
+CUS-01279,吴晴,customer1279@example.com,1966-11-22,Female,442382,广东省,2023-10-05,Silver,SMS
+CUS-01280,李明,customer1280@example.com,1971-12-15,Male,583414,四川省,2022-07-05,Bronze,Email
+CUS-01281,吴航,customer1281@example.com,1993-10-25,Male,319030,四川省,2023-06-29,Platinum,SMS
+CUS-01282,李悦,customer1282@example.com,1951-04-25,Female,551987,北京市,2019-03-21,Bronze,None
+CUS-01283,杨妍,customer1283@example.com,1976-05-31,Male,632800,山东省,2023-01-10,Silver,App
+CUS-01284,王明,customer1284@example.com,2012-06-28,Male,836268,浙江省,2025-11-09,Platinum,SMS
+CUS-01285,王琳,customer1285@example.com,1961-08-26,Male,192883,四川省,2020-10-06,Silver,None
+CUS-01286,赵欣,customer1286@example.com,1966-03-02,Female,840565,四川省,2019-02-23,Gold,App
+CUS-01287,钱博,customer1287@example.com,1967-10-11,Prefer not to say,825126,浙江省,2022-01-10,Bronze,SMS
+CUS-01288,王宇,customer1288@example.com,1995-01-11,Prefer not to say,570932,湖北省,2019-12-16,Bronze,None
+CUS-01289,吴宇,customer1289@example.com,2006-04-27,Non-binary,417197,湖北省,2018-01-01,Gold,App
+CUS-01290,刘悦,customer1290@example.com,1966-07-20,Male,555063,广东省,2021-12-17,Silver,Email
+CUS-01291,李妍,customer1291@example.com,1996-08-19,Female,826189,广东省,2018-02-07,Bronze,SMS
+CUS-01292,钱远,customer1292@example.com,1988-04-30,Male,853680,广东省,2020-03-18,Platinum,App
+CUS-01293,刘宇,customer1293@example.com,1967-09-21,Non-binary,851698,湖北省,2022-08-16,Bronze,App
+CUS-01294,林晴,customer1294@example.com,1982-01-11,Female,355699,浙江省,2019-08-10,Silver,App
+CUS-01295,杨琳,customer1295@example.com,2001-09-06,Female,206880,湖北省,2018-06-15,Gold,SMS
+CUS-01296,刘妍,customer1296@example.com,1964-04-04,Non-binary,632363,湖北省,2018-08-27,Silver,SMS
+CUS-01297,李宇,customer1297@example.com,1995-07-28,Male,714654,上海市,2019-09-15,Platinum,SMS
+CUS-01298,郑琳,customer1298@example.com,1956-04-17,Female,236711,山东省,2022-05-09,Bronze,App
+CUS-01299,钱宇,customer1299@example.com,1989-08-09,Non-binary,250723,上海市,2019-09-30,Silver,None
+CUS-01300,吴明,customer1300@example.com,1990-08-17,Female,597488,上海市,2022-06-02,Silver,SMS
+CUS-01301,陈远,customer1301@example.com,2010-02-17,Prefer not to say,758449,上海市,2023-03-06,Bronze,Email
+CUS-01302,孙欣,customer1302@example.com,1980-11-25,Male,365477,陕西省,2021-02-09,Bronze,SMS
+CUS-01303,周悦,customer1303@example.com,1999-06-24,Non-binary,837515,北京市,2021-06-25,Platinum,Email
+CUS-01304,李悦,customer1304@example.com,1952-03-29,Non-binary,709252,广东省,2023-02-05,Bronze,App
+CUS-01305,李宇,customer1305@example.com,1976-10-26,Male,217602,湖北省,2021-06-18,Bronze,Email
+CUS-01306,赵明,customer1306@example.com,2006-08-02,Female,186531,陕西省,2019-04-13,Bronze,Email
+CUS-01307,李宇,customer1307@example.com,1974-02-16,Non-binary,202980,陕西省,2025-03-24,Silver,Email
+CUS-01308,王宁,customer1308@example.com,1977-04-16,Prefer not to say,707189,浙江省,2019-12-12,Silver,Email
+CUS-01309,郑欣,customer1309@example.com,2001-05-25,Prefer not to say,677257,湖北省,2019-08-20,Gold,Email
+CUS-01310,王悦,customer1310@example.com,1997-05-19,Prefer not to say,620814,浙江省,2019-01-07,Bronze,None
+CUS-01311,钱博,customer1311@example.com,1994-02-23,Female,160286,湖北省,2025-02-01,Gold,SMS
+CUS-01312,李欣,customer1312@example.com,2006-03-14,Male,124596,山东省,2019-11-09,Platinum,SMS
+CUS-01313,郑航,customer1313@example.com,1973-11-26,Male,358606,广东省,2023-10-06,Platinum,SMS
+CUS-01314,郑琳,customer1314@example.com,1963-11-16,Non-binary,733037,四川省,2020-10-14,Silver,None
+CUS-01315,吴晴,customer1315@example.com,1997-11-20,Male,414080,浙江省,2024-08-06,Silver,None
+CUS-01316,钱妍,customer1316@example.com,1965-07-20,Female,337357,上海市,2018-03-31,Bronze,None
+CUS-01317,李悦,customer1317@example.com,1990-08-08,Female,275967,陕西省,2021-03-24,Platinum,SMS
+CUS-01318,王妍,customer1318@example.com,1952-12-09,Prefer not to say,239374,北京市,2021-12-20,Gold,Email
+CUS-01319,王航,customer1319@example.com,1951-08-06,Non-binary,477452,广东省,2021-07-09,Gold,App
+CUS-01320,刘宁,customer1320@example.com,1970-11-29,Female,751882,北京市,2020-03-25,Bronze,None
+CUS-01321,杨宇,customer1321@example.com,1983-12-08,Male,249798,上海市,2021-12-09,Silver,None
+CUS-01322,杨妍,customer1322@example.com,1986-08-30,Prefer not to say,599193,上海市,2020-06-17,Silver,SMS
+CUS-01323,孙妍,customer1323@example.com,1975-10-08,Prefer not to say,774866,四川省,2022-04-22,Silver,Email
+CUS-01324,孙欣,customer1324@example.com,1993-05-24,Non-binary,369886,上海市,2023-05-25,Platinum,Email
+CUS-01325,周欣,customer1325@example.com,1957-11-20,Female,714626,四川省,2024-03-16,Platinum,App
+CUS-01326,周琳,customer1326@example.com,1954-04-09,Male,464752,北京市,2019-08-16,Platinum,SMS
+CUS-01327,吴宇,customer1327@example.com,1969-08-26,Female,281280,广东省,2022-05-26,Silver,SMS
+CUS-01328,陈欣,customer1328@example.com,2003-07-16,Prefer not to say,391091,上海市,2023-11-01,Silver,App
+CUS-01329,吴宇,customer1329@example.com,1988-09-13,Male,221187,湖北省,2018-10-28,Silver,App
+CUS-01330,郑明,customer1330@example.com,2011-05-17,Prefer not to say,351276,湖北省,2025-02-24,Platinum,None
+CUS-01331,李欣,customer1331@example.com,1980-06-11,Non-binary,231694,广东省,2021-02-01,Gold,None
+CUS-01332,周明,customer1332@example.com,1958-03-16,Non-binary,437099,四川省,2019-03-31,Platinum,App
+CUS-01333,刘航,customer1333@example.com,1967-12-22,Male,547048,四川省,2025-10-31,Platinum,SMS
+CUS-01334,杨悦,customer1334@example.com,1983-05-16,Female,807687,广东省,2021-11-28,Silver,SMS
+CUS-01335,李明,customer1335@example.com,1995-03-02,Non-binary,392548,山东省,2023-08-26,Bronze,None
+CUS-01336,林博,customer1336@example.com,1959-10-17,Female,294072,湖北省,2025-01-06,Silver,Email
+CUS-01337,钱晨,customer1337@example.com,1956-09-16,Prefer not to say,155877,广东省,2023-03-22,Platinum,None
+CUS-01338,王晨,customer1338@example.com,1962-11-21,Male,375489,山东省,2022-10-18,Bronze,SMS
+CUS-01339,杨航,customer1339@example.com,1975-02-24,Prefer not to say,219641,上海市,2021-06-02,Gold,None
+CUS-01340,周宇,customer1340@example.com,2013-12-14,Non-binary,703491,上海市,2020-11-22,Gold,None
+CUS-01341,王妍,customer1341@example.com,1982-04-26,Female,163810,北京市,2021-10-28,Platinum,App
+CUS-01342,周航,customer1342@example.com,2000-04-17,Female,246712,上海市,2021-06-15,Silver,App
+CUS-01343,赵明,customer1343@example.com,1986-02-22,Non-binary,307620,广东省,2022-04-09,Silver,Email
+CUS-01344,李欣,customer1344@example.com,1989-07-03,Male,384609,陕西省,2019-09-12,Gold,SMS
+CUS-01345,陈航,customer1345@example.com,1980-04-20,Female,614056,上海市,2020-02-18,Bronze,Email
+CUS-01346,钱悦,customer1346@example.com,1989-11-23,Non-binary,326258,北京市,2020-01-27,Gold,SMS
+CUS-01347,钱欣,customer1347@example.com,1958-11-25,Non-binary,754033,北京市,2020-11-11,Bronze,None
+CUS-01348,杨悦,customer1348@example.com,1956-12-22,Male,748358,陕西省,2020-10-22,Platinum,App
+CUS-01349,赵悦,customer1349@example.com,1986-01-30,Male,737484,北京市,2019-04-18,Silver,SMS
+CUS-01350,陈航,customer1350@example.com,1967-10-03,Male,893977,湖北省,2019-09-04,Silver,Email
+CUS-01351,赵远,customer1351@example.com,2006-01-18,Non-binary,598301,湖北省,2022-10-17,Platinum,SMS
+CUS-01352,陈琳,customer1352@example.com,1981-01-05,Non-binary,678611,四川省,2018-07-16,Gold,Email
+CUS-01353,陈宇,customer1353@example.com,2016-07-12,Non-binary,867515,北京市,2021-06-25,Platinum,SMS
+CUS-01354,陈宇,customer1354@example.com,1970-04-08,Non-binary,195857,浙江省,2019-11-06,Bronze,Email
+CUS-01355,刘晨,customer1355@example.com,1999-06-26,Non-binary,717158,四川省,2018-01-13,Bronze,SMS
+CUS-01356,钱博,customer1356@example.com,2016-09-09,Female,726016,山东省,2023-02-20,Platinum,SMS
+CUS-01357,王晨,customer1357@example.com,1991-09-10,Male,163430,陕西省,2024-06-05,Platinum,SMS
+CUS-01358,赵航,customer1358@example.com,1950-02-04,Female,777876,陕西省,2019-02-17,Silver,None
+CUS-01359,李博,customer1359@example.com,2009-08-11,Male,814211,浙江省,2018-12-15,Silver,None
+CUS-01360,赵悦,customer1360@example.com,1965-08-30,Male,687394,湖北省,2021-09-26,Bronze,Email
+CUS-01361,孙宇,customer1361@example.com,1954-09-23,Prefer not to say,261818,陕西省,2023-04-10,Silver,App
+CUS-01362,杨晴,customer1362@example.com,1984-11-09,Female,460505,广东省,2023-06-30,Platinum,Email
+CUS-01363,李琳,customer1363@example.com,2002-04-08,Prefer not to say,607650,四川省,2018-02-20,Silver,None
+CUS-01364,周悦,customer1364@example.com,2017-01-03,Non-binary,321928,陕西省,2020-04-01,Bronze,Email
+CUS-01365,孙明,customer1365@example.com,2009-11-23,Non-binary,340216,北京市,2018-06-15,Silver,None
+CUS-01366,林明,customer1366@example.com,1970-10-21,Prefer not to say,169013,陕西省,2021-11-07,Gold,App
+CUS-01367,吴妍,customer1367@example.com,1969-08-29,Male,496595,四川省,2021-10-17,Silver,Email
+CUS-01368,刘宇,customer1368@example.com,1999-08-10,Male,474988,浙江省,2021-01-31,Bronze,Email
+CUS-01369,郑晴,customer1369@example.com,1955-12-14,Female,715078,四川省,2024-07-19,Silver,App
+CUS-01370,杨宇,customer1370@example.com,1961-09-18,Non-binary,547084,陕西省,2024-04-16,Bronze,Email
+CUS-01371,钱博,customer1371@example.com,1998-09-03,Male,110453,四川省,2018-05-11,Silver,SMS
+CUS-01372,吴远,customer1372@example.com,1996-04-02,Non-binary,536813,湖北省,2020-09-28,Bronze,SMS
+CUS-01373,郑欣,customer1373@example.com,1978-12-25,Male,596560,湖北省,2021-09-02,Silver,Email
+CUS-01374,吴晨,customer1374@example.com,1977-10-26,Male,307344,陕西省,2024-10-26,Silver,None
+CUS-01375,赵远,customer1375@example.com,1962-10-22,Male,229602,四川省,2023-09-16,Platinum,None
+CUS-01376,李琳,customer1376@example.com,1993-10-05,Non-binary,566155,上海市,2020-01-15,Bronze,SMS
+CUS-01377,钱晴,customer1377@example.com,2012-04-17,Female,546050,陕西省,2020-07-23,Silver,None
+CUS-01378,赵悦,customer1378@example.com,1975-12-23,Male,773345,湖北省,2018-04-26,Bronze,SMS
+CUS-01379,孙远,customer1379@example.com,2001-03-22,Non-binary,324630,湖北省,2019-09-20,Platinum,SMS
+CUS-01380,郑明,customer1380@example.com,1979-04-20,Female,285739,北京市,2019-07-20,Silver,App
+CUS-01381,吴远,customer1381@example.com,2001-11-05,Female,339723,陕西省,2022-11-02,Gold,None
+CUS-01382,周宇,customer1382@example.com,1951-01-31,Non-binary,739972,四川省,2020-02-10,Silver,None
+CUS-01383,郑宁,customer1383@example.com,1984-02-25,Prefer not to say,799508,广东省,2022-03-04,Gold,None
+CUS-01384,周远,customer1384@example.com,1984-12-02,Prefer not to say,385943,四川省,2018-09-10,Silver,App
+CUS-01385,刘晨,customer1385@example.com,2011-03-10,Non-binary,150279,北京市,2018-11-15,Platinum,Email
+CUS-01386,周宁,customer1386@example.com,2010-04-03,Non-binary,434241,四川省,2021-05-06,Silver,Email
+CUS-01387,孙悦,customer1387@example.com,1992-05-05,Male,660788,北京市,2021-08-04,Silver,Email
+CUS-01388,李晨,customer1388@example.com,1978-07-17,Prefer not to say,435326,上海市,2019-12-31,Platinum,SMS
+CUS-01389,周琳,customer1389@example.com,2009-06-19,Non-binary,780634,湖北省,2025-05-03,Silver,SMS
+CUS-01390,杨明,customer1390@example.com,1963-06-10,Male,482160,广东省,2019-06-26,Gold,Email
+CUS-01391,王琳,customer1391@example.com,1988-08-20,Non-binary,398812,北京市,2018-07-11,Gold,None
+CUS-01392,李欣,customer1392@example.com,1976-03-14,Female,565459,北京市,2024-08-31,Bronze,Email
+CUS-01393,林妍,customer1393@example.com,1999-05-15,Female,291240,山东省,2018-11-17,Bronze,Email
+CUS-01394,孙宁,customer1394@example.com,1978-08-23,Non-binary,267371,广东省,2025-11-30,Silver,None
+CUS-01395,林妍,customer1395@example.com,2011-11-24,Prefer not to say,202144,湖北省,2021-10-13,Platinum,None
+CUS-01396,吴琳,customer1396@example.com,1960-11-17,Non-binary,834134,北京市,2023-10-28,Bronze,Email
+CUS-01397,王晴,customer1397@example.com,1982-06-05,Male,428077,浙江省,2023-02-15,Silver,Email
+CUS-01398,杨明,customer1398@example.com,1980-01-04,Non-binary,510418,浙江省,2025-02-16,Platinum,App
+CUS-01399,郑欣,customer1399@example.com,1958-02-19,Non-binary,649900,四川省,2023-11-10,Platinum,SMS
+CUS-01400,吴悦,customer1400@example.com,1984-03-10,Female,733884,北京市,2020-12-26,Bronze,SMS
+CUS-01401,郑妍,customer1401@example.com,1965-01-16,Female,454420,上海市,2024-08-11,Bronze,Email
+CUS-01402,李远,customer1402@example.com,2011-08-27,Male,584320,广东省,2018-09-09,Bronze,SMS
+CUS-01403,郑琳,customer1403@example.com,1958-11-01,Male,555416,广东省,2020-11-26,Bronze,SMS
+CUS-01404,吴航,customer1404@example.com,1993-03-07,Non-binary,265793,浙江省,2020-10-15,Gold,None
+CUS-01405,林明,customer1405@example.com,1997-12-19,Non-binary,388594,浙江省,2020-04-21,Bronze,SMS
+CUS-01406,王悦,customer1406@example.com,2016-03-15,Prefer not to say,610261,陕西省,2019-10-06,Bronze,SMS
+CUS-01407,李明,customer1407@example.com,2014-11-30,Female,551606,四川省,2025-04-29,Bronze,None
+CUS-01408,周宁,customer1408@example.com,1963-04-30,Female,830659,山东省,2019-11-08,Gold,App
+CUS-01409,刘欣,customer1409@example.com,2004-08-03,Non-binary,639930,四川省,2022-02-08,Silver,App
+CUS-01410,钱明,customer1410@example.com,2000-09-27,Prefer not to say,620793,湖北省,2018-09-05,Platinum,App
+CUS-01411,刘琳,customer1411@example.com,1959-09-23,Prefer not to say,666815,山东省,2025-08-20,Silver,None
+CUS-01412,林远,customer1412@example.com,1950-01-15,Male,194984,上海市,2023-05-25,Platinum,None
+CUS-01413,林妍,customer1413@example.com,1963-07-17,Female,545954,山东省,2019-11-24,Silver,SMS
+CUS-01414,王琳,customer1414@example.com,1988-04-26,Female,706477,湖北省,2018-12-29,Bronze,None
+CUS-01415,王博,customer1415@example.com,1982-11-13,Non-binary,696761,湖北省,2021-08-04,Silver,App
+CUS-01416,李琳,customer1416@example.com,2001-06-25,Male,618268,广东省,2021-11-04,Platinum,Email
+CUS-01417,刘晨,customer1417@example.com,1977-09-07,Female,204676,浙江省,2019-07-21,Silver,SMS
+CUS-01418,杨晨,customer1418@example.com,1982-07-23,Non-binary,865412,山东省,2018-07-05,Silver,None
+CUS-01419,刘航,customer1419@example.com,1997-09-04,Prefer not to say,375039,浙江省,2025-11-24,Platinum,App
+CUS-01420,吴晴,customer1420@example.com,1995-04-02,Non-binary,748757,山东省,2023-05-14,Bronze,App
+CUS-01421,陈宁,customer1421@example.com,1968-12-19,Prefer not to say,553233,北京市,2018-09-28,Silver,App
+CUS-01422,孙欣,customer1422@example.com,1970-03-05,Male,686845,山东省,2019-10-25,Gold,None
+CUS-01423,郑宁,customer1423@example.com,1992-08-13,Non-binary,124193,湖北省,2022-02-13,Gold,Email
+CUS-01424,林悦,customer1424@example.com,2018-01-29,Prefer not to say,501735,北京市,2022-01-17,Silver,App
+CUS-01425,林明,customer1425@example.com,1951-09-18,Female,299637,广东省,2023-05-08,Bronze,Email
+CUS-01426,郑宁,customer1426@example.com,1965-08-12,Prefer not to say,892180,四川省,2023-03-11,Platinum,None
+CUS-01427,陈明,customer1427@example.com,1975-01-02,Non-binary,455567,浙江省,2024-02-09,Platinum,None
+CUS-01428,周航,customer1428@example.com,2011-08-22,Prefer not to say,675062,北京市,2021-02-21,Gold,None
+CUS-01429,赵明,customer1429@example.com,2003-12-02,Male,608400,上海市,2022-07-22,Bronze,None
+CUS-01430,陈航,customer1430@example.com,2013-10-22,Prefer not to say,722108,上海市,2020-08-11,Platinum,SMS
+CUS-01431,陈明,customer1431@example.com,1979-04-22,Female,722146,湖北省,2022-01-10,Bronze,None
+CUS-01432,周博,customer1432@example.com,1968-11-20,Non-binary,592673,四川省,2024-03-10,Silver,Email
+CUS-01433,吴宇,customer1433@example.com,1965-12-04,Prefer not to say,528531,上海市,2018-03-03,Bronze,Email
+CUS-01434,赵欣,customer1434@example.com,1981-09-16,Prefer not to say,205041,上海市,2019-12-04,Bronze,SMS
+CUS-01435,杨妍,customer1435@example.com,1952-09-11,Female,801293,陕西省,2025-08-29,Platinum,None
+CUS-01436,林晨,customer1436@example.com,2013-03-24,Prefer not to say,519160,上海市,2020-11-21,Gold,Email
+CUS-01437,吴宁,customer1437@example.com,1977-08-21,Female,157040,广东省,2023-03-12,Silver,Email
+CUS-01438,刘宁,customer1438@example.com,1997-08-14,Female,277539,湖北省,2023-05-26,Silver,None
+CUS-01439,吴明,customer1439@example.com,2006-08-24,Female,268993,上海市,2020-02-16,Silver,Email
+CUS-01440,赵博,customer1440@example.com,2003-05-16,Non-binary,509866,上海市,2025-07-02,Gold,Email
+CUS-01441,郑琳,customer1441@example.com,1974-02-23,Prefer not to say,123160,浙江省,2024-01-20,Bronze,None
+CUS-01442,刘妍,customer1442@example.com,1967-02-04,Prefer not to say,698806,四川省,2018-08-22,Bronze,App
+CUS-01443,钱远,customer1443@example.com,1950-05-03,Female,747969,山东省,2018-11-09,Silver,Email
+CUS-01444,吴博,customer1444@example.com,1974-07-11,Non-binary,406359,上海市,2018-11-04,Silver,App
+CUS-01445,林宁,customer1445@example.com,1996-11-12,Non-binary,337151,湖北省,2022-07-15,Bronze,Email
+CUS-01446,赵远,customer1446@example.com,1977-10-12,Female,394679,浙江省,2018-03-30,Bronze,None
+CUS-01447,赵晨,customer1447@example.com,1952-07-15,Female,511287,四川省,2020-10-15,Silver,App
+CUS-01448,刘琳,customer1448@example.com,1967-04-04,Prefer not to say,187321,陕西省,2019-12-11,Gold,Email
+CUS-01449,刘晨,customer1449@example.com,2009-02-20,Female,503193,上海市,2022-03-01,Bronze,Email
+CUS-01450,钱悦,customer1450@example.com,2008-10-16,Non-binary,402202,湖北省,2019-04-26,Bronze,SMS
+CUS-01451,刘航,customer1451@example.com,2005-07-25,Female,712063,陕西省,2020-10-11,Bronze,None
+CUS-01452,赵宁,customer1452@example.com,1957-12-16,Non-binary,676940,上海市,2024-09-02,Bronze,SMS
+CUS-01453,吴悦,customer1453@example.com,1984-10-20,Male,896825,陕西省,2023-06-14,Bronze,SMS
+CUS-01454,吴宁,customer1454@example.com,1978-05-28,Non-binary,189786,陕西省,2025-03-16,Gold,SMS
+CUS-01455,王航,customer1455@example.com,1973-12-14,Female,298392,湖北省,2018-08-05,Platinum,SMS
+CUS-01456,杨琳,customer1456@example.com,1996-02-29,Male,892979,广东省,2024-10-28,Bronze,None
+CUS-01457,林妍,customer1457@example.com,1980-10-11,Female,777602,广东省,2018-11-29,Platinum,App
+CUS-01458,郑博,customer1458@example.com,1952-02-11,Male,604673,四川省,2025-07-11,Silver,App
+CUS-01459,孙妍,customer1459@example.com,1990-05-19,Non-binary,642036,湖北省,2020-01-12,Bronze,SMS
+CUS-01460,孙航,customer1460@example.com,2003-09-18,Male,134221,上海市,2020-04-30,Silver,SMS
+CUS-01461,林宇,customer1461@example.com,1957-12-06,Non-binary,563174,浙江省,2020-11-20,Bronze,SMS
+CUS-01462,吴远,customer1462@example.com,1997-09-09,Non-binary,128602,湖北省,2023-09-04,Silver,None
+CUS-01463,孙航,customer1463@example.com,2007-04-26,Prefer not to say,828443,陕西省,2018-11-05,Gold,None
+CUS-01464,钱博,customer1464@example.com,1982-03-18,Non-binary,706169,四川省,2020-08-20,Gold,SMS
+CUS-01465,陈欣,customer1465@example.com,2015-09-27,Non-binary,562342,陕西省,2023-09-09,Platinum,App
+CUS-01466,刘悦,customer1466@example.com,1968-04-21,Male,504857,北京市,2022-04-01,Gold,None
+CUS-01467,林悦,customer1467@example.com,1951-01-07,Male,144713,湖北省,2018-09-30,Bronze,App
+CUS-01468,王博,customer1468@example.com,1967-05-13,Prefer not to say,607239,湖北省,2022-11-06,Gold,None
+CUS-01469,李妍,customer1469@example.com,1965-07-12,Male,200059,北京市,2018-05-17,Platinum,None
+CUS-01470,陈博,customer1470@example.com,2009-12-20,Male,181863,湖北省,2021-09-08,Silver,SMS
+CUS-01471,周宇,customer1471@example.com,1967-03-14,Non-binary,880689,浙江省,2024-05-05,Platinum,None
+CUS-01472,孙博,customer1472@example.com,2014-04-18,Male,853343,北京市,2025-09-16,Bronze,None
+CUS-01473,郑琳,customer1473@example.com,1966-03-18,Female,801108,四川省,2020-08-25,Gold,None
+CUS-01474,吴宁,customer1474@example.com,1979-01-05,Prefer not to say,708524,湖北省,2020-06-24,Platinum,SMS
+CUS-01475,周航,customer1475@example.com,2010-04-10,Prefer not to say,546364,山东省,2023-11-23,Platinum,SMS
+CUS-01476,周宇,customer1476@example.com,2011-10-11,Female,699116,上海市,2020-07-27,Gold,Email
+CUS-01477,吴远,customer1477@example.com,1953-06-13,Female,433011,浙江省,2018-04-11,Silver,None
+CUS-01478,王晴,customer1478@example.com,1973-03-04,Female,551270,上海市,2023-11-12,Bronze,None
+CUS-01479,赵欣,customer1479@example.com,1976-03-17,Male,435597,浙江省,2022-02-09,Platinum,SMS
+CUS-01480,林宁,customer1480@example.com,1971-10-20,Prefer not to say,638000,陕西省,2022-05-15,Bronze,App
+CUS-01481,林悦,customer1481@example.com,1958-12-31,Male,188518,四川省,2025-07-25,Bronze,SMS
+CUS-01482,林晴,customer1482@example.com,2009-12-10,Prefer not to say,482654,湖北省,2020-12-26,Bronze,None
+CUS-01483,林琳,customer1483@example.com,2015-11-01,Male,335566,湖北省,2023-11-15,Silver,SMS
+CUS-01484,陈航,customer1484@example.com,2003-12-08,Prefer not to say,589592,上海市,2022-07-07,Platinum,None
+CUS-01485,王明,customer1485@example.com,1983-01-11,Female,586981,陕西省,2018-01-10,Gold,App
+CUS-01486,钱晨,customer1486@example.com,2016-01-03,Prefer not to say,416455,上海市,2024-10-31,Silver,None
+CUS-01487,陈晴,customer1487@example.com,2014-01-05,Female,379233,浙江省,2020-11-18,Bronze,Email
+CUS-01488,陈明,customer1488@example.com,1984-11-22,Female,667247,四川省,2020-05-07,Silver,App
+CUS-01489,王晨,customer1489@example.com,1983-01-19,Male,362349,上海市,2023-02-18,Bronze,None
+CUS-01490,刘欣,customer1490@example.com,1990-01-25,Prefer not to say,468641,山东省,2020-12-30,Bronze,Email
+CUS-01491,王琳,customer1491@example.com,2008-11-16,Non-binary,439999,广东省,2018-12-21,Bronze,SMS
+CUS-01492,吴晴,customer1492@example.com,1988-11-10,Non-binary,151913,广东省,2021-09-25,Bronze,App
+CUS-01493,吴欣,customer1493@example.com,1991-03-06,Female,164961,浙江省,2019-11-16,Silver,None
+CUS-01494,赵悦,customer1494@example.com,2000-07-06,Non-binary,276871,上海市,2023-02-19,Bronze,None
+CUS-01495,杨欣,customer1495@example.com,1989-10-26,Female,506092,广东省,2019-02-12,Silver,Email
+CUS-01496,郑博,customer1496@example.com,1982-06-21,Non-binary,497640,四川省,2021-02-08,Gold,SMS
+CUS-01497,林明,customer1497@example.com,1956-09-19,Non-binary,661257,山东省,2019-07-19,Silver,SMS
+CUS-01498,孙远,customer1498@example.com,2010-03-04,Prefer not to say,460413,四川省,2019-10-30,Silver,SMS
+CUS-01499,钱晴,customer1499@example.com,1972-03-10,Prefer not to say,356474,四川省,2019-03-20,Silver,Email
+CUS-01500,孙晴,customer1500@example.com,2013-04-09,Male,179572,上海市,2023-07-08,Platinum,SMS
+CUS-01501,钱航,customer1501@example.com,1989-07-07,Female,273733,北京市,2025-01-22,Bronze,None
+CUS-01502,吴远,customer1502@example.com,1997-04-06,Female,737674,四川省,2019-12-03,Platinum,None
+CUS-01503,孙晨,customer1503@example.com,1995-09-02,Prefer not to say,856643,四川省,2025-10-15,Bronze,None
+CUS-01504,王妍,customer1504@example.com,1951-06-05,Prefer not to say,687889,浙江省,2024-01-31,Silver,App
+CUS-01505,李宁,customer1505@example.com,2009-05-26,Female,569144,陕西省,2022-03-27,Silver,SMS
+CUS-01506,钱悦,customer1506@example.com,1972-12-27,Female,746132,上海市,2018-03-03,Bronze,App
+CUS-01507,刘欣,customer1507@example.com,1958-03-03,Male,617727,上海市,2021-11-03,Bronze,App
+CUS-01508,刘妍,customer1508@example.com,1988-02-24,Female,556395,陕西省,2024-06-15,Silver,Email
+CUS-01509,李明,customer1509@example.com,1972-07-29,Prefer not to say,433389,北京市,2021-01-22,Silver,Email
+CUS-01510,郑远,customer1510@example.com,1979-12-06,Male,313789,浙江省,2025-03-25,Silver,App
+CUS-01511,王宇,customer1511@example.com,1982-12-21,Male,139364,北京市,2021-03-27,Silver,App
+CUS-01512,刘远,customer1512@example.com,1980-11-09,Female,400874,四川省,2023-10-28,Bronze,SMS
+CUS-01513,郑晴,customer1513@example.com,1971-05-14,Male,785983,陕西省,2025-03-21,Silver,Email
+CUS-01514,刘远,customer1514@example.com,1975-12-24,Female,710218,湖北省,2022-05-07,Silver,None
+CUS-01515,林欣,customer1515@example.com,1963-04-28,Male,655937,浙江省,2018-10-03,Platinum,SMS
+CUS-01516,陈航,customer1516@example.com,1999-08-12,Prefer not to say,158222,山东省,2019-11-13,Bronze,App
+CUS-01517,郑航,customer1517@example.com,1966-07-12,Female,419219,陕西省,2018-11-11,Silver,Email
+CUS-01518,刘妍,customer1518@example.com,1975-06-27,Prefer not to say,380674,四川省,2018-05-31,Gold,None
+CUS-01519,杨宁,customer1519@example.com,1963-03-22,Female,132325,湖北省,2019-05-14,Bronze,Email
+CUS-01520,杨琳,customer1520@example.com,1994-02-01,Female,113394,陕西省,2020-09-26,Bronze,App
+CUS-01521,李远,customer1521@example.com,1982-11-27,Non-binary,797773,上海市,2023-02-06,Bronze,SMS
+CUS-01522,陈欣,customer1522@example.com,2004-07-13,Non-binary,630245,四川省,2022-06-12,Gold,None
+CUS-01523,王晴,customer1523@example.com,1955-01-12,Male,108169,四川省,2023-02-09,Silver,None
+CUS-01524,刘明,customer1524@example.com,1996-03-07,Non-binary,292010,湖北省,2018-03-25,Gold,Email
+CUS-01525,周晴,customer1525@example.com,2003-05-07,Prefer not to say,764297,上海市,2019-10-26,Gold,Email
+CUS-01526,杨晨,customer1526@example.com,1954-02-07,Prefer not to say,863555,山东省,2018-02-20,Platinum,Email
+CUS-01527,陈宇,customer1527@example.com,1987-10-30,Female,287322,广东省,2022-03-28,Bronze,Email
+CUS-01528,李琳,customer1528@example.com,1967-02-21,Female,527605,陕西省,2024-11-22,Silver,Email
+CUS-01529,林博,customer1529@example.com,1970-10-09,Prefer not to say,574603,北京市,2018-01-16,Bronze,App
+CUS-01530,林博,customer1530@example.com,1962-01-16,Male,268304,陕西省,2019-08-20,Bronze,None
+CUS-01531,陈航,customer1531@example.com,1993-09-08,Prefer not to say,673985,四川省,2025-01-15,Silver,SMS
+CUS-01532,吴博,customer1532@example.com,1990-05-28,Non-binary,606188,上海市,2018-07-09,Silver,None
+CUS-01533,王博,customer1533@example.com,1995-05-09,Female,305283,上海市,2023-04-14,Bronze,Email
+CUS-01534,王宁,customer1534@example.com,1963-03-23,Male,526335,山东省,2025-07-31,Gold,None
+CUS-01535,杨博,customer1535@example.com,1992-02-27,Prefer not to say,400243,湖北省,2022-11-24,Gold,App
+CUS-01536,杨妍,customer1536@example.com,1996-11-01,Male,325816,陕西省,2021-11-14,Gold,SMS
+CUS-01537,郑明,customer1537@example.com,1960-12-02,Prefer not to say,218846,山东省,2023-12-19,Bronze,App
+CUS-01538,周宁,customer1538@example.com,1973-02-05,Female,422326,四川省,2021-02-22,Platinum,Email
+CUS-01539,刘妍,customer1539@example.com,2001-11-25,Non-binary,542123,上海市,2019-06-02,Platinum,SMS
+CUS-01540,郑琳,customer1540@example.com,2015-05-21,Male,129791,山东省,2018-11-09,Bronze,SMS
+CUS-01541,吴博,customer1541@example.com,1954-10-28,Non-binary,534663,广东省,2020-05-09,Silver,Email
+CUS-01542,王明,customer1542@example.com,2002-05-06,Female,453684,四川省,2023-11-21,Gold,Email
+CUS-01543,王欣,customer1543@example.com,1964-05-31,Male,842887,浙江省,2018-01-17,Platinum,Email
+CUS-01544,刘明,customer1544@example.com,2004-11-13,Prefer not to say,155857,湖北省,2022-03-06,Bronze,App
+CUS-01545,林晴,customer1545@example.com,1963-11-26,Non-binary,356090,山东省,2018-09-23,Bronze,SMS
+CUS-01546,周明,customer1546@example.com,2015-03-05,Non-binary,734590,广东省,2025-05-08,Silver,None
+CUS-01547,孙晨,customer1547@example.com,1954-12-24,Prefer not to say,788218,陕西省,2018-11-28,Platinum,None
+CUS-01548,孙远,customer1548@example.com,1978-12-18,Male,719723,广东省,2020-09-14,Silver,App
+CUS-01549,陈宇,customer1549@example.com,1974-08-16,Non-binary,489366,陕西省,2025-09-21,Silver,Email
+CUS-01550,刘晴,customer1550@example.com,2016-06-15,Non-binary,273880,四川省,2022-05-20,Silver,Email
+CUS-01551,李宁,customer1551@example.com,1967-01-27,Male,463080,陕西省,2022-06-04,Silver,Email
+CUS-01552,吴宁,customer1552@example.com,2013-10-01,Non-binary,291881,广东省,2022-03-04,Platinum,SMS
+CUS-01553,林航,customer1553@example.com,1951-05-07,Male,478963,四川省,2022-11-27,Bronze,App
+CUS-01554,郑远,customer1554@example.com,1984-12-29,Female,463635,广东省,2025-07-26,Silver,SMS
+CUS-01555,林明,customer1555@example.com,2001-01-12,Non-binary,210765,湖北省,2021-04-29,Silver,Email
+CUS-01556,杨妍,customer1556@example.com,1987-04-24,Male,321605,陕西省,2018-02-01,Silver,None
+CUS-01557,周欣,customer1557@example.com,1954-06-17,Female,832381,浙江省,2019-04-06,Gold,Email
+CUS-01558,杨远,customer1558@example.com,1970-05-02,Non-binary,453385,浙江省,2025-05-19,Silver,SMS
+CUS-01559,王明,customer1559@example.com,1958-12-24,Female,544689,广东省,2021-07-09,Silver,App
+CUS-01560,陈航,customer1560@example.com,1979-08-02,Non-binary,179734,四川省,2020-08-24,Bronze,None
+CUS-01561,李欣,customer1561@example.com,1969-07-14,Non-binary,352070,北京市,2022-10-13,Silver,App
+CUS-01562,王宇,customer1562@example.com,1978-01-24,Non-binary,807653,浙江省,2018-11-27,Gold,Email
+CUS-01563,陈博,customer1563@example.com,1986-08-21,Male,722219,湖北省,2022-03-09,Silver,Email
+CUS-01564,杨博,customer1564@example.com,1973-01-27,Non-binary,826682,浙江省,2024-12-16,Silver,None
+CUS-01565,陈明,customer1565@example.com,2003-11-09,Male,490166,广东省,2025-03-08,Silver,None
+CUS-01566,钱琳,customer1566@example.com,1976-10-27,Male,709124,湖北省,2025-09-25,Silver,None
+CUS-01567,周宁,customer1567@example.com,2003-06-30,Non-binary,118999,湖北省,2022-03-09,Gold,App
+CUS-01568,吴博,customer1568@example.com,1981-09-07,Male,498950,广东省,2020-12-11,Gold,None
+CUS-01569,刘琳,customer1569@example.com,2001-01-15,Male,243369,浙江省,2021-10-02,Bronze,App
+CUS-01570,刘妍,customer1570@example.com,1983-04-25,Non-binary,419276,浙江省,2022-08-03,Bronze,SMS
+CUS-01571,郑晨,customer1571@example.com,2005-10-14,Male,809687,上海市,2019-08-15,Bronze,Email
+CUS-01572,郑远,customer1572@example.com,2008-07-23,Female,266278,山东省,2025-10-18,Bronze,App
+CUS-01573,钱博,customer1573@example.com,2010-12-12,Prefer not to say,506292,湖北省,2024-08-05,Platinum,SMS
+CUS-01574,周琳,customer1574@example.com,1954-01-27,Male,609317,湖北省,2020-02-17,Platinum,SMS
+CUS-01575,王宁,customer1575@example.com,1992-01-23,Female,168283,湖北省,2021-10-13,Silver,None
+CUS-01576,刘明,customer1576@example.com,1964-06-06,Non-binary,310540,山东省,2023-07-10,Platinum,None
+CUS-01577,周航,customer1577@example.com,1965-01-09,Prefer not to say,776237,山东省,2018-01-03,Silver,SMS
+CUS-01578,陈远,customer1578@example.com,1974-05-24,Non-binary,540902,浙江省,2018-03-15,Bronze,Email
+CUS-01579,周琳,customer1579@example.com,1973-07-17,Prefer not to say,681213,上海市,2023-03-16,Platinum,Email
+CUS-01580,孙琳,customer1580@example.com,1983-06-11,Prefer not to say,899841,广东省,2023-05-18,Silver,App
+CUS-01581,郑悦,customer1581@example.com,2014-09-12,Male,320961,山东省,2024-09-08,Silver,App
+CUS-01582,周欣,customer1582@example.com,1998-11-20,Non-binary,754716,四川省,2021-12-03,Platinum,App
+CUS-01583,钱晴,customer1583@example.com,2003-05-19,Non-binary,104193,上海市,2023-07-30,Bronze,Email
+CUS-01584,杨宇,customer1584@example.com,1971-04-05,Non-binary,865060,上海市,2019-05-12,Platinum,Email
+CUS-01585,王远,customer1585@example.com,1957-06-23,Female,208887,四川省,2018-03-16,Bronze,None
+CUS-01586,孙琳,customer1586@example.com,1965-12-31,Prefer not to say,399773,湖北省,2025-07-16,Silver,Email
+CUS-01587,吴琳,customer1587@example.com,1984-10-12,Male,463175,北京市,2021-02-28,Bronze,SMS
+CUS-01588,刘远,customer1588@example.com,1991-04-14,Male,493252,陕西省,2023-01-29,Gold,SMS
+CUS-01589,孙晴,customer1589@example.com,1952-09-25,Male,271747,四川省,2021-05-22,Platinum,SMS
+CUS-01590,陈晴,customer1590@example.com,2016-01-15,Female,566446,上海市,2020-07-31,Bronze,SMS
+CUS-01591,周远,customer1591@example.com,1950-02-03,Prefer not to say,643388,陕西省,2021-01-25,Silver,None
+CUS-01592,孙远,customer1592@example.com,1969-10-18,Female,557144,四川省,2025-06-16,Silver,App
+CUS-01593,吴宁,customer1593@example.com,1996-09-19,Female,738687,陕西省,2024-10-17,Bronze,Email
+CUS-01594,周宇,customer1594@example.com,2010-04-05,Non-binary,316254,四川省,2021-03-04,Gold,App
+CUS-01595,孙晴,customer1595@example.com,2011-01-05,Prefer not to say,840448,四川省,2022-11-02,Silver,App
+CUS-01596,杨宁,customer1596@example.com,1979-04-21,Male,486085,陕西省,2021-03-10,Bronze,App
+CUS-01597,吴欣,customer1597@example.com,1997-05-16,Female,616161,湖北省,2025-11-05,Silver,SMS
+CUS-01598,吴妍,customer1598@example.com,1993-12-19,Male,499695,广东省,2020-02-06,Silver,App
+CUS-01599,杨妍,customer1599@example.com,2014-01-30,Non-binary,293157,北京市,2019-01-29,Silver,None
+CUS-01600,杨晴,customer1600@example.com,1955-05-05,Non-binary,392929,北京市,2021-04-20,Bronze,None
+CUS-01601,赵博,customer1601@example.com,2001-05-15,Non-binary,441245,湖北省,2023-03-11,Gold,None
+CUS-01602,林远,customer1602@example.com,1987-10-23,Prefer not to say,418390,北京市,2020-05-03,Silver,Email
+CUS-01603,刘宇,customer1603@example.com,1990-09-26,Male,515675,北京市,2020-11-05,Silver,SMS
+CUS-01604,吴宁,customer1604@example.com,1954-05-15,Non-binary,563523,湖北省,2024-11-06,Bronze,SMS
+CUS-01605,郑远,customer1605@example.com,2005-07-05,Prefer not to say,198844,湖北省,2018-11-20,Silver,None
+CUS-01606,王悦,customer1606@example.com,1988-12-26,Non-binary,398074,浙江省,2021-08-11,Bronze,None
+CUS-01607,孙妍,customer1607@example.com,2004-12-11,Female,593859,浙江省,2018-10-20,Silver,Email
+CUS-01608,刘博,customer1608@example.com,1962-06-02,Prefer not to say,773881,北京市,2023-10-20,Silver,None
+CUS-01609,杨航,customer1609@example.com,1954-05-27,Prefer not to say,264908,山东省,2021-12-03,Silver,None
+CUS-01610,郑宇,customer1610@example.com,1973-05-10,Male,428981,四川省,2021-05-06,Bronze,SMS
+CUS-01611,孙妍,customer1611@example.com,2010-04-18,Non-binary,516722,北京市,2022-10-27,Bronze,None
+CUS-01612,周宁,customer1612@example.com,2012-06-12,Male,835257,上海市,2018-06-16,Silver,App
+CUS-01613,陈琳,customer1613@example.com,1960-04-15,Male,441683,陕西省,2025-07-16,Bronze,Email
+CUS-01614,林欣,customer1614@example.com,1977-09-20,Prefer not to say,822442,浙江省,2025-10-01,Silver,None
+CUS-01615,刘晨,customer1615@example.com,2010-06-14,Non-binary,839261,陕西省,2025-02-24,Silver,None
+CUS-01616,钱晨,customer1616@example.com,2011-07-03,Prefer not to say,582948,上海市,2020-02-17,Bronze,App
+CUS-01617,王欣,customer1617@example.com,1955-06-01,Male,757112,北京市,2025-11-23,Silver,SMS
+CUS-01618,周悦,customer1618@example.com,1971-10-12,Prefer not to say,168405,陕西省,2022-08-25,Bronze,SMS
+CUS-01619,杨欣,customer1619@example.com,1980-08-13,Male,881430,广东省,2019-06-15,Platinum,None
+CUS-01620,陈宇,customer1620@example.com,1981-04-08,Female,177135,浙江省,2022-09-09,Bronze,None
+CUS-01621,陈晴,customer1621@example.com,1995-03-24,Female,414348,广东省,2022-12-20,Silver,SMS
+CUS-01622,王明,customer1622@example.com,1966-02-03,Male,825365,上海市,2021-06-01,Bronze,SMS
+CUS-01623,李悦,customer1623@example.com,1988-08-31,Female,698541,上海市,2021-10-10,Silver,App
+CUS-01624,杨琳,customer1624@example.com,2000-12-27,Female,760159,陕西省,2021-12-23,Silver,SMS
+CUS-01625,陈宁,customer1625@example.com,1963-02-10,Male,836296,广东省,2020-03-16,Platinum,App
+CUS-01626,李琳,customer1626@example.com,1994-04-09,Female,209426,四川省,2022-05-12,Platinum,Email
+CUS-01627,郑宁,customer1627@example.com,1950-02-26,Male,166380,上海市,2019-12-19,Bronze,None
+CUS-01628,李妍,customer1628@example.com,1970-09-18,Female,565497,山东省,2020-06-01,Silver,None
+CUS-01629,李航,customer1629@example.com,2013-02-12,Female,307702,四川省,2020-05-08,Platinum,Email
+CUS-01630,陈航,customer1630@example.com,1968-01-09,Male,502175,四川省,2018-09-13,Silver,SMS
+CUS-01631,王宇,customer1631@example.com,2001-01-22,Non-binary,115039,陕西省,2020-02-10,Bronze,SMS
+CUS-01632,李远,customer1632@example.com,1981-01-31,Male,180045,上海市,2022-12-31,Bronze,None
+CUS-01633,王悦,customer1633@example.com,1977-05-19,Prefer not to say,702590,陕西省,2024-01-09,Gold,SMS
+CUS-01634,钱宇,customer1634@example.com,1984-11-01,Non-binary,554871,广东省,2018-04-25,Silver,Email
+CUS-01635,吴博,customer1635@example.com,2004-07-12,Female,155853,陕西省,2024-02-07,Bronze,None
+CUS-01636,钱宇,customer1636@example.com,1954-04-25,Prefer not to say,449798,广东省,2023-08-09,Bronze,None
+CUS-01637,王远,customer1637@example.com,2014-03-27,Female,265064,四川省,2025-04-02,Silver,SMS
+CUS-01638,李晨,customer1638@example.com,2009-06-15,Non-binary,565129,浙江省,2022-04-22,Bronze,None
+CUS-01639,林妍,customer1639@example.com,1999-11-07,Prefer not to say,777543,陕西省,2025-08-23,Bronze,App
+CUS-01640,李远,customer1640@example.com,2002-08-17,Female,433760,湖北省,2023-01-10,Gold,App
+CUS-01641,钱远,customer1641@example.com,2006-03-11,Prefer not to say,167400,浙江省,2023-02-20,Bronze,None
+CUS-01642,赵欣,customer1642@example.com,1962-04-09,Male,688884,四川省,2024-03-13,Bronze,Email
+CUS-01643,杨欣,customer1643@example.com,2009-05-02,Non-binary,392982,浙江省,2018-06-26,Gold,SMS
+CUS-01644,赵琳,customer1644@example.com,1975-09-14,Prefer not to say,863678,湖北省,2025-10-01,Bronze,None
+CUS-01645,陈妍,customer1645@example.com,1967-06-27,Female,251695,广东省,2021-08-11,Silver,SMS
+CUS-01646,孙妍,customer1646@example.com,2010-08-23,Male,678717,上海市,2022-08-08,Platinum,None
+CUS-01647,郑悦,customer1647@example.com,1959-05-01,Non-binary,794027,北京市,2020-12-26,Silver,Email
+CUS-01648,李晴,customer1648@example.com,1974-01-04,Non-binary,328224,广东省,2023-12-01,Gold,None
+CUS-01649,林晴,customer1649@example.com,1989-05-31,Male,425074,浙江省,2020-01-06,Silver,Email
+CUS-01650,王欣,customer1650@example.com,1974-02-08,Male,505923,广东省,2022-11-02,Gold,Email
+CUS-01651,钱明,customer1651@example.com,1967-10-15,Prefer not to say,536749,湖北省,2023-06-20,Bronze,App
+CUS-01652,陈远,customer1652@example.com,2007-07-19,Prefer not to say,480285,北京市,2020-11-04,Silver,Email
+CUS-01653,吴航,customer1653@example.com,1989-05-01,Female,804830,四川省,2018-12-07,Gold,Email
+CUS-01654,林明,customer1654@example.com,1957-04-09,Prefer not to say,259055,山东省,2020-03-13,Platinum,App
+CUS-01655,陈远,customer1655@example.com,1973-03-27,Non-binary,748519,北京市,2025-07-12,Platinum,App
+CUS-01656,郑欣,customer1656@example.com,1982-10-01,Non-binary,638261,浙江省,2022-01-15,Silver,Email
+CUS-01657,陈远,customer1657@example.com,1977-03-03,Male,466834,广东省,2019-10-17,Bronze,App
+CUS-01658,杨妍,customer1658@example.com,2008-07-10,Non-binary,226758,湖北省,2019-01-19,Bronze,Email
+CUS-01659,李远,customer1659@example.com,1963-01-28,Male,778195,北京市,2023-04-21,Platinum,Email
+CUS-01660,刘航,customer1660@example.com,1983-09-11,Prefer not to say,348460,湖北省,2025-09-09,Bronze,SMS
+CUS-01661,李琳,customer1661@example.com,1985-05-20,Prefer not to say,792941,上海市,2023-04-29,Silver,Email
+CUS-01662,孙明,customer1662@example.com,1994-11-13,Non-binary,152800,山东省,2022-04-28,Bronze,SMS
+CUS-01663,钱航,customer1663@example.com,2000-12-14,Prefer not to say,119400,陕西省,2022-08-23,Bronze,SMS
+CUS-01664,郑远,customer1664@example.com,1954-08-27,Male,671424,山东省,2024-12-27,Bronze,None
+CUS-01665,杨宇,customer1665@example.com,1965-08-11,Male,137694,上海市,2020-10-09,Platinum,None
+CUS-01666,刘悦,customer1666@example.com,2015-07-16,Non-binary,828156,上海市,2021-01-19,Silver,App
+CUS-01667,吴宇,customer1667@example.com,1974-10-12,Female,221104,山东省,2018-04-26,Silver,Email
+CUS-01668,杨博,customer1668@example.com,1952-08-31,Female,420402,浙江省,2018-07-29,Bronze,App
+CUS-01669,杨悦,customer1669@example.com,1955-10-17,Female,836129,湖北省,2020-05-18,Gold,Email
+CUS-01670,孙博,customer1670@example.com,1982-12-11,Non-binary,637759,广东省,2023-08-06,Bronze,App
+CUS-01671,陈宁,customer1671@example.com,1957-03-11,Female,684060,北京市,2019-03-11,Platinum,App
+CUS-01672,郑博,customer1672@example.com,2009-05-05,Non-binary,410303,浙江省,2023-11-29,Bronze,Email
+CUS-01673,郑博,customer1673@example.com,1973-03-20,Prefer not to say,439094,湖北省,2023-09-04,Silver,App
+CUS-01674,吴晴,customer1674@example.com,1964-03-24,Non-binary,288343,广东省,2020-09-01,Platinum,Email
+CUS-01675,李妍,customer1675@example.com,1987-08-11,Female,741487,北京市,2024-04-28,Gold,Email
+CUS-01676,吴博,customer1676@example.com,2017-10-21,Prefer not to say,598452,四川省,2018-05-29,Gold,SMS
+CUS-01677,王航,customer1677@example.com,1969-07-04,Prefer not to say,820804,上海市,2018-11-05,Silver,App
+CUS-01678,郑宇,customer1678@example.com,1997-06-16,Non-binary,735897,广东省,2019-01-24,Bronze,App
+CUS-01679,吴晴,customer1679@example.com,2011-10-06,Prefer not to say,163293,浙江省,2025-05-10,Silver,SMS
+CUS-01680,林航,customer1680@example.com,1989-10-01,Male,573986,湖北省,2024-04-06,Silver,SMS
+CUS-01681,王航,customer1681@example.com,1961-04-05,Non-binary,731388,广东省,2023-03-30,Silver,App
+CUS-01682,王明,customer1682@example.com,1961-01-19,Non-binary,283477,浙江省,2020-05-31,Bronze,None
+CUS-01683,李明,customer1683@example.com,2008-12-08,Female,533851,浙江省,2023-06-17,Platinum,Email
+CUS-01684,王晴,customer1684@example.com,1976-10-27,Prefer not to say,326174,上海市,2018-03-13,Gold,None
+CUS-01685,钱琳,customer1685@example.com,2005-09-19,Non-binary,818987,浙江省,2020-10-30,Platinum,App
+CUS-01686,郑妍,customer1686@example.com,2004-04-19,Non-binary,410476,山东省,2024-08-20,Bronze,SMS
+CUS-01687,王明,customer1687@example.com,2005-11-01,Non-binary,358981,上海市,2020-03-24,Gold,App
+CUS-01688,郑远,customer1688@example.com,1973-03-17,Prefer not to say,396347,广东省,2021-02-26,Silver,None
+CUS-01689,杨悦,customer1689@example.com,1997-07-13,Female,535609,山东省,2018-04-19,Silver,None
+CUS-01690,林欣,customer1690@example.com,1963-08-30,Female,784872,北京市,2023-06-03,Bronze,Email
+CUS-01691,李宁,customer1691@example.com,1982-12-25,Male,832956,山东省,2025-09-03,Bronze,Email
+CUS-01692,李琳,customer1692@example.com,2007-04-19,Non-binary,732594,湖北省,2019-06-14,Silver,None
+CUS-01693,林悦,customer1693@example.com,1984-07-18,Male,252282,湖北省,2023-10-29,Bronze,SMS
+CUS-01694,刘宇,customer1694@example.com,1952-03-05,Non-binary,375032,山东省,2025-06-22,Bronze,App
+CUS-01695,郑明,customer1695@example.com,2009-09-06,Non-binary,827568,山东省,2021-03-15,Bronze,Email
+CUS-01696,王明,customer1696@example.com,1953-12-20,Prefer not to say,255478,四川省,2018-03-12,Silver,None
+CUS-01697,王明,customer1697@example.com,1988-01-11,Prefer not to say,674039,山东省,2022-11-10,Silver,None
+CUS-01698,郑晨,customer1698@example.com,1976-01-14,Prefer not to say,233275,广东省,2024-07-07,Bronze,None
+CUS-01699,杨晴,customer1699@example.com,1969-07-28,Prefer not to say,182687,北京市,2020-02-19,Silver,Email
+CUS-01700,赵远,customer1700@example.com,2008-10-06,Female,401366,上海市,2019-08-22,Platinum,Email
+CUS-01701,王琳,customer1701@example.com,2000-11-01,Female,574399,陕西省,2020-06-03,Platinum,Email
+CUS-01702,杨宇,customer1702@example.com,2015-02-03,Male,504421,上海市,2018-07-26,Gold,Email
+CUS-01703,陈琳,customer1703@example.com,1983-01-29,Female,273365,上海市,2023-11-21,Silver,None
+CUS-01704,钱晴,customer1704@example.com,1997-07-03,Male,798378,湖北省,2023-09-11,Bronze,Email
+CUS-01705,郑悦,customer1705@example.com,2013-12-01,Non-binary,875497,广东省,2021-12-17,Bronze,SMS
+CUS-01706,林晨,customer1706@example.com,2014-08-29,Non-binary,713331,四川省,2022-10-20,Platinum,None
+CUS-01707,吴琳,customer1707@example.com,1964-01-11,Female,197814,湖北省,2019-10-08,Silver,App
+CUS-01708,王航,customer1708@example.com,2007-02-01,Female,442781,北京市,2023-04-30,Gold,App
+CUS-01709,赵博,customer1709@example.com,1981-10-09,Male,690057,四川省,2023-03-27,Silver,Email
+CUS-01710,李晴,customer1710@example.com,1965-11-15,Female,747883,上海市,2025-07-03,Platinum,SMS
+CUS-01711,林航,customer1711@example.com,1955-12-22,Non-binary,461324,上海市,2024-03-24,Platinum,SMS
+CUS-01712,陈晨,customer1712@example.com,1998-10-12,Prefer not to say,644994,上海市,2024-04-07,Bronze,Email
+CUS-01713,吴悦,customer1713@example.com,1968-12-31,Prefer not to say,677361,湖北省,2023-12-02,Gold,App
+CUS-01714,林博,customer1714@example.com,2009-05-02,Female,832807,浙江省,2023-05-15,Gold,Email
+CUS-01715,李晨,customer1715@example.com,2011-04-17,Male,616359,四川省,2021-10-24,Gold,None
+CUS-01716,李欣,customer1716@example.com,1956-07-27,Prefer not to say,268143,四川省,2020-01-27,Gold,App
+CUS-01717,周远,customer1717@example.com,2011-01-01,Prefer not to say,810055,山东省,2023-09-23,Bronze,SMS
+CUS-01718,李宇,customer1718@example.com,2012-08-10,Male,185382,四川省,2025-02-02,Bronze,SMS
+CUS-01719,杨明,customer1719@example.com,2001-09-13,Prefer not to say,339817,四川省,2018-11-18,Platinum,None
+CUS-01720,孙妍,customer1720@example.com,1976-07-04,Non-binary,771504,山东省,2024-08-20,Silver,Email
+CUS-01721,周妍,customer1721@example.com,1964-05-29,Female,741390,山东省,2019-05-31,Gold,SMS
+CUS-01722,杨远,customer1722@example.com,1968-10-26,Male,825243,湖北省,2022-01-23,Bronze,SMS
+CUS-01723,赵远,customer1723@example.com,2012-07-13,Prefer not to say,442923,浙江省,2020-06-01,Gold,Email
+CUS-01724,刘博,customer1724@example.com,2009-04-12,Prefer not to say,347878,北京市,2019-09-29,Bronze,App
+CUS-01725,杨明,customer1725@example.com,2010-12-18,Female,150831,湖北省,2018-09-18,Silver,Email
+CUS-01726,李航,customer1726@example.com,2012-01-16,Non-binary,582561,山东省,2025-11-17,Bronze,None
+CUS-01727,孙悦,customer1727@example.com,1959-11-09,Non-binary,328620,陕西省,2024-03-13,Bronze,SMS
+CUS-01728,周琳,customer1728@example.com,2013-03-02,Prefer not to say,534180,四川省,2023-11-29,Gold,Email
+CUS-01729,孙远,customer1729@example.com,1974-03-13,Prefer not to say,291947,上海市,2020-08-11,Platinum,SMS
+CUS-01730,李琳,customer1730@example.com,1959-04-03,Prefer not to say,646266,北京市,2018-05-10,Bronze,None
+CUS-01731,杨博,customer1731@example.com,1974-04-09,Prefer not to say,702752,上海市,2024-02-12,Gold,App
+CUS-01732,王明,customer1732@example.com,1960-08-24,Non-binary,804136,山东省,2025-10-09,Platinum,App
+CUS-01733,钱妍,customer1733@example.com,1992-03-25,Male,210722,山东省,2024-08-09,Gold,SMS
+CUS-01734,杨晨,customer1734@example.com,1969-01-24,Male,308646,山东省,2018-01-04,Silver,SMS
+CUS-01735,孙宇,customer1735@example.com,2017-07-17,Female,850485,山东省,2025-04-29,Bronze,Email
+CUS-01736,郑博,customer1736@example.com,1994-08-11,Non-binary,764733,陕西省,2020-03-18,Silver,None
+CUS-01737,李妍,customer1737@example.com,1990-05-04,Non-binary,516068,上海市,2023-08-22,Bronze,App
+CUS-01738,赵晨,customer1738@example.com,1966-05-14,Non-binary,584015,北京市,2023-06-22,Bronze,None
+CUS-01739,吴琳,customer1739@example.com,1999-11-19,Male,782253,北京市,2025-04-29,Silver,App
+CUS-01740,刘晨,customer1740@example.com,1990-05-05,Prefer not to say,202063,北京市,2021-02-17,Gold,SMS
+CUS-01741,孙远,customer1741@example.com,1979-11-13,Prefer not to say,393519,湖北省,2018-12-04,Bronze,App
+CUS-01742,王远,customer1742@example.com,1997-07-09,Non-binary,597450,广东省,2021-12-31,Bronze,None
+CUS-01743,李明,customer1743@example.com,1968-08-31,Male,224517,北京市,2020-05-23,Platinum,Email
+CUS-01744,杨悦,customer1744@example.com,1972-05-23,Female,263624,湖北省,2022-05-26,Bronze,None
+CUS-01745,李明,customer1745@example.com,2016-10-05,Female,743595,山东省,2022-07-25,Silver,App
+CUS-01746,刘博,customer1746@example.com,1970-06-02,Prefer not to say,538481,北京市,2021-12-11,Platinum,SMS
+CUS-01747,王明,customer1747@example.com,1990-04-14,Female,895413,上海市,2020-10-12,Platinum,Email
+CUS-01748,王晴,customer1748@example.com,2012-09-26,Prefer not to say,821988,上海市,2019-11-26,Silver,SMS
+CUS-01749,钱博,customer1749@example.com,1976-12-16,Prefer not to say,852949,广东省,2018-04-28,Silver,None
+CUS-01750,杨博,customer1750@example.com,1961-12-22,Non-binary,471428,陕西省,2023-10-12,Silver,None
+CUS-01751,郑宁,customer1751@example.com,1968-03-23,Non-binary,633527,上海市,2019-02-23,Platinum,App
+CUS-01752,林晨,customer1752@example.com,1962-10-04,Prefer not to say,645422,陕西省,2020-08-11,Bronze,None
+CUS-01753,陈博,customer1753@example.com,1950-01-27,Non-binary,386892,陕西省,2022-07-08,Silver,None
+CUS-01754,周悦,customer1754@example.com,1982-02-28,Prefer not to say,859490,广东省,2018-07-31,Platinum,App
+CUS-01755,刘悦,customer1755@example.com,1959-04-08,Male,161824,山东省,2020-11-09,Silver,App
+CUS-01756,钱明,customer1756@example.com,1966-07-29,Prefer not to say,862684,四川省,2021-08-14,Silver,Email
+CUS-01757,吴博,customer1757@example.com,1951-11-20,Male,388663,四川省,2021-02-12,Silver,App
+CUS-01758,陈欣,customer1758@example.com,2013-05-01,Male,398371,浙江省,2022-11-15,Platinum,None
+CUS-01759,吴宇,customer1759@example.com,1999-05-25,Male,831554,四川省,2023-01-16,Silver,Email
+CUS-01760,孙宁,customer1760@example.com,1999-11-25,Non-binary,650569,广东省,2023-06-29,Gold,App
+CUS-01761,孙晨,customer1761@example.com,2009-12-10,Female,152476,湖北省,2020-02-13,Bronze,App
+CUS-01762,赵悦,customer1762@example.com,2006-04-23,Prefer not to say,771542,湖北省,2018-03-12,Silver,SMS
+CUS-01763,刘博,customer1763@example.com,1981-01-09,Male,582242,上海市,2025-09-12,Bronze,App
+CUS-01764,王悦,customer1764@example.com,2014-08-08,Female,293027,湖北省,2025-06-10,Bronze,None
+CUS-01765,赵远,customer1765@example.com,1981-09-26,Male,630648,浙江省,2025-04-20,Gold,SMS
+CUS-01766,陈远,customer1766@example.com,1955-06-08,Prefer not to say,501668,山东省,2019-07-08,Silver,App
+CUS-01767,刘晴,customer1767@example.com,1956-08-01,Non-binary,756755,陕西省,2021-12-21,Silver,SMS
+CUS-01768,杨宁,customer1768@example.com,1985-09-23,Prefer not to say,493222,上海市,2018-03-13,Bronze,SMS
+CUS-01769,钱欣,customer1769@example.com,1990-10-03,Non-binary,331164,湖北省,2024-11-20,Silver,App
+CUS-01770,周欣,customer1770@example.com,1987-09-14,Non-binary,749487,四川省,2019-11-23,Gold,None
+CUS-01771,王欣,customer1771@example.com,1997-08-27,Female,818496,北京市,2019-11-03,Gold,App
+CUS-01772,周欣,customer1772@example.com,1960-03-12,Male,787495,浙江省,2024-07-16,Silver,Email
+CUS-01773,李宇,customer1773@example.com,1965-09-27,Prefer not to say,328375,湖北省,2020-12-14,Silver,App
+CUS-01774,郑博,customer1774@example.com,1964-01-21,Non-binary,573844,陕西省,2022-07-11,Bronze,SMS
+CUS-01775,周远,customer1775@example.com,1968-03-12,Prefer not to say,572352,湖北省,2021-10-25,Bronze,App
+CUS-01776,刘琳,customer1776@example.com,1968-12-06,Non-binary,322959,山东省,2018-08-23,Bronze,None
+CUS-01777,赵博,customer1777@example.com,1986-10-06,Prefer not to say,462975,北京市,2021-04-14,Bronze,Email
+CUS-01778,陈明,customer1778@example.com,1963-11-24,Female,184114,四川省,2020-02-01,Platinum,None
+CUS-01779,钱晴,customer1779@example.com,2008-05-07,Female,822157,湖北省,2021-01-25,Gold,SMS
+CUS-01780,陈明,customer1780@example.com,1951-02-06,Prefer not to say,792499,陕西省,2022-02-05,Silver,SMS
+CUS-01781,郑博,customer1781@example.com,1980-10-26,Female,664807,湖北省,2018-12-24,Bronze,Email
+CUS-01782,周悦,customer1782@example.com,2000-08-20,Female,697622,山东省,2019-06-26,Bronze,None
+CUS-01783,周航,customer1783@example.com,1991-11-13,Female,561016,广东省,2020-10-21,Silver,SMS
+CUS-01784,杨妍,customer1784@example.com,1980-08-18,Female,676252,山东省,2023-07-20,Bronze,SMS
+CUS-01785,周宇,customer1785@example.com,2013-08-02,Female,691335,四川省,2018-09-03,Bronze,App
+CUS-01786,李悦,customer1786@example.com,1972-05-12,Female,701918,北京市,2024-01-04,Bronze,SMS
+CUS-01787,王宇,customer1787@example.com,1955-04-29,Male,660802,湖北省,2020-02-06,Platinum,Email
+CUS-01788,周博,customer1788@example.com,1987-02-02,Male,860136,北京市,2018-06-21,Silver,None
+CUS-01789,孙宇,customer1789@example.com,1974-03-22,Prefer not to say,627733,四川省,2025-11-13,Bronze,App
+CUS-01790,刘晴,customer1790@example.com,1975-10-30,Prefer not to say,485627,广东省,2020-12-28,Silver,SMS
+CUS-01791,林晴,customer1791@example.com,2004-10-31,Prefer not to say,635409,四川省,2022-01-09,Silver,Email
+CUS-01792,郑琳,customer1792@example.com,1964-05-04,Female,195185,四川省,2023-01-26,Platinum,Email
+CUS-01793,郑妍,customer1793@example.com,2017-03-19,Female,864913,山东省,2024-10-17,Silver,SMS
+CUS-01794,孙明,customer1794@example.com,1998-04-24,Prefer not to say,782746,山东省,2023-03-12,Bronze,App
+CUS-01795,吴妍,customer1795@example.com,1954-01-21,Prefer not to say,899869,湖北省,2022-04-28,Bronze,App
+CUS-01796,林琳,customer1796@example.com,1970-12-27,Female,579355,湖北省,2023-01-09,Silver,SMS
+CUS-01797,孙明,customer1797@example.com,2012-07-17,Non-binary,782651,上海市,2018-03-19,Bronze,SMS
+CUS-01798,孙晨,customer1798@example.com,1960-07-24,Non-binary,401943,广东省,2024-07-14,Silver,SMS
+CUS-01799,林欣,customer1799@example.com,1996-08-27,Male,599554,山东省,2019-03-27,Gold,Email
+CUS-01800,周宁,customer1800@example.com,2008-09-18,Female,262822,北京市,2022-03-18,Platinum,SMS
+CUS-01801,李博,customer1801@example.com,1958-01-06,Prefer not to say,826698,湖北省,2019-08-27,Gold,Email
+CUS-01802,赵明,customer1802@example.com,1965-06-16,Prefer not to say,473548,浙江省,2018-08-15,Gold,SMS
+CUS-01803,郑晨,customer1803@example.com,1966-11-03,Prefer not to say,171430,广东省,2018-12-08,Silver,None
+CUS-01804,赵宇,customer1804@example.com,1963-04-01,Non-binary,358413,北京市,2024-05-29,Platinum,None
+CUS-01805,钱妍,customer1805@example.com,2011-05-30,Non-binary,663112,山东省,2024-03-16,Silver,Email
+CUS-01806,孙宁,customer1806@example.com,1996-02-12,Non-binary,331181,北京市,2024-09-30,Gold,App
+CUS-01807,吴悦,customer1807@example.com,2011-11-02,Prefer not to say,675004,上海市,2024-12-14,Bronze,None
+CUS-01808,吴悦,customer1808@example.com,1962-01-12,Non-binary,210230,四川省,2022-05-03,Bronze,App
+CUS-01809,杨博,customer1809@example.com,1973-09-16,Non-binary,411150,陕西省,2025-05-09,Gold,SMS
+CUS-01810,周琳,customer1810@example.com,1991-08-09,Prefer not to say,551327,广东省,2025-05-08,Bronze,SMS
+CUS-01811,孙悦,customer1811@example.com,1986-07-19,Prefer not to say,751118,上海市,2020-10-24,Gold,App
+CUS-01812,郑航,customer1812@example.com,2005-09-17,Prefer not to say,544086,浙江省,2020-05-16,Bronze,App
+CUS-01813,孙晴,customer1813@example.com,1986-06-23,Prefer not to say,440227,广东省,2022-09-23,Silver,App
+CUS-01814,吴宇,customer1814@example.com,2009-02-21,Non-binary,770261,浙江省,2021-09-27,Platinum,None
+CUS-01815,王晴,customer1815@example.com,1977-10-22,Prefer not to say,763782,广东省,2025-07-20,Bronze,Email
+CUS-01816,周宇,customer1816@example.com,1966-01-25,Female,605936,陕西省,2018-09-28,Bronze,Email
+CUS-01817,杨悦,customer1817@example.com,1996-03-30,Prefer not to say,627428,湖北省,2025-08-09,Silver,App
+CUS-01818,吴远,customer1818@example.com,1970-06-26,Male,712022,湖北省,2021-02-19,Bronze,None
+CUS-01819,李宇,customer1819@example.com,1966-09-20,Non-binary,446722,上海市,2023-04-24,Gold,App
+CUS-01820,杨宁,customer1820@example.com,1982-05-06,Prefer not to say,839706,上海市,2020-08-16,Bronze,App
+CUS-01821,吴琳,customer1821@example.com,1995-06-27,Male,571386,广东省,2025-07-16,Platinum,SMS
+CUS-01822,郑远,customer1822@example.com,2009-03-21,Non-binary,682830,上海市,2024-06-09,Silver,App
+CUS-01823,孙远,customer1823@example.com,1971-12-18,Prefer not to say,639899,北京市,2018-07-26,Bronze,None
+CUS-01824,林欣,customer1824@example.com,1999-10-15,Prefer not to say,374100,四川省,2023-11-12,Silver,App
+CUS-01825,刘晨,customer1825@example.com,1993-07-12,Male,129045,浙江省,2021-11-11,Platinum,Email
+CUS-01826,王晨,customer1826@example.com,1954-09-16,Non-binary,148462,上海市,2018-11-29,Bronze,SMS
+CUS-01827,王远,customer1827@example.com,1974-10-09,Prefer not to say,632060,四川省,2022-11-28,Bronze,Email
+CUS-01828,吴晴,customer1828@example.com,1985-02-04,Male,222739,山东省,2022-03-26,Bronze,None
+CUS-01829,林远,customer1829@example.com,1975-04-25,Non-binary,719120,陕西省,2024-08-25,Platinum,SMS
+CUS-01830,刘航,customer1830@example.com,2000-11-24,Female,434782,湖北省,2023-06-29,Silver,SMS
+CUS-01831,孙宇,customer1831@example.com,2007-04-16,Female,582703,北京市,2019-08-11,Silver,SMS
+CUS-01832,孙欣,customer1832@example.com,1982-06-25,Male,437701,北京市,2024-05-03,Gold,SMS
+CUS-01833,赵宇,customer1833@example.com,1996-11-11,Female,513493,广东省,2020-12-12,Silver,App
+CUS-01834,钱欣,customer1834@example.com,1963-09-06,Female,664936,湖北省,2025-11-18,Platinum,SMS
+CUS-01835,刘晴,customer1835@example.com,1999-12-06,Non-binary,706388,浙江省,2021-05-28,Bronze,SMS
+CUS-01836,周博,customer1836@example.com,1973-10-12,Non-binary,780182,山东省,2018-11-05,Silver,None
+CUS-01837,林晨,customer1837@example.com,2010-04-29,Male,587824,陕西省,2022-06-20,Silver,SMS
+CUS-01838,李远,customer1838@example.com,1954-12-18,Male,227030,上海市,2019-12-18,Gold,Email
+CUS-01839,周妍,customer1839@example.com,1996-01-04,Prefer not to say,731152,湖北省,2025-11-30,Gold,SMS
+CUS-01840,周琳,customer1840@example.com,2006-08-15,Prefer not to say,605164,浙江省,2022-11-23,Gold,Email
+CUS-01841,王琳,customer1841@example.com,2017-04-21,Prefer not to say,292015,广东省,2019-07-24,Platinum,Email
+CUS-01842,陈博,customer1842@example.com,1981-02-17,Male,805008,四川省,2021-09-04,Bronze,SMS
+CUS-01843,杨悦,customer1843@example.com,1994-04-26,Prefer not to say,795737,湖北省,2019-12-15,Bronze,None
+CUS-01844,钱晨,customer1844@example.com,2013-06-15,Female,730735,上海市,2018-06-15,Bronze,Email
+CUS-01845,钱宁,customer1845@example.com,1991-06-29,Male,829055,四川省,2020-03-22,Bronze,SMS
+CUS-01846,孙妍,customer1846@example.com,1974-11-04,Prefer not to say,489207,上海市,2020-04-23,Gold,App
+CUS-01847,王宇,customer1847@example.com,2011-10-22,Non-binary,694589,山东省,2022-07-28,Gold,None
+CUS-01848,郑航,customer1848@example.com,2010-10-01,Non-binary,386297,浙江省,2021-05-16,Platinum,SMS
+CUS-01849,陈航,customer1849@example.com,1976-03-19,Male,555674,北京市,2020-11-15,Bronze,App
+CUS-01850,刘航,customer1850@example.com,1955-03-16,Non-binary,305893,广东省,2023-02-27,Gold,App
+CUS-01851,林宇,customer1851@example.com,1978-09-18,Non-binary,475395,陕西省,2023-11-02,Bronze,Email
+CUS-01852,刘宇,customer1852@example.com,2012-01-27,Female,466742,湖北省,2023-11-30,Bronze,Email
+CUS-01853,陈远,customer1853@example.com,1979-11-18,Female,123551,浙江省,2022-02-25,Bronze,Email
+CUS-01854,吴宇,customer1854@example.com,1987-10-23,Female,390885,北京市,2021-12-19,Silver,SMS
+CUS-01855,陈明,customer1855@example.com,1953-02-12,Non-binary,738106,浙江省,2024-02-23,Silver,App
+CUS-01856,王琳,customer1856@example.com,2005-07-08,Male,575950,广东省,2025-11-21,Bronze,None
+CUS-01857,王宁,customer1857@example.com,1994-11-02,Non-binary,183549,浙江省,2023-03-31,Bronze,App
+CUS-01858,刘博,customer1858@example.com,1991-07-01,Male,227895,四川省,2022-10-13,Silver,SMS
+CUS-01859,周妍,customer1859@example.com,1969-05-27,Prefer not to say,240324,山东省,2020-04-30,Platinum,None
+CUS-01860,林晨,customer1860@example.com,1966-09-20,Prefer not to say,752180,北京市,2019-05-14,Platinum,SMS
+CUS-01861,杨晴,customer1861@example.com,1963-12-24,Non-binary,186275,北京市,2021-06-16,Bronze,SMS
+CUS-01862,吴妍,customer1862@example.com,1999-10-03,Female,696701,广东省,2024-03-04,Platinum,SMS
+CUS-01863,刘航,customer1863@example.com,1981-11-27,Female,884579,山东省,2023-10-17,Bronze,SMS
+CUS-01864,吴宁,customer1864@example.com,2011-12-22,Prefer not to say,407453,广东省,2021-07-20,Bronze,SMS
+CUS-01865,陈妍,customer1865@example.com,1997-07-24,Non-binary,660714,北京市,2024-07-08,Gold,SMS
+CUS-01866,刘明,customer1866@example.com,2007-09-03,Non-binary,252601,浙江省,2023-04-10,Bronze,None
+CUS-01867,吴远,customer1867@example.com,1996-02-28,Non-binary,536263,湖北省,2020-07-08,Bronze,Email
+CUS-01868,李妍,customer1868@example.com,2003-07-29,Female,578613,陕西省,2019-01-12,Silver,SMS
+CUS-01869,林博,customer1869@example.com,2008-06-30,Prefer not to say,537733,北京市,2025-06-05,Silver,None
+CUS-01870,吴悦,customer1870@example.com,1967-12-27,Non-binary,304937,浙江省,2021-10-07,Bronze,Email
+CUS-01871,陈晴,customer1871@example.com,1996-02-04,Non-binary,122862,浙江省,2025-02-28,Silver,Email
+CUS-01872,刘琳,customer1872@example.com,1995-05-24,Male,206792,湖北省,2019-08-01,Gold,Email
+CUS-01873,刘琳,customer1873@example.com,1953-11-17,Prefer not to say,564530,湖北省,2023-08-07,Bronze,Email
+CUS-01874,郑琳,customer1874@example.com,1964-06-13,Prefer not to say,363046,四川省,2022-02-25,Gold,SMS
+CUS-01875,王宇,customer1875@example.com,1998-05-26,Male,233799,北京市,2018-02-19,Bronze,None
+CUS-01876,林晴,customer1876@example.com,2003-10-18,Female,285549,广东省,2019-04-30,Silver,App
+CUS-01877,周晨,customer1877@example.com,2016-09-09,Male,392295,上海市,2020-04-16,Silver,Email
+CUS-01878,刘明,customer1878@example.com,1996-07-20,Prefer not to say,453747,广东省,2021-02-28,Silver,App
+CUS-01879,王悦,customer1879@example.com,1981-05-23,Non-binary,815311,浙江省,2020-03-04,Silver,SMS
+CUS-01880,周宇,customer1880@example.com,1958-08-24,Male,367471,湖北省,2024-03-17,Gold,App
+CUS-01881,郑明,customer1881@example.com,1998-10-24,Male,313342,陕西省,2025-03-27,Bronze,App
+CUS-01882,吴宁,customer1882@example.com,1986-02-09,Male,566914,四川省,2023-10-01,Silver,None
+CUS-01883,钱欣,customer1883@example.com,1951-02-04,Prefer not to say,219901,四川省,2020-05-17,Silver,Email
+CUS-01884,刘悦,customer1884@example.com,1978-02-11,Prefer not to say,175499,广东省,2020-02-03,Bronze,Email
+CUS-01885,吴远,customer1885@example.com,1986-11-22,Female,214735,陕西省,2023-03-03,Bronze,Email
+CUS-01886,李航,customer1886@example.com,1994-12-21,Non-binary,650212,四川省,2021-02-14,Silver,App
+CUS-01887,孙晴,customer1887@example.com,1992-03-03,Non-binary,152040,陕西省,2018-11-30,Platinum,App
+CUS-01888,林宇,customer1888@example.com,1962-10-19,Female,782905,北京市,2022-10-22,Platinum,SMS
+CUS-01889,吴悦,customer1889@example.com,2006-05-27,Prefer not to say,325838,山东省,2025-02-16,Bronze,App
+CUS-01890,周航,customer1890@example.com,1954-01-04,Male,413358,广东省,2023-07-21,Silver,App
+CUS-01891,刘晴,customer1891@example.com,2018-05-18,Prefer not to say,661286,北京市,2021-05-30,Bronze,None
+CUS-01892,钱悦,customer1892@example.com,2008-12-02,Female,851966,广东省,2018-06-01,Silver,Email
+CUS-01893,郑远,customer1893@example.com,1985-01-22,Prefer not to say,336604,四川省,2024-06-05,Bronze,SMS
+CUS-01894,孙晨,customer1894@example.com,1968-09-28,Prefer not to say,612038,四川省,2021-05-07,Silver,SMS
+CUS-01895,吴欣,customer1895@example.com,2006-02-22,Non-binary,719267,陕西省,2018-10-20,Bronze,None
+CUS-01896,钱晴,customer1896@example.com,1982-06-01,Female,182602,上海市,2025-10-17,Bronze,App
+CUS-01897,吴博,customer1897@example.com,2007-08-28,Non-binary,496810,陕西省,2019-01-02,Gold,None
+CUS-01898,赵宁,customer1898@example.com,1963-03-01,Female,114518,广东省,2019-06-24,Silver,None
+CUS-01899,李博,customer1899@example.com,1982-03-04,Prefer not to say,553165,四川省,2018-06-24,Gold,SMS
+CUS-01900,刘晴,customer1900@example.com,1956-06-05,Prefer not to say,412603,广东省,2024-11-06,Silver,SMS
+CUS-01901,刘宇,customer1901@example.com,1960-05-03,Non-binary,864858,广东省,2018-02-14,Gold,None
+CUS-01902,吴晴,customer1902@example.com,1983-11-19,Prefer not to say,609781,广东省,2019-01-19,Bronze,None
+CUS-01903,杨宇,customer1903@example.com,1953-03-05,Prefer not to say,640970,广东省,2018-02-13,Silver,App
+CUS-01904,孙远,customer1904@example.com,1992-02-03,Female,178735,浙江省,2020-08-21,Platinum,None
+CUS-01905,吴晴,customer1905@example.com,1987-06-12,Non-binary,507684,浙江省,2018-02-16,Bronze,App
+CUS-01906,吴明,customer1906@example.com,2004-02-02,Female,290286,湖北省,2025-12-10,Silver,SMS
+CUS-01907,吴博,customer1907@example.com,2010-06-20,Prefer not to say,467712,山东省,2023-07-01,Bronze,None
+CUS-01908,钱宁,customer1908@example.com,1982-02-17,Non-binary,803401,四川省,2021-02-25,Silver,None
+CUS-01909,孙妍,customer1909@example.com,1980-03-11,Male,465950,四川省,2018-08-27,Platinum,App
+CUS-01910,刘欣,customer1910@example.com,1994-01-06,Male,741644,湖北省,2023-01-15,Bronze,Email
+CUS-01911,周远,customer1911@example.com,1962-02-22,Female,730778,北京市,2024-10-14,Bronze,SMS
+CUS-01912,赵晴,customer1912@example.com,1989-01-12,Female,192530,山东省,2025-11-21,Bronze,None
+CUS-01913,杨博,customer1913@example.com,1972-05-20,Non-binary,576729,山东省,2020-12-12,Bronze,App
+CUS-01914,林欣,customer1914@example.com,1959-03-06,Non-binary,677593,上海市,2020-05-17,Platinum,App
+CUS-01915,陈琳,customer1915@example.com,2005-09-04,Female,468368,陕西省,2025-02-28,Silver,SMS
+CUS-01916,周悦,customer1916@example.com,2004-02-09,Female,755622,四川省,2021-05-28,Gold,App
+CUS-01917,陈明,customer1917@example.com,2011-05-26,Female,697526,北京市,2019-01-07,Platinum,App
+CUS-01918,李妍,customer1918@example.com,2010-01-10,Non-binary,117438,北京市,2023-01-28,Gold,App
+CUS-01919,赵远,customer1919@example.com,1999-01-14,Prefer not to say,837437,四川省,2024-02-12,Gold,Email
+CUS-01920,陈明,customer1920@example.com,1970-12-27,Prefer not to say,248793,北京市,2019-05-29,Gold,SMS
+CUS-01921,杨宇,customer1921@example.com,1975-06-07,Female,205391,陕西省,2018-06-09,Silver,None
+CUS-01922,郑宇,customer1922@example.com,1955-12-19,Male,112930,上海市,2023-09-05,Platinum,Email
+CUS-01923,刘悦,customer1923@example.com,2004-11-26,Female,510350,上海市,2021-10-03,Bronze,Email
+CUS-01924,吴晴,customer1924@example.com,1989-02-10,Male,173062,陕西省,2021-06-18,Silver,App
+CUS-01925,钱远,customer1925@example.com,1973-09-07,Female,120318,上海市,2023-12-06,Silver,App
+CUS-01926,周晨,customer1926@example.com,2013-08-18,Female,867752,山东省,2020-06-11,Silver,None
+CUS-01927,陈博,customer1927@example.com,1994-05-06,Female,256153,四川省,2025-07-21,Bronze,None
+CUS-01928,孙航,customer1928@example.com,1995-10-07,Male,287221,北京市,2019-09-28,Bronze,Email
+CUS-01929,刘妍,customer1929@example.com,1981-05-11,Non-binary,138383,浙江省,2020-10-01,Silver,Email
+CUS-01930,刘明,customer1930@example.com,1982-10-24,Female,839277,上海市,2021-08-28,Platinum,SMS
+CUS-01931,郑博,customer1931@example.com,1969-06-08,Prefer not to say,154142,山东省,2021-03-05,Bronze,SMS
+CUS-01932,孙航,customer1932@example.com,1981-07-04,Female,436624,湖北省,2018-01-31,Silver,App
+CUS-01933,孙宇,customer1933@example.com,1956-10-01,Prefer not to say,442790,北京市,2025-06-03,Platinum,Email
+CUS-01934,孙晨,customer1934@example.com,1954-07-02,Non-binary,846686,浙江省,2024-05-27,Gold,None
+CUS-01935,杨宇,customer1935@example.com,1996-03-25,Non-binary,511180,四川省,2020-05-13,Gold,App
+CUS-01936,林晨,customer1936@example.com,1951-11-21,Prefer not to say,673774,陕西省,2023-09-14,Silver,App
+CUS-01937,杨明,customer1937@example.com,2001-03-15,Prefer not to say,793798,山东省,2025-06-01,Silver,SMS
+CUS-01938,赵欣,customer1938@example.com,1964-04-25,Prefer not to say,621688,陕西省,2021-01-13,Bronze,SMS
+CUS-01939,刘航,customer1939@example.com,2012-05-29,Female,257044,山东省,2020-01-20,Bronze,None
+CUS-01940,周航,customer1940@example.com,1985-08-26,Prefer not to say,833114,广东省,2018-10-10,Bronze,Email
+CUS-01941,吴悦,customer1941@example.com,1966-03-02,Prefer not to say,344585,四川省,2023-02-24,Platinum,App
+CUS-01942,孙博,customer1942@example.com,2017-07-30,Non-binary,877627,山东省,2022-06-28,Silver,SMS
+CUS-01943,吴欣,customer1943@example.com,1955-01-23,Male,348212,上海市,2020-04-09,Gold,App
+CUS-01944,孙妍,customer1944@example.com,1975-07-15,Prefer not to say,125094,上海市,2022-02-13,Bronze,App
+CUS-01945,杨晴,customer1945@example.com,1958-06-16,Female,490201,陕西省,2020-02-01,Bronze,App
+CUS-01946,刘妍,customer1946@example.com,1953-12-14,Non-binary,271068,四川省,2019-09-23,Silver,Email
+CUS-01947,赵远,customer1947@example.com,2002-04-25,Non-binary,794156,湖北省,2021-10-19,Bronze,None
+CUS-01948,孙远,customer1948@example.com,1967-07-05,Non-binary,677417,广东省,2025-04-19,Silver,App
+CUS-01949,陈博,customer1949@example.com,1956-11-10,Non-binary,279826,浙江省,2021-05-18,Bronze,Email
+CUS-01950,陈远,customer1950@example.com,1981-09-06,Female,643033,山东省,2022-02-19,Silver,SMS
+CUS-01951,李宁,customer1951@example.com,2006-07-23,Prefer not to say,515873,山东省,2022-09-08,Silver,None
+CUS-01952,林悦,customer1952@example.com,1975-09-16,Non-binary,836827,上海市,2021-12-28,Bronze,Email
+CUS-01953,吴明,customer1953@example.com,1993-01-02,Prefer not to say,481342,浙江省,2021-02-05,Platinum,Email
+CUS-01954,吴欣,customer1954@example.com,1972-03-24,Male,420415,广东省,2024-02-23,Bronze,App
+CUS-01955,刘明,customer1955@example.com,1994-07-05,Prefer not to say,190879,四川省,2023-10-29,Silver,SMS
+CUS-01956,陈晨,customer1956@example.com,1961-10-16,Female,705963,陕西省,2018-09-15,Bronze,SMS
+CUS-01957,王欣,customer1957@example.com,1964-05-14,Female,499249,湖北省,2020-11-15,Gold,None
+CUS-01958,李博,customer1958@example.com,1961-10-06,Non-binary,504135,陕西省,2020-05-13,Silver,Email
+CUS-01959,杨远,customer1959@example.com,1963-02-07,Non-binary,872581,湖北省,2020-08-18,Platinum,Email
+CUS-01960,杨航,customer1960@example.com,1999-04-30,Prefer not to say,450829,陕西省,2021-02-21,Silver,Email
+CUS-01961,陈琳,customer1961@example.com,2011-10-14,Non-binary,124342,上海市,2018-12-25,Gold,SMS
+CUS-01962,周宁,customer1962@example.com,1953-11-24,Female,868783,湖北省,2021-07-18,Silver,SMS
+CUS-01963,赵悦,customer1963@example.com,2017-06-14,Non-binary,434646,四川省,2019-03-01,Bronze,App
+CUS-01964,赵妍,customer1964@example.com,2003-12-03,Male,388886,广东省,2022-05-11,Silver,Email
+CUS-01965,刘航,customer1965@example.com,1967-04-10,Non-binary,585893,四川省,2018-02-08,Silver,SMS
+CUS-01966,钱晴,customer1966@example.com,1960-02-29,Female,136336,四川省,2021-03-18,Silver,SMS
+CUS-01967,刘宁,customer1967@example.com,1972-07-28,Prefer not to say,101488,四川省,2020-01-06,Gold,App
+CUS-01968,钱欣,customer1968@example.com,1989-09-01,Female,416693,四川省,2024-01-23,Bronze,App
+CUS-01969,刘悦,customer1969@example.com,1984-08-15,Female,350849,浙江省,2022-04-07,Silver,Email
+CUS-01970,孙远,customer1970@example.com,2013-01-22,Non-binary,142849,上海市,2022-03-02,Bronze,SMS
+CUS-01971,赵悦,customer1971@example.com,1979-08-13,Non-binary,668146,上海市,2022-04-08,Gold,None
+CUS-01972,郑妍,customer1972@example.com,1991-04-02,Non-binary,814734,湖北省,2024-08-16,Silver,App
+CUS-01973,杨明,customer1973@example.com,1962-05-15,Female,293229,山东省,2024-11-22,Bronze,Email
+CUS-01974,林宇,customer1974@example.com,1956-11-11,Male,228249,陕西省,2020-05-06,Platinum,SMS
+CUS-01975,钱妍,customer1975@example.com,1980-12-10,Male,163483,上海市,2018-08-13,Gold,App
+CUS-01976,孙晨,customer1976@example.com,1999-09-14,Male,560074,广东省,2020-07-18,Silver,App
+CUS-01977,刘宁,customer1977@example.com,1987-01-16,Prefer not to say,615433,湖北省,2020-01-28,Bronze,SMS
+CUS-01978,王远,customer1978@example.com,2009-07-28,Female,138455,上海市,2020-09-06,Bronze,App
+CUS-01979,李琳,customer1979@example.com,1967-03-05,Non-binary,556267,湖北省,2022-08-25,Platinum,None
+CUS-01980,孙晴,customer1980@example.com,1989-04-09,Prefer not to say,379695,浙江省,2018-01-21,Platinum,App
+CUS-01981,陈悦,customer1981@example.com,1975-09-09,Female,192102,湖北省,2021-05-12,Bronze,SMS
+CUS-01982,王欣,customer1982@example.com,1977-06-14,Non-binary,595274,浙江省,2018-02-24,Silver,App
+CUS-01983,王琳,customer1983@example.com,1982-09-03,Non-binary,662485,北京市,2023-01-02,Silver,Email
+CUS-01984,刘宁,customer1984@example.com,1972-02-19,Female,804960,湖北省,2021-05-05,Gold,None
+CUS-01985,吴远,customer1985@example.com,1969-09-26,Non-binary,818689,陕西省,2022-04-14,Platinum,SMS
+CUS-01986,王悦,customer1986@example.com,1997-01-07,Male,417088,广东省,2023-04-30,Bronze,App
+CUS-01987,刘晴,customer1987@example.com,1983-10-29,Prefer not to say,168152,四川省,2018-11-23,Bronze,Email
+CUS-01988,钱晴,customer1988@example.com,1965-06-11,Female,590940,四川省,2019-08-06,Silver,Email
+CUS-01989,刘宁,customer1989@example.com,2010-03-18,Female,617151,广东省,2019-10-08,Bronze,App
+CUS-01990,吴远,customer1990@example.com,1956-11-21,Prefer not to say,470004,上海市,2020-11-08,Silver,SMS
+CUS-01991,郑博,customer1991@example.com,1996-08-23,Male,861702,北京市,2020-07-02,Silver,App
+CUS-01992,钱欣,customer1992@example.com,2009-05-27,Female,730372,上海市,2024-12-23,Silver,Email
+CUS-01993,王宁,customer1993@example.com,1953-05-04,Non-binary,528214,广东省,2020-01-12,Silver,Email
+CUS-01994,钱博,customer1994@example.com,1975-11-14,Prefer not to say,496545,湖北省,2025-11-18,Silver,SMS
+CUS-01995,刘宇,customer1995@example.com,2000-02-07,Male,364329,北京市,2021-01-06,Bronze,App
+CUS-01996,赵宁,customer1996@example.com,2007-12-05,Male,489254,浙江省,2018-03-10,Bronze,Email
+CUS-01997,孙明,customer1997@example.com,1989-11-06,Prefer not to say,683372,北京市,2019-04-27,Bronze,SMS
+CUS-01998,孙宁,customer1998@example.com,1977-03-06,Non-binary,689770,陕西省,2023-10-28,Platinum,Email
+CUS-01999,王晴,customer1999@example.com,1956-07-16,Male,396211,浙江省,2020-04-29,Platinum,App
+CUS-02000,刘航,customer2000@example.com,1972-12-03,Non-binary,891531,山东省,2019-09-15,Gold,None

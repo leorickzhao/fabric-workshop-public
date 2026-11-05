@@ -1,0 +1,23 @@
+澄川会员生鲜超市（CC Retail）数据设计提示
+本文件说明数据设计；正式数据使用 scripts/generate_data.py 生成，不用临时生成的 CSV 替代校验。
+
+中文意图：
+设计虚构中国会员仓储场景：北京4店、上海4店（总部）、杭州3店、成都3店、
+武汉/西安/深圳/青岛各2店，8个唯一配送区/仓库，合计22店。
+门店/仓库/司机/销售/拣货引用实际员工键。客户只含会员属性，不新增会费账务。
+42种家庭大包装商品，合成人民币，不使用真实品牌或地址/个人。
+税率0是教学模型，不代表中国税法。日期固定锚点2026-05-21，事件UTC。
+生成27历史CSV和2份7天遥测，保留英文机器字段/控制枚举与中文显示值。
+运行应离线、有界；没有批准的目标和 --send 不发送事件。
+
+English design/runtime reference:
+Use the fictional CC Retail scenario, not any real retailer. Model 22 stores in
+eight Chinese cities and eight unique delivery regions (BJ, SH, ZJ, SC, HB, SN,
+GD, SD), with headquarters in Shanghai. Maintain valid keys across every table.
+Use synthetic CNY values and ISO dates anchored to 2026-05-21. The zero tax rate
+is a teaching simplification, not a tax claim. Store telemetry timestamps in UTC.
+Preserve machine IDs, field names and control enums such as chilled/frozen/ambient.
+Keep Chinese display values separate from supported English runtime questions.
+Use source-owned Power BI measures; descriptive ontology rules do not execute
+access control, masking, alerts or actions. Temperature/wastage co-occurrence is
+an investigation lead, not causal proof. Producers default to one offline cycle.

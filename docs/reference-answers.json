@@ -1,0 +1,103 @@
+{
+  "basis": "Local synthetic CSV only; default seed=42, anchor=2026-05-21. Not cloud or agent validation.",
+  "Q01": {
+    "sale_count": 56995,
+    "subtotal_cny": "100376744.84",
+    "tax_total_cny": "0.00",
+    "total_cny": "100376744.84"
+  },
+  "Q02": {
+    "上海市": {
+      "profit_cny": "4360943.02",
+      "subtotal_cny": "17847172.39",
+      "margin": 0.24434924
+    },
+    "北京市": {
+      "profit_cny": "4396734.70",
+      "subtotal_cny": "17994534.47",
+      "margin": 0.24433723
+    },
+    "四川省": {
+      "profit_cny": "3489854.17",
+      "subtotal_cny": "14306798.12",
+      "margin": 0.24392978
+    },
+    "山东省": {
+      "profit_cny": "2348906.50",
+      "subtotal_cny": "9625327.84",
+      "margin": 0.24403392
+    },
+    "广东省": {
+      "profit_cny": "2241946.32",
+      "subtotal_cny": "9165763.22",
+      "margin": 0.24460007
+    },
+    "浙江省": {
+      "profit_cny": "3256966.07",
+      "subtotal_cny": "13331380.31",
+      "margin": 0.24430824
+    },
+    "湖北省": {
+      "profit_cny": "2193546.11",
+      "subtotal_cny": "8966397.19",
+      "margin": 0.24464075
+    },
+    "陕西省": {
+      "profit_cny": "2235303.76",
+      "subtotal_cny": "9139371.30",
+      "margin": 0.2445796
+    }
+  },
+  "Q03": [
+    {
+      "store_id": "STR-0002",
+      "cost_cny": "21900.73"
+    },
+    {
+      "store_id": "STR-0005",
+      "cost_cny": "21877.18"
+    },
+    {
+      "store_id": "STR-0014",
+      "cost_cny": "21755.61"
+    },
+    {
+      "store_id": "STR-0019",
+      "cost_cny": "20638.86"
+    },
+    {
+      "store_id": "STR-0012",
+      "cost_cny": "20299.02"
+    }
+  ],
+  "Q04": {
+    "freezer": 156,
+    "fridge": 92
+  },
+  "Q05": [
+    {
+      "store_id": "STR-0009",
+      "reading_count": 484
+    },
+    {
+      "store_id": "STR-0004",
+      "reading_count": 440
+    },
+    {
+      "store_id": "STR-0015",
+      "reading_count": 417
+    },
+    {
+      "store_id": "STR-0021",
+      "reading_count": 406
+    },
+    {
+      "store_id": "STR-0005",
+      "reading_count": 394
+    }
+  ],
+  "Q06": {
+    "active_trucks_in_sample": 52,
+    "latest_event_time": "2026-05-21T23:30:00+00:00"
+  }
+}

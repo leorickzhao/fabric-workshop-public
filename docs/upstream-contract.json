@@ -1,0 +1,1091 @@
+{
+  "csv": {
+    "data/campaign_performance.csv": {
+      "columns": [
+        "campaign_id",
+        "date",
+        "impressions",
+        "clicks",
+        "conversions",
+        "revenue_aud"
+      ],
+      "rows": 1229
+    },
+    "data/campaigns.csv": {
+      "columns": [
+        "campaign_id",
+        "name",
+        "channel",
+        "start_date",
+        "end_date",
+        "budget_aud",
+        "target_segment",
+        "status"
+      ],
+      "rows": 40
+    },
+    "data/customers.csv": {
+      "columns": [
+        "customer_id",
+        "name",
+        "email",
+        "date_of_birth",
+        "gender",
+        "postcode",
+        "state",
+        "joined_date",
+        "loyalty_tier",
+        "preferred_channel"
+      ],
+      "rows": 2000
+    },
+    "data/drivers.csv": {
+      "columns": [
+        "driver_id",
+        "employee_id",
+        "name",
+        "license_class",
+        "license_issued",
+        "home_warehouse_id",
+        "shift"
+      ],
+      "rows": 80
+    },
+    "data/employee_skills.csv": {
+      "columns": [
+        "skill_record_id",
+        "employee_id",
+        "skill_name",
+        "certified_date",
+        "expiry_date"
+      ],
+      "rows": 2757
+    },
+    "data/employees.csv": {
+      "columns": [
+        "employee_id",
+        "name",
+        "role",
+        "department",
+        "location_id",
+        "location_type",
+        "employment_type",
+        "hire_date",
+        "base_salary_aud",
+        "manager_employee_id"
+      ],
+      "rows": 1097
+    },
+    "data/energy_consumption.csv": {
+      "columns": [
+        "store_id",
+        "date",
+        "kwh",
+        "cost_aud"
+      ],
+      "rows": 3102
+    },
+    "data/forklifts.csv": {
+      "columns": [
+        "forklift_id",
+        "warehouse_id",
+        "model",
+        "capacity_kg",
+        "last_service_date",
+        "status"
+      ],
+      "rows": 99
+    },
+    "data/fridges_freezers.csv": {
+      "columns": [
+        "fridge_id",
+        "store_id",
+        "code_name",
+        "unit_type",
+        "model",
+        "min_safe_temp_c",
+        "max_safe_temp_c",
+        "install_date",
+        "status"
+      ],
+      "rows": 248
+    },
+    "data/inwards_goods.csv": {
+      "columns": [
+        "receipt_id",
+        "warehouse_id",
+        "supplier_id",
+        "product_id",
+        "qty_in",
+        "unit_cost",
+        "receipt_date"
+      ],
+      "rows": 13789
+    },
+    "data/performance_kpis.csv": {
+      "columns": [
+        "employee_id",
+        "period_yyyymm",
+        "kpi_score",
+        "absenteeism_days",
+        "turnover_flag"
+      ],
+      "rows": 6582
+    },
+    "data/pick_events.csv": {
+      "columns": [
+        "pick_id",
+        "warehouse_id",
+        "worker_employee_id",
+        "pick_date",
+        "items_picked",
+        "errors",
+        "duration_minutes",
+        "pick_rate_items_per_hour",
+        "is_priority_customer",
+        "destination_store_id",
+        "tare_weight_kg",
+        "bulk_replacement_minutes"
+      ],
+      "rows": 190768
+    },
+    "data/products.csv": {
+      "columns": [
+        "product_id",
+        "sku",
+        "name",
+        "category",
+        "storage_type",
+        "unit_cost",
+        "unit_price",
+        "tax_rate",
+        "is_chilled",
+        "is_frozen",
+        "supplier_id",
+        "weight_kg",
+        "buffer_stock"
+      ],
+      "rows": 42
+    },
+    "data/promotions.csv": {
+      "columns": [
+        "promotion_id",
+        "product_id",
+        "promo_price",
+        "start_date",
+        "end_date",
+        "channel"
+      ],
+      "rows": 30
+    },
+    "data/routes.csv": {
+      "columns": [
+        "route_id",
+        "origin_warehouse_id",
+        "destination_store_id",
+        "distance_km",
+        "estimated_duration_hours",
+        "route_type"
+      ],
+      "rows": 22
+    },
+    "data/sale_lines.csv": {
+      "columns": [
+        "sale_id",
+        "product_id",
+        "qty",
+        "unit_price",
+        "tax_rate",
+        "line_total",
+        "line_tax",
+        "profit"
+      ],
+      "rows": 634148
+    },
+    "data/sales.csv": {
+      "columns": [
+        "sale_id",
+        "store_id",
+        "sale_date",
+        "sale_time",
+        "customer_id",
+        "salesperson_employee_id",
+        "subtotal",
+        "tax_total",
+        "total",
+        "payment_method"
+      ],
+      "rows": 97566
+    },
+    "data/shipment_lines.csv": {
+      "columns": [
+        "shipment_id",
+        "product_id",
+        "qty",
+        "line_weight_kg"
+      ],
+      "rows": 117893
+    },
+    "data/shipments.csv": {
+      "columns": [
+        "shipment_id",
+        "warehouse_id",
+        "store_id",
+        "ship_date",
+        "total_weight_kg",
+        "service_level"
+      ],
+      "rows": 6200
+    },
+    "data/store_stock.csv": {
+      "columns": [
+        "store_id",
+        "product_id",
+        "qty_on_hand",
+        "reorder_point",
+        "last_restocked_date"
+      ],
+      "rows": 924
+    },
+    "data/stores.csv": {
+      "columns": [
+        "store_id",
+        "name",
+        "site_name",
+        "city",
+        "state",
+        "address",
+        "postcode",
+        "latitude",
+        "longitude",
+        "size_sqm",
+        "opened_date",
+        "manager_employee_id"
+      ],
+      "rows": 22
+    },
+    "data/suppliers.csv": {
+      "columns": [
+        "supplier_id",
+        "name",
+        "country",
+        "contact_email",
+        "lead_time_days",
+        "quality_score",
+        "tier"
+      ],
+      "rows": 18
+    },
+    "data/training_records.csv": {
+      "columns": [
+        "training_id",
+        "employee_id",
+        "course_name",
+        "completion_date",
+        "priority",
+        "status"
+      ],
+      "rows": 2178
+    },
+    "data/trips.csv": {
+      "columns": [
+        "trip_id",
+        "truck_id",
+        "driver_id",
+        "route_id",
+        "departure_time",
+        "arrival_time",
+        "actual_duration_hours",
+        "status",
+        "cargo_weight_kg",
+        "fuel_l_per_100km"
+      ],
+      "rows": 6271
+    },
+    "data/trucks.csv": {
+      "columns": [
+        "truck_id",
+        "rego",
+        "model",
+        "capacity_kg",
+        "tare_weight_kg",
+        "home_warehouse_id",
+        "temperature_zone",
+        "status"
+      ],
+      "rows": 77
+    },
+    "data/warehouses.csv": {
+      "columns": [
+        "warehouse_id",
+        "name",
+        "state",
+        "address",
+        "city",
+        "latitude",
+        "longitude",
+        "size_sqm",
+        "warehouse_type",
+        "manager_employee_id"
+      ],
+      "rows": 8
+    },
+    "data/wastage.csv": {
+      "columns": [
+        "wastage_id",
+        "store_id",
+        "product_id",
+        "date",
+        "qty",
+        "cost_aud",
+        "reason"
+      ],
+      "rows": 5666
+    },
+    "telemetry/fridge_telemetry_1week.csv": {
+      "columns": [
+        "event_time",
+        "store_id",
+        "fridge_id",
+        "unit_type",
+        "temperature_c",
+        "humidity_pct",
+        "door_open"
+      ],
+      "rows": 499968
+    },
+    "telemetry/truck_telemetry_1week.csv": {
+      "columns": [
+        "event_time",
+        "truck_id",
+        "trip_id",
+        "origin_warehouse_id",
+        "destination_store_id",
+        "latitude",
+        "longitude",
+        "speed_kmh",
+        "heading_deg",
+        "cargo_temp_c",
+        "progress_pct"
+      ],
+      "rows": 18816
+    }
+  },
+  "notebooks": {
+    "01_create_schema.ipynb": {
+      "cells": 9,
+      "code": "LAKEHOUSE = \"KW_lh\"\nspark.sql(f\"USE {LAKEHOUSE}\")\nddl = [\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_warehouse (\n        warehouse_id STRING NOT NULL,\n        name STRING,\n        state STRING,\n        address STRING,\n        city STRING,\n        latitude DOUBLE,\n        longitude DOUBLE,\n        size_sqm INT,\n        warehouse_type STRING,\n        manager_employee_id STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_store (\n        store_id STRING NOT NULL,\n        name STRING,\n        site_name STRING,\n        city STRING,\n        state STRING,\n        address STRING,\n        postcode STRING,\n        latitude DOUBLE,\n        longitude DOUBLE,\n        size_sqm INT,\n        opened_date DATE,\n        manager_employee_id STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_fridge (\n        fridge_id STRING NOT NULL,\n        store_id STRING,\n        code_name STRING,\n        unit_type STRING,\n        model STRING,\n        min_safe_temp_c DOUBLE,\n        max_safe_temp_c DOUBLE,\n        install_date DATE,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_supplier (\n        supplier_id STRING NOT NULL,\n        name STRING,\n        country STRING,\n        contact_email STRING,\n        lead_time_days INT,\n        quality_score DOUBLE,\n        tier STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_product (\n        product_id STRING NOT NULL,\n        sku STRING,\n        name STRING,\n        category STRING,\n        storage_type STRING,\n        unit_cost DOUBLE\n        unit_price DOUBLE\n        tax_rate DOUBLE\n        is_chilled BOOLEAN,\n        is_frozen BOOLEAN,\n        supplier_id STRING,\n        weight_kg DOUBLE\n        buffer_stock INT\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_truck (\n        truck_id STRING NOT NULL,\n        rego STRING,\n        model STRING,\n        capacity_kg INT,\n        tare_weight_kg INT,\n        home_warehouse_id STRING,\n        temperature_zone STRING,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_driver (\n        driver_id STRING NOT NULL,\n        employee_id STRING,\n        name STRING,\n        license_class STRING,\n        license_issued DATE,\n        home_warehouse_id STRING,\n        shift STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_route (\n        route_id STRING NOT NULL,\n        origin_warehouse_id STRING,\n        destination_store_id STRING,\n        distance_km DOUBLE,\n        estimated_duration_hours DOUBLE,\n        route_type STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_forklift (\n        forklift_id STRING NOT NULL,\n        warehouse_id STRING,\n        model STRING,\n        capacity_kg INT,\n        last_service_date DATE,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_employee (\n        employee_id STRING NOT NULL,\n        name STRING,\n        role STRING,\n        department STRING,\n        location_id STRING,\n        location_type STRING,\n        employment_type STRING,\n        hire_date DATE,\n        base_salary_aud INT,\n        manager_employee_id STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_customer (\n        customer_id STRING NOT NULL,\n        name STRING,\n        email STRING,\n        date_of_birth DATE,\n        gender STRING,\n        postcode STRING,\n        state STRING,\n        joined_date DATE,\n        loyalty_tier STRING,\n        preferred_channel STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_campaign (\n        campaign_id STRING NOT NULL,\n        name STRING,\n        channel STRING,\n        start_date DATE,\n        end_date DATE,\n        budget_aud INT,\n        target_segment STRING,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_promotion (\n        promotion_id STRING NOT NULL,\n        product_id STRING,\n        promo_price DOUBLE\n        start_date DATE,\n        end_date DATE,\n        channel STRING\n    ) USING DELTA\"\"\",\n]\nfor stmt in ddl:\n    spark.sql(stmt)\nprint(f'Created {len(ddl)} dimension tables.')\nfact_ddl = [\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_store_stock (\n        store_id STRING,\n        product_id STRING,\n        qty_on_hand INT,\n        reorder_point INT,\n        last_restocked_date DATE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_inwards_goods (\n        receipt_id STRING,\n        warehouse_id STRING,\n        supplier_id STRING,\n        product_id STRING,\n        qty_in INT,\n        unit_cost DOUBLE\n        receipt_date DATE\n    ) USING DELTA PARTITIONED BY (receipt_date)\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_shipments (\n        shipment_id STRING,\n        warehouse_id STRING,\n        store_id STRING,\n        ship_date DATE,\n        total_weight_kg DOUBLE\n        service_level STRING\n    ) USING DELTA PARTITIONED BY (ship_date)\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_shipment_lines (\n        shipment_id STRING,\n        product_id STRING,\n        qty INT,\n        line_weight_kg DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_pick_events (\n        pick_id STRING,\n        warehouse_id STRING,\n        worker_employee_id STRING,\n        pick_date DATE,\n        items_picked INT,\n        errors INT,\n        duration_minutes DOUBLE,\n        pick_rate_items_per_hour DOUBLE,\n        is_priority_customer BOOLEAN,\n        destination_store_id STRING,\n        tare_weight_kg INT,\n        bulk_replacement_minutes DOUBLE\n    ) USING DELTA PARTITIONED BY (pick_date)\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_trips (\n        trip_id STRING,\n        truck_id STRING,\n        driver_id STRING,\n        route_id STRING,\n        departure_time TIMESTAMP,\n        arrival_time TIMESTAMP,\n        actual_duration_hours DOUBLE,\n        status STRING,\n        cargo_weight_kg DOUBLE,\n        fuel_l_per_100km DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_sales (\n        sale_id STRING,\n        store_id STRING,\n        sale_date DATE,\n        sale_time TIMESTAMP,\n        customer_id STRING,\n        salesperson_employee_id STRING,\n        subtotal DOUBLE\n        tax_total DOUBLE\n        total DOUBLE\n        payment_method STRING\n    ) USING DELTA PARTITIONED BY (sale_date)\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_sale_lines (\n        sale_id STRING,\n        product_id STRING,\n        qty INT,\n        unit_price DOUBLE\n        tax_rate DOUBLE\n        line_total DOUBLE\n        line_tax DOUBLE\n        profit DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_employee_skills (\n        skill_record_id STRING,\n        employee_id STRING,\n        skill_name STRING,\n        certified_date DATE,\n        expiry_date DATE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_performance_kpis (\n        employee_id STRING,\n        period_yyyymm STRING,\n        kpi_score DOUBLE,\n        absenteeism_days INT,\n        turnover_flag BOOLEAN\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_training_records (\n        training_id STRING,\n        employee_id STRING,\n        course_name STRING,\n        completion_date DATE,\n        priority STRING,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_campaign_performance (\n        campaign_id STRING,\n        date DATE,\n        impressions INT,\n        clicks INT,\n        conversions INT,\n        revenue_aud DOUBLE\n    ) USING DELTA PARTITIONED BY (date)\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_energy_consumption (\n        store_id STRING,\n        date DATE,\n        kwh DOUBLE,\n        cost_aud DOUBLE\n    ) USING DELTA PARTITIONED BY (date)\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_wastage (\n        wastage_id STRING,\n        store_id STRING,\n        product_id STRING,\n        date DATE,\n        qty INT,\n        cost_aud DOUBLE\n        reason STRING\n    ) USING DELTA PARTITIONED BY (date)\"\"\",\n]\nfor stmt in fact_ddl:\n    spark.sql(stmt)\nprint(f'Created {len(fact_ddl)} fact tables.')\nfrom pyspark.sql.functions import explode, sequence, to_date, lit, year, month, dayofmonth, dayofweek, date_format\ndf_dates = (spark.range(1).select(\n    explode(sequence(to_date(lit('2024-01-01')), to_date(lit('2027-12-31')))).alias('date'))\n    .withColumn('year', year('date'))\n    .withColumn('month', month('date'))\n    .withColumn('day', dayofmonth('date'))\n    .withColumn('day_of_week', dayofweek('date'))\n    .withColumn('month_name', date_format('date', 'MMMM'))\n    .withColumn('is_weekend', dayofweek('date').isin([1,7]))\n    .withColumn('financial_year', date_format('date', 'yyyy'))\n)\ndf_dates.write.mode('overwrite').format('delta').saveAsTable('dim_date')\nprint('dim_date built.')"
+    },
+    "01_create_schema_nopart.ipynb": {
+      "cells": 9,
+      "code": "LAKEHOUSE = \"KW_lh\"\nspark.sql(f\"USE {LAKEHOUSE}\")\nddl = [\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_warehouse (\n        warehouse_id STRING NOT NULL,\n        name STRING,\n        state STRING,\n        address STRING,\n        city STRING,\n        latitude DOUBLE,\n        longitude DOUBLE,\n        size_sqm INT,\n        warehouse_type STRING,\n        manager_employee_id STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_store (\n        store_id STRING NOT NULL,\n        name STRING,\n        site_name STRING,\n        city STRING,\n        state STRING,\n        address STRING,\n        postcode STRING,\n        latitude DOUBLE,\n        longitude DOUBLE,\n        size_sqm INT,\n        opened_date DATE,\n        manager_employee_id STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_fridge (\n        fridge_id STRING NOT NULL,\n        store_id STRING,\n        code_name STRING,\n        unit_type STRING,\n        model STRING,\n        min_safe_temp_c DOUBLE,\n        max_safe_temp_c DOUBLE,\n        install_date DATE,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_supplier (\n        supplier_id STRING NOT NULL,\n        name STRING,\n        country STRING,\n        contact_email STRING,\n        lead_time_days INT,\n        quality_score DOUBLE,\n        tier STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_product (\n        product_id STRING NOT NULL,\n        sku STRING,\n        name STRING,\n        category STRING,\n        storage_type STRING,\n        unit_cost DOUBLE,\n        unit_price DOUBLE,\n        tax_rate DOUBLE,\n        is_chilled BOOLEAN,\n        is_frozen BOOLEAN,\n        supplier_id STRING,\n        weight_kg DOUBLE,\n        buffer_stock INT\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_truck (\n        truck_id STRING NOT NULL,\n        rego STRING,\n        model STRING,\n        capacity_kg INT,\n        tare_weight_kg INT,\n        home_warehouse_id STRING,\n        temperature_zone STRING,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_driver (\n        driver_id STRING NOT NULL,\n        employee_id STRING,\n        name STRING,\n        license_class STRING,\n        license_issued DATE,\n        home_warehouse_id STRING,\n        shift STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_route (\n        route_id STRING NOT NULL,\n        origin_warehouse_id STRING,\n        destination_store_id STRING,\n        distance_km DOUBLE,\n        estimated_duration_hours DOUBLE,\n        route_type STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_forklift (\n        forklift_id STRING NOT NULL,\n        warehouse_id STRING,\n        model STRING,\n        capacity_kg INT,\n        last_service_date DATE,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_employee (\n        employee_id STRING NOT NULL,\n        name STRING,\n        role STRING,\n        department STRING,\n        location_id STRING,\n        location_type STRING,\n        employment_type STRING,\n        hire_date DATE,\n        base_salary_aud INT,\n        manager_employee_id STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_customer (\n        customer_id STRING NOT NULL,\n        name STRING,\n        email STRING,\n        date_of_birth DATE,\n        gender STRING,\n        postcode STRING,\n        state STRING,\n        joined_date DATE,\n        loyalty_tier STRING,\n        preferred_channel STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_campaign (\n        campaign_id STRING NOT NULL,\n        name STRING,\n        channel STRING,\n        start_date DATE,\n        end_date DATE,\n        budget_aud INT,\n        target_segment STRING,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS dim_promotion (\n        promotion_id STRING NOT NULL,\n        product_id STRING,\n        promo_price DOUBLE,\n        start_date DATE,\n        end_date DATE,\n        channel STRING\n    ) USING DELTA\"\"\",\n]\nfor stmt in ddl:\n    spark.sql(stmt)\nprint(f'Created {len(ddl)} dimension tables.')\nfact_ddl = [\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_store_stock (\n        store_id STRING,\n        product_id STRING,\n        qty_on_hand INT,\n        reorder_point INT,\n        last_restocked_date DATE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_inwards_goods (\n        receipt_id STRING,\n        warehouse_id STRING,\n        supplier_id STRING,\n        product_id STRING,\n        qty_in INT,\n        unit_cost DOUBLE,\n        receipt_date DATE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_shipments (\n        shipment_id STRING,\n        warehouse_id STRING,\n        store_id STRING,\n        ship_date DATE,\n        total_weight_kg DOUBLE,\n        service_level STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_shipment_lines (\n        shipment_id STRING,\n        product_id STRING,\n        qty INT,\n        line_weight_kg DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_pick_events (\n        pick_id STRING,\n        warehouse_id STRING,\n        worker_employee_id STRING,\n        pick_date DATE,\n        items_picked INT,\n        errors INT,\n        duration_minutes DOUBLE,\n        pick_rate_items_per_hour DOUBLE,\n        is_priority_customer BOOLEAN,\n        destination_store_id STRING,\n        tare_weight_kg INT,\n        bulk_replacement_minutes DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_trips (\n        trip_id STRING,\n        truck_id STRING,\n        driver_id STRING,\n        route_id STRING,\n        departure_time TIMESTAMP,\n        arrival_time TIMESTAMP,\n        actual_duration_hours DOUBLE,\n        status STRING,\n        cargo_weight_kg DOUBLE,\n        fuel_l_per_100km DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_sales (\n        sale_id STRING,\n        store_id STRING,\n        sale_date DATE,\n        sale_time TIMESTAMP,\n        customer_id STRING,\n        salesperson_employee_id STRING,\n        subtotal DOUBLE,\n        tax_total DOUBLE,\n        total DOUBLE,\n        payment_method STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_sale_lines (\n        sale_id STRING,\n        product_id STRING,\n        qty INT,\n        unit_price DOUBLE,\n        tax_rate DOUBLE,\n        line_total DOUBLE,\n        line_tax DOUBLE,\n        profit DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_employee_skills (\n        skill_record_id STRING,\n        employee_id STRING,\n        skill_name STRING,\n        certified_date DATE,\n        expiry_date DATE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_performance_kpis (\n        employee_id STRING,\n        period_yyyymm STRING,\n        kpi_score DOUBLE,\n        absenteeism_days INT,\n        turnover_flag BOOLEAN\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_training_records (\n        training_id STRING,\n        employee_id STRING,\n        course_name STRING,\n        completion_date DATE,\n        priority STRING,\n        status STRING\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_campaign_performance (\n        campaign_id STRING,\n        date DATE,\n        impressions INT,\n        clicks INT,\n        conversions INT,\n        revenue_aud DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_energy_consumption (\n        store_id STRING,\n        date DATE,\n        kwh DOUBLE,\n        cost_aud DOUBLE\n    ) USING DELTA\"\"\",\n    \"\"\"CREATE TABLE IF NOT EXISTS fact_wastage (\n        wastage_id STRING,\n        store_id STRING,\n        product_id STRING,\n        date DATE,\n        qty INT,\n        cost_aud DOUBLE,\n        reason STRING\n    ) USING DELTA\"\"\",\n]\nfor stmt in fact_ddl:\n    spark.sql(stmt)\nprint(f'Created {len(fact_ddl)} fact tables.')\nfrom pyspark.sql.functions import explode, sequence, to_date, lit, year, month, dayofmonth, dayofweek, date_format\ndf_dates = (spark.range(1).select(\n    explode(sequence(to_date(lit('2024-01-01')), to_date(lit('2027-12-31')))).alias('date'))\n    .withColumn('year', year('date'))\n    .withColumn('month', month('date'))\n    .withColumn('day', dayofmonth('date'))\n    .withColumn('day_of_week', dayofweek('date'))\n    .withColumn('month_name', date_format('date', 'MMMM'))\n    .withColumn('is_weekend', dayofweek('date').isin([1,7]))\n    .withColumn('financial_year', date_format('date', 'yyyy'))\n)\ndf_dates.write.mode('overwrite').format('delta').saveAsTable('dim_date')\nprint('dim_date built.')"
+    },
+    "02_ingest_csvs.ipynb": {
+      "cells": 9,
+      "code": "LAKEHOUSE = 'KW_lh'\nRAW_PATH  = f'Files/KW/raw'\nspark.sql(f'USE {LAKEHOUSE}')\n# Map: csv file (without extension) -> target Delta table name\nMAPPING = {\n    # dimensions\n    'warehouses':          'dim_warehouse',\n    'stores':              'dim_store',\n    'fridges_freezers':    'dim_fridge',\n    'suppliers':           'dim_supplier',\n    'products':            'dim_product',\n    'trucks':              'dim_truck',\n    'drivers':             'dim_driver',\n    'routes':              'dim_route',\n    'forklifts':           'dim_forklift',\n    'employees':           'dim_employee',\n    'customers':           'dim_customer',\n    'campaigns':           'dim_campaign',\n    'promotions':          'dim_promotion',\n    # facts\n    'store_stock':         'fact_store_stock',\n    'inwards_goods':       'fact_inwards_goods',\n    'shipments':           'fact_shipments',\n    'shipment_lines':      'fact_shipment_lines',\n    'pick_events':         'fact_pick_events',\n    'trips':               'fact_trips',\n    'sales':               'fact_sales',\n    'sale_lines':          'fact_sale_lines',\n    'employee_skills':     'fact_employee_skills',\n    'performance_kpis':    'fact_performance_kpis',\n    'training_records':    'fact_training_records',\n    'campaign_performance':'fact_campaign_performance',\n    'energy_consumption':  'fact_energy_consumption',\n    'wastage':             'fact_wastage',\n}\nfrom pyspark.sql.utils import AnalysisException\n\ndef load(csv_name: str, table_name: str):\n    path = f'{RAW_PATH}/{csv_name}.csv'\n    print(f'\\nLoading {path} -> {table_name}')\n    df = (spark.read\n          .option('header', True)\n          .option('inferSchema', True)\n          .option('multiLine', True)\n          .csv(path))\n    target_schema = spark.table(table_name).schema\n    # cast to target schema column-by-column where possible\n    for f in target_schema.fields:\n        if f.name in df.columns:\n            df = df.withColumn(f.name, df[f.name].cast(f.dataType))\n    df = df.select(*[f.name for f in target_schema.fields if f.name in df.columns])\n    df.write.mode('overwrite').option('mergeSchema', True).saveAsTable(table_name)\n    print(f'  loaded {df.count():,} rows')\n\nfor csv_name, table_name in MAPPING.items():\n    try:\n        load(csv_name, table_name)\n    except AnalysisException as e:\n        print(f'  SKIPPED {csv_name}: {e}')\nfor t in MAPPING.values():\n    n = spark.table(t).count()\n    print(f'{t:40s} {n:>10,}')\n# Quick sanity: top selling products last 30 days\ndisplay(spark.sql(\"\"\"\n    SELECT p.name, p.category, sum(sl.qty) AS units, round(sum(sl.line_total),2) AS revenue\n    FROM fact_sale_lines sl\n    JOIN fact_sales s     ON s.sale_id = sl.sale_id\n    JOIN dim_product p    ON p.product_id = sl.product_id\n    WHERE s.sale_date >= date_sub(current_date(), 30)\n    GROUP BY p.name, p.category\n    ORDER BY revenue DESC\n    LIMIT 15\n\"\"\"))\nfor t, cols in [\n    ('fact_sales',         'store_id, sale_date'),\n    ('fact_sale_lines',    'sale_id, product_id'),\n    ('fact_pick_events',   'warehouse_id, pick_date'),\n    ('fact_shipments',     'store_id, ship_date'),\n    ('fact_inwards_goods', 'warehouse_id, receipt_date'),\n]:\n    spark.sql(f'OPTIMIZE {t} ZORDER BY ({cols})')\nprint('Optimized.')"
+    },
+    "03_build_semantic_model.ipynb": {
+      "cells": 21,
+      "code": "%pip install semantic-link-labs\n%pip install -q semantic-link-labs\nimport sempy_labs as labs\nfrom sempy_labs.tom import connect_semantic_model\n\nDATASET   = \"KWretail\"            # semantic-model name\nLAKEHOUSE = \"KW_LH\"               # source lakehouse\nWORKSPACE = None                  # None = current workspace\nOVERWRITE = True                  # drop & recreate if it already exists\n\nDIMENSIONS = [\n    \"dim_warehouse\", \"dim_store\", \"dim_fridge\", \"dim_supplier\", \"dim_product\",\n    \"dim_truck\", \"dim_driver\", \"dim_route\", \"dim_forklift\", \"dim_employee\",\n    \"dim_customer\", \"dim_campaign\", \"dim_promotion\", \"dim_date\",\n]\nFACTS = [\n    \"fact_store_stock\", \"fact_inwards_goods\", \"fact_shipments\", \"fact_shipment_lines\",\n    \"fact_pick_events\", \"fact_trips\", \"fact_sales\", \"fact_sale_lines\",\n    \"fact_employee_skills\", \"fact_performance_kpis\", \"fact_training_records\",\n    \"fact_campaign_performance\", \"fact_energy_consumption\", \"fact_wastage\",\n]\nALL_TABLES = DIMENSIONS + FACTS\n\nlabs.directlake.generate_direct_lake_semantic_model(\n    dataset=DATASET,\n    tables=ALL_TABLES,\n    source=LAKEHOUSE,\n    source_type      = \"Lakehouse\",\n    source_workspace = WORKSPACE,\n    workspace=WORKSPACE,\n    refresh=True,\n)\nprint(f\"Created semantic model '{DATASET}' with {len(ALL_TABLES)} tables.\")\n\nTABLE_RENAMES = {\n    \"dim_warehouse\": \"Warehouse\",\n    \"dim_store\": \"Store\",\n    \"dim_fridge\": \"Fridge\",\n    \"dim_supplier\": \"Supplier\",\n    \"dim_product\": \"Products\",\n    \"dim_truck\": \"Truck\",\n    \"dim_driver\": \"Driver\",\n    \"dim_route\": \"Route\",\n    \"dim_forklift\": \"Forklift\",\n    \"dim_employee\": \"Employee\",\n    \"dim_customer\": \"Customer\",\n    \"dim_campaign\": \"Campaign\",\n    \"dim_promotion\": \"Promotion\",\n    \"dim_date\": \"Date\",\n    \"fact_store_stock\": \"Store Stock\",\n    \"fact_inwards_goods\": \"Inwards Goods\",\n    \"fact_shipments\": \"Shipments\",\n    \"fact_shipment_lines\": \"Shipment Lines\",\n    \"fact_pick_events\": \"Pick Events\",\n    \"fact_trips\": \"Trips\",\n    \"fact_sales\": \"Sales\",\n    \"fact_sale_lines\": \"Sale Lines\",\n    \"fact_employee_skills\": \"Employee Skills\",\n    \"fact_performance_kpis\": \"Performance KPIs\",\n    \"fact_training_records\": \"Training Records\",\n    \"fact_campaign_performance\": \"Campaign Performance\",\n    \"fact_energy_consumption\": \"Energy Consumption\",\n    \"fact_wastage\": \"Wastage\",\n}\n\nREPLACEMENTS = [\n    (\" Id\", \" ID\"), (\"Id \", \"ID \"), (\"Yyyymm\", \"YYYYMM\"),\n    (\" Kg\", \" kg\"), (\"Kmh\", \"km/h\"), (\" Aud\", \" AUD\"),\n    (\"Kwh\", \"kWh\"), (\"Sqm\", \"sqm\"), (\"Sku\", \"SKU\"),\n    (\"Kpi\", \"KPI\"), (\"Pct\", \"%\"), (\"Ctr\", \"CTR\"),\n    (\"Rego\", \"Rego\"), (\"Dob\", \"DOB\"),\n]\n\ndef prettify(name: str) -> str:\n    s = name.replace(\"_\", \" \").title()\n    for old, new in REPLACEMENTS:\n        s = s.replace(old, new)\n    if s.endswith(\" Id\"): s = s[:-3] + \" ID\"\n    if s == \"Id\": s = \"ID\"\n    return s\n\nwith connect_semantic_model(dataset=DATASET, readonly=False, workspace=WORKSPACE) as tom:\n    # Rename columns first (under original table names)\n    for tbl_old in list(TABLE_RENAMES.keys()):\n        for col in tom.model.Tables[tbl_old].Columns:\n            if col.Type.ToString() == \"RowNumber\":\n                continue\n            col.Name = prettify(col.Name)\n    # Then rename tables\n    for tbl_old, tbl_new in TABLE_RENAMES.items():\n        tom.model.Tables[tbl_old].Name = tbl_new\n\nprint(\"Tables and columns renamed.\")\n\nHIDE_KEY_COLUMNS = {\n    \"Warehouse\":             [\"Manager Employee ID\"],\n    \"Store\":                 [\"Manager Employee ID\"],\n    \"Fridge\":                [\"Store ID\"],\n    \"Products\":              [\"Supplier ID\"],\n    \"Truck\":                 [\"Home Warehouse ID\"],\n    \"Driver\":                [\"Home Warehouse ID\", \"Employee ID\"],\n    \"Route\":                 [\"Origin Warehouse ID\", \"Destination Store ID\"],\n    \"Forklift\":              [\"Warehouse ID\"],\n    \"Employee\":              [\"Location ID\", \"Manager Employee ID\"],\n    \"Promotion\":             [\"Product ID\"],\n    \"Store Stock\":           [\"Store ID\", \"Product ID\"],\n    \"Inwards Goods\":         [\"Warehouse ID\", \"Supplier ID\", \"Product ID\"],\n    \"Shipments\":             [\"Warehouse ID\", \"Store ID\"],\n    \"Shipment Lines\":        [\"Shipment ID\", \"Product ID\"],\n    \"Pick Events\":           [\"Warehouse ID\", \"Worker Employee ID\", \"Destination Store ID\"],\n    \"Trips\":                 [\"Truck ID\", \"Driver ID\", \"Route ID\"],\n    \"Sales\":                 [\"Store ID\", \"Customer ID\", \"Salesperson Employee ID\"],\n    \"Sale Lines\":            [\"Sale ID\", \"Product ID\"],\n    \"Employee Skills\":       [\"Employee ID\"],\n    \"Performance KPIs\":      [\"Employee ID\"],\n    \"Training Records\":      [\"Employee ID\"],\n    \"Campaign Performance\":  [\"Campaign ID\"],\n    \"Energy Consumption\":    [\"Store ID\"],\n    \"Wastage\":               [\"Store ID\", \"Product ID\"],\n}\nDATA_CATEGORIES = {\n    \"Warehouse\": {\n        \"Address\": \"Address\", \"City\": \"City\", \"State\": \"StateOrProvince\",\n        \"Latitude\": \"Latitude\", \"Longitude\": \"Longitude\",\n    },\n    \"Store\": {\n        \"Address\": \"Address\", \"City\": \"City\", \"State\": \"StateOrProvince\",\n        \"Postcode\": \"PostalCode\",\n        \"Latitude\": \"Latitude\", \"Longitude\": \"Longitude\",\n    },\n    \"Customer\": {\n        \"Postcode\": \"PostalCode\", \"State\": \"StateOrProvince\",\n    },\n    \"Supplier\": {\n        \"Country\": \"Country\",\n    },\n}\n\nwith connect_semantic_model(dataset=DATASET, readonly=False, workspace=WORKSPACE) as tom:\n    for tbl, cols in HIDE_KEY_COLUMNS.items():\n        for c in cols:\n            try:\n                tom.model.Tables[tbl].Columns[c].IsHidden = True\n            except Exception as ex:\n                print(f\"  skip hide {tbl}[{c}]: {ex}\")\n    for tbl, cats in DATA_CATEGORIES.items():\n        for c, cat in cats.items():\n            try:\n                tom.model.Tables[tbl].Columns[c].DataCategory = cat\n            except Exception as ex:\n                print(f\"  skip cat  {tbl}[{c}]: {ex}\")\n\nprint(\"Keys hidden and data categories applied.\")\n\nRELATIONSHIPS = [\n    # Dimension-to-dimension\n    (\"Fridge\",    \"Store ID\",            \"Store\",     \"Store ID\"),\n    (\"Products\",  \"Supplier ID\",         \"Supplier\",  \"Supplier ID\"),\n    (\"Truck\",     \"Home Warehouse ID\",   \"Warehouse\", \"Warehouse ID\"),\n    (\"Driver\",    \"Home Warehouse ID\",   \"Warehouse\", \"Warehouse ID\"),\n    (\"Route\",     \"Origin Warehouse ID\", \"Warehouse\", \"Warehouse ID\"),\n    (\"Route\",     \"Destination Store ID\",\"Store\",     \"Store ID\"),\n    (\"Forklift\",  \"Warehouse ID\",        \"Warehouse\", \"Warehouse ID\"),\n    (\"Promotion\", \"Product ID\",          \"Products\",   \"Product ID\"),\n\n    # Store Stock\n    (\"Store Stock\", \"Store ID\",   \"Store\",   \"Store ID\"),\n    (\"Store Stock\", \"Product ID\", \"Products\", \"Product ID\"),\n\n    # Inwards Goods\n    (\"Inwards Goods\", \"Warehouse ID\",  \"Warehouse\", \"Warehouse ID\"),\n    (\"Inwards Goods\", \"Supplier ID\",   \"Supplier\",  \"Supplier ID\"),\n    #(\"Inwards Goods\", \"Product ID\",    \"Products\",   \"Product ID\"),\n    (\"Inwards Goods\", \"Receipt Date\",  \"Date\",      \"Date\"),\n\n    # Shipments + lines\n    (\"Shipments\",      \"Warehouse ID\", \"Warehouse\", \"Warehouse ID\"),\n    (\"Shipments\",      \"Store ID\",     \"Store\",     \"Store ID\"),\n    (\"Shipments\",      \"Ship Date\",    \"Date\",      \"Date\"),\n    (\"Shipment Lines\", \"Shipment ID\",  \"Shipments\", \"Shipment ID\"),\n    (\"Shipment Lines\", \"Product ID\",   \"Products\",   \"Product ID\"),\n\n    # Pick Events\n    (\"Pick Events\", \"Warehouse ID\",          \"Warehouse\", \"Warehouse ID\"),\n    (\"Pick Events\", \"Worker Employee ID\",    \"Employee\",  \"Employee ID\"),\n    (\"Pick Events\", \"Destination Store ID\",  \"Store\",     \"Store ID\"),\n    (\"Pick Events\", \"Pick Date\",             \"Date\",      \"Date\"),\n\n    # Trips\n    (\"Trips\", \"Truck ID\",  \"Truck\",  \"Truck ID\"),\n    #(\"Trips\", \"Driver ID\", \"Driver\", \"Driver ID\"),\n    #(\"Trips\", \"Route ID\",  \"Route\",  \"Route ID\"),\n\n    # Sales + lines\n    (\"Sales\",      \"Store ID\",                  \"Store\",    \"Store ID\"),\n    (\"Sales\",      \"Customer ID\",               \"Customer\", \"Customer ID\"),\n    (\"Sales\",      \"Salesperson Employee ID\",   \"Employee\", \"Employee ID\"),\n    (\"Sales\",      \"Sale Date\",                 \"Date\",     \"Date\"),\n    (\"Sale Lines\", \"Sale ID\",                   \"Sales\",    \"Sale ID\"),\n    (\"Sale Lines\", \"Product ID\",                \"Products\",  \"Product ID\"),\n\n    # HR\n    (\"Employee Skills\",  \"Employee ID\", \"Employee\", \"Employee ID\"),\n    (\"Performance KPIs\", \"Employee ID\", \"Employee\", \"Employee ID\"),\n    (\"Training Records\", \"Employee ID\", \"Employee\", \"Employee ID\"),\n\n    # Marketing\n    (\"Campaign Performance\", \"Campaign ID\", \"Campaign\", \"Campaign ID\"),\n    (\"Campaign Performance\", \"Date\",        \"Date\",     \"Date\"),\n\n    # ESG\n    (\"Energy Consumption\", \"Store ID\", \"Store\",   \"Store ID\"),\n    (\"Energy Consumption\", \"Date\",     \"Date\",    \"Date\"),\n    (\"Wastage\",            \"Store ID\", \"Store\",   \"Store ID\"),\n    (\"Wastage\",            \"Product ID\",\"Products\",\"Product ID\"),\n    (\"Wastage\",            \"Date\",     \"Date\",    \"Date\"),\n]\n\nwith connect_semantic_model(dataset=DATASET, readonly=False, workspace=WORKSPACE) as tom:\n    for from_t, from_c, to_t, to_c in RELATIONSHIPS:\n        try:\n            tom.add_relationship(\n                from_table=from_t, from_column=from_c,\n                to_table=to_t,     to_column=to_c,\n                from_cardinality=\"Many\", to_cardinality=\"One\",\n                cross_filtering_behavior=\"OneDirection\",\n                is_active=True,\n            )\n        except Exception as ex:\n            print(f\"  skip rel {from_t}[{from_c}] -> {to_t}[{to_c}]: {ex}\")\n\nprint(f\"Created {len(RELATIONSHIPS)} relationships.\")\n\nMEASURES = [\n    # Sales\n    (\"Sales\", \"Total Sales\",    \"SUM ( Sales[Total] )\",                                \"\\\"$\\\"#,0\",     \"Sales\"),\n    (\"Sales\", \"Total Subtotal\", \"SUM ( Sales[Subtotal] )\",                             \"\\\"$\\\"#,0\",     \"Sales\"),\n    (\"Sales\", \"Total Tax\",      \"SUM ( Sales[Tax Total] )\",                            \"\\\"$\\\"#,0\",     \"Sales\"),\n    (\"Sales\", \"Sale Count\",     \"DISTINCTCOUNT ( Sales[Sale ID] )\",                    \"#,0\",          \"Sales\"),\n    (\"Sales\", \"Customer Count\", \"DISTINCTCOUNT ( Sales[Customer ID] )\",                \"#,0\",          \"Sales\"),\n    (\"Sales\", \"Avg Sale Value\", \"DIVIDE ( [Total Sales], [Sale Count] )\",              \"\\\"$\\\"#,0.00\", \"Sales\"),\n\n    # Sale Lines\n    (\"Sale Lines\", \"Total Profit\",  \"SUM ( \\u0027Sale Lines\\u0027[Profit] )\",        \"\\\"$\\\"#,0\",    \"Profitability\"),\n    (\"Sale Lines\", \"Units Sold\",    \"SUM ( \\u0027Sale Lines\\u0027[Qty] )\",           \"#,0\",          \"Profitability\"),\n    (\"Sale Lines\", \"Profit Margin %\",\"DIVIDE ( [Total Profit], [Total Sales] )\",        \"0.0%\",        \"Profitability\"),\n\n    # Wastage\n    (\"Wastage\", \"Wastage Quantity\", \"SUM ( Wastage[Qty] )\",            \"#,0\",          \"Wastage\"),\n    (\"Wastage\", \"Wastage Cost\",     \"SUM ( Wastage[Cost AUD] )\",       \"\\\"$\\\"#,0\",   \"Wastage\"),\n\n    # Energy\n    (\"Energy Consumption\", \"Total kWh\",        \"SUM ( \\u0027Energy Consumption\\u0027[kWh] )\",       \"#,0\",         \"Energy\"),\n    (\"Energy Consumption\", \"Energy Cost AUD\",  \"SUM ( \\u0027Energy Consumption\\u0027[Cost AUD] )\",  \"\\\"$\\\"#,0\",  \"Energy\"),\n\n    # Campaign Performance\n    (\"Campaign Performance\", \"Impression Count\",  \"SUM ( \\u0027Campaign Performance\\u0027[Impressions] )\",   \"#,0\",           \"Marketing\"),\n    (\"Campaign Performance\", \"Click Count\",       \"SUM ( \\u0027Campaign Performance\\u0027[Clicks] )\",        \"#,0\",           \"Marketing\"),\n    (\"Campaign Performance\", \"Num Conversions\",  \"SUM ( \\u0027Campaign Performance\\u0027[Conversions] )\",   \"#,0\",           \"Marketing\"),\n    (\"Campaign Performance\", \"Revenue\",  \"SUM ( \\u0027Campaign Performance\\u0027[Revenue AUD] )\",   \"\\\"$\\\"#,0\",    \"Marketing\"),\n    (\"Campaign Performance\", \"CTR %\",        \"DIVIDE ( [Clicks], [Impressions] )\",                        \"0.00%\",         \"Marketing\"),\n    (\"Campaign Performance\", \"Conversion Rate %\",\"DIVIDE ( [Conversions], [Clicks] )\",                    \"0.00%\",         \"Marketing\"),\n\n    # Trips\n    (\"Trips\", \"Trip Count\",          \"DISTINCTCOUNT ( Trips[Trip ID] )\",                  \"#,0\",     \"Logistics\"),\n    (\"Trips\", \"Avg Trip Hours\",      \"AVERAGE ( Trips[Actual Duration Hours] )\",          \"0.0\",     \"Logistics\"),\n    (\"Trips\", \"Avg Fuel L per 100km\",\"AVERAGE ( Trips[Fuel L Per 100Km] )\",               \"0.0\",     \"Logistics\"),\n\n    # Pick Events\n    (\"Pick Events\", \"Num Items Picked\",   \"SUM ( \\u0027Pick Events\\u0027[Items Picked] )\",                          \"#,0\", \"Warehouse Ops\"),\n    (\"Pick Events\", \"Total Errors\",   \"SUM ( \\u0027Pick Events\\u0027[Errors] )\",                                \"#,0\", \"Warehouse Ops\"),\n    (\"Pick Events\", \"Avg Pick Rate\",  \"AVERAGE ( \\u0027Pick Events\\u0027[Pick Rate Items Per Hour] )\",          \"#,0\", \"Warehouse Ops\"),\n    (\"Pick Events\", \"Error Rate %\",   \"DIVIDE ( [Total Errors], [Items Picked] )\",                                \"0.00%\",\"Warehouse Ops\"),\n\n    # Inwards Goods\n    (\"Inwards Goods\", \"Qty Received\",  \"SUM ( \\u0027Inwards Goods\\u0027[Qty In] )\",                                                              \"#,0\",         \"Warehouse Ops\"),\n    (\"Inwards Goods\", \"Inwards Cost\",  \"SUMX ( \\u0027Inwards Goods\\u0027, \\u0027Inwards Goods\\u0027[Qty In] * \\u0027Inwards Goods\\u0027[Unit Cost] )\", \"\\\"$\\\"#,0\", \"Warehouse Ops\"),\n\n    # Shipments\n    (\"Shipments\", \"Shipment Count\",  \"DISTINCTCOUNT ( Shipments[Shipment ID] )\",     \"#,0\",  \"Logistics\"),\n    (\"Shipments\", \"Shipment Weight kg\",\"SUM ( Shipments[Total Weight kg] )\",        \"#,0\",  \"Logistics\"),\n\n    # HR\n    (\"Performance KPIs\", \"Avg KPI Score\",   \"AVERAGE ( \\u0027Performance KPIs\\u0027[KPI Score] )\",              \"0.00\",   \"Workforce\"),\n    (\"Performance KPIs\", \"Days of Absence\",\"SUM ( \\u0027Performance KPIs\\u0027[Absenteeism Days] )\",           \"#,0\",    \"Workforce\"),\n    (\"Training Records\",\"Trainings Completed\",\"CALCULATE ( COUNTROWS ( \\u0027Training Records\\u0027 ), \\u0027Training Records\\u0027[Status] = \\\"Completed\\\" )\", \"#,0\", \"Workforce\"),\n]\n\nwith connect_semantic_model(dataset=DATASET, readonly=False, workspace=WORKSPACE) as tom:\n    for tbl, name, expr, fmt, folder in MEASURES:\n        try:\n            tom.add_measure(\n                table_name=tbl, measure_name=name, expression=expr,\n                format_string=fmt, display_folder=folder,\n            )\n        except Exception as ex:\n            print(f\"  skip measure {name}: {ex}\")\n\nprint(f\"Created {len(MEASURES)} measures.\")\n\nPERSPECTIVES = {\n    \"Retail\": [\n        \"Store\", \"Products\", \"Customer\", \"Promotion\", \"Sales\", \"Sale Lines\",\n        \"Store Stock\", \"Date\",\n    ],\n    \"Operations\": [\n        \"Warehouse\", \"Truck\", \"Driver\", \"Route\", \"Forklift\", \"Trips\",\n        \"Pick Events\", \"Inwards Goods\", \"Shipments\", \"Shipment Lines\",\n        \"Supplier\", \"Products\", \"Date\",\n    ],\n    \"Marketing\": [\n        \"Campaign\", \"Campaign Performance\", \"Customer\", \"Promotion\",\n        \"Products\", \"Date\",\n    ],\n    \"Workforce\": [\n        \"Employee\", \"Employee Skills\", \"Performance KPIs\", \"Training Records\",\n        \"Warehouse\", \"Store\", \"Date\",\n    ],\n    \"Sustainability\": [\n        \"Energy Consumption\", \"Wastage\", \"Store\", \"Fridge\", \"Products\", \"Date\",\n    ],\n}\n\nwith connect_semantic_model(dataset=DATASET, readonly=False, workspace=WORKSPACE) as tom:\n    for p, tables in PERSPECTIVES.items():\n        try:\n            tom.add_perspective(perspective_name=p)\n        except Exception as ex:\n            print(f\"  perspective {p} already exists or error: {ex}\")\n        for t in tables:\n            try:\n                tbl_obj = tom.model.Tables[t]\n                tom.add_to_perspective(object=tbl_obj, perspective_name=p)\n            except Exception as ex:\n                print(f\"  skip add {t} -> {p}: {ex}\")\n\nprint(f\"Created {len(PERSPECTIVES)} perspectives.\")\n\nlabs.refresh_semantic_model(dataset=DATASET, workspace=WORKSPACE, refresh_type=\"full\")\n\nwith connect_semantic_model(dataset=DATASET, readonly=True, workspace=WORKSPACE) as tom:\n    n_tables   = sum(1 for _ in tom.model.Tables)\n    n_columns  = sum(1 for t in tom.model.Tables for _ in t.Columns)\n    n_measures = sum(1 for t in tom.model.Tables for _ in t.Measures)\n    n_rels     = sum(1 for _ in tom.model.Relationships)\n    n_persp    = sum(1 for _ in tom.model.Perspectives)\n    print(f\"Tables:        {n_tables}\")\n    print(f\"Columns:       {n_columns}\")\n    print(f\"Measures:      {n_measures}\")\n    print(f\"Relationships: {n_rels}\")\n    print(f\"Perspectives:  {n_persp}\")\n"
+    }
+  },
+  "rules": {
+    "ruleCount": 19,
+    "rules": [
+      {
+        "lineageTag": "aa95fd9d-c9cf-4493-9ad4-f2a005581fe8",
+        "name": "Customer ID required",
+        "description": "Ensures each customer can be uniquely identified and referenced reliably.",
+        "statement": "Every Customer record must have a non-empty customer_id.",
+        "referencedEntities": [
+          {
+            "entity": "Customer",
+            "propertyScope": "specific",
+            "properties": [
+              "customer_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "scope",
+            "value": "Customer"
+          },
+          {
+            "name": "type",
+            "value": "Completeness"
+          }
+        ]
+      },
+      {
+        "lineageTag": "f239cfa0-c1bb-41c6-9f84-8c05f6850e98",
+        "name": "Sales customer reference must exist",
+        "description": "Prevents sales records from pointing to missing customers.",
+        "statement": "Every Sales.customer_id must match an existing Customer.customer_id.",
+        "referencedEntities": [
+          {
+            "entity": "Sales",
+            "propertyScope": "specific",
+            "properties": [
+              "customer_id"
+            ]
+          },
+          {
+            "entity": "Customer",
+            "propertyScope": "specific",
+            "properties": [
+              "customer_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "scope",
+            "value": "Sales"
+          },
+          {
+            "name": "type",
+            "value": "Referential Integrity"
+          }
+        ]
+      },
+      {
+        "lineageTag": "d945f44b-b4cf-480b-8dca-963cb4e27461",
+        "name": "Sale line sale reference must exist",
+        "description": "Ensures each sale line belongs to a real sales transaction.",
+        "statement": "Every SaleLine.sale_id must match an existing Sales.sale_id.",
+        "referencedEntities": [
+          {
+            "entity": "SaleLine",
+            "propertyScope": "specific",
+            "properties": [
+              "sale_id"
+            ]
+          },
+          {
+            "entity": "Sales",
+            "propertyScope": "specific",
+            "properties": [
+              "sale_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "scope",
+            "value": "SaleLine"
+          },
+          {
+            "name": "type",
+            "value": "Referential Integrity"
+          }
+        ]
+      },
+      {
+        "lineageTag": "28d7ae41-858a-4bd0-892c-76184c6570ce",
+        "name": "Sale line product reference must exist",
+        "description": "Ensures each sold line item refers to a real product.",
+        "statement": "Every SaleLine.product_id must match an existing Product.product_id.",
+        "referencedEntities": [
+          {
+            "entity": "SaleLine",
+            "propertyScope": "specific",
+            "properties": [
+              "product_id"
+            ]
+          },
+          {
+            "entity": "Product",
+            "propertyScope": "specific",
+            "properties": [
+              "product_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "High"
+          },
+          {
+            "name": "scope",
+            "value": "SaleLine"
+          },
+          {
+            "name": "type",
+            "value": "Referntial Integrity"
+          }
+        ]
+      },
+      {
+        "lineageTag": "be8c8ba9-b5df-4817-b548-21dc1a271f8d",
+        "name": "Campaign start date must precede end date",
+        "description": "Prevents invalid campaign periods.",
+        "statement": "For every Campaign, start_date must be less than or equal to end_date.",
+        "referencedEntities": [
+          {
+            "entity": "Campaign",
+            "propertyScope": "specific",
+            "properties": [
+              "start_date",
+              "end_date"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "Medium"
+          },
+          {
+            "name": "scope",
+            "value": "Campaign"
+          },
+          {
+            "name": "type",
+            "value": "Temporal consistency"
+          }
+        ]
+      },
+      {
+        "lineageTag": "134f851d-8106-46dd-a027-72b252f01da9",
+        "name": "Promotion start date must precede end date",
+        "description": "Prevents invalid promotion windows.",
+        "statement": "For every Promotion, start_date must be less than or equal to end_date.",
+        "referencedEntities": [
+          {
+            "entity": "Promotion",
+            "propertyScope": "specific",
+            "properties": [
+              "start_date",
+              "end_date"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "Medium"
+          },
+          {
+            "name": "scope",
+            "value": "Promotion"
+          },
+          {
+            "name": "type",
+            "value": "Temporal consistency"
+          }
+        ]
+      },
+      {
+        "lineageTag": "d931ff5c-1864-41e5-82b8-0d92ea202adf",
+        "name": "Non-negative numeric values",
+        "description": "Catches obvious bad data in financial, volume, and usage fields.",
+        "statement": "Numeric quantity, amount, price, cost, and usage fields must be greater than or equal to zero unless business logic explicitly allows negatives.",
+        "referencedEntities": [
+          {
+            "entity": "Sales",
+            "propertyScope": "specific",
+            "properties": [
+              "subtotal",
+              "tax_total",
+              "total"
+            ]
+          },
+          {
+            "entity": "SaleLine",
+            "propertyScope": "specific",
+            "properties": [
+              "qty",
+              "line_total"
+            ]
+          },
+          {
+            "entity": "Campaign",
+            "propertyScope": "specific",
+            "properties": [
+              "budget_aud"
+            ]
+          },
+          {
+            "entity": "CampaignPerformance",
+            "propertyScope": "specific",
+            "properties": [
+              "revenue_aud"
+            ]
+          },
+          {
+            "entity": "InwardsGoods",
+            "propertyScope": "specific",
+            "properties": [
+              "qty_in",
+              "unit_cost"
+            ]
+          },
+          {
+            "entity": "EnergyConsumption",
+            "propertyScope": "specific",
+            "properties": [
+              "kwh",
+              "cost_aud"
+            ]
+          },
+          {
+            "entity": "Wastage",
+            "propertyScope": "specific",
+            "properties": [
+              "qty"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "Medium"
+          },
+          {
+            "name": "scope",
+            "value": "Multiple entities"
+          },
+          {
+            "name": "type",
+            "value": "Range validation"
+          }
+        ]
+      },
+      {
+        "lineageTag": "969971e5-2e69-425e-b9f4-8457b5e06972",
+        "name": "Fridge telemetry values must be valid",
+        "description": "Ensures telemetry is usable and physically plausible.",
+        "statement": "Fridge.humidity_pct must be between 0 and 100, temperature_c must be between min_safe_temp_c and max_safe_temp_c, and telemetry readings must include event_time.",
+        "referencedEntities": [
+          {
+            "entity": "Fridge",
+            "propertyScope": "specific",
+            "properties": [
+              "event_time",
+              "temperature_c",
+              "humidity_pct",
+              "min_safe_temp_c",
+              "max_safe_temp_c"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "High"
+          },
+          {
+            "name": "scope",
+            "value": "Fridge"
+          },
+          {
+            "name": "type",
+            "value": "Sensor data validation"
+          }
+        ]
+      },
+      {
+        "lineageTag": "f1d5a571-0508-4527-95c2-a9611e8777e8",
+        "name": "PII must be masked before exposure",
+        "description": "Prevents personal data from being exposed in readable form.",
+        "statement": "Any property containing personal data must be masked or redacted before it is shown in query results, dashboards, exports, logs, or downstream reports.",
+        "referencedEntities": [
+          {
+            "entity": "Driver",
+            "propertyScope": "specific",
+            "properties": [
+              "name"
+            ]
+          },
+          {
+            "entity": "Employee",
+            "propertyScope": "specific",
+            "properties": [
+              "name"
+            ]
+          },
+          {
+            "entity": "Customer",
+            "propertyScope": "specific",
+            "properties": [
+              "name",
+              "email",
+              "date_of_birth",
+              "postcode"
+            ]
+          },
+          {
+            "entity": "Supplier",
+            "propertyScope": "specific",
+            "properties": [
+              "contact_email"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "scope",
+            "value": "PII / personal data"
+          },
+          {
+            "name": "type",
+            "value": "Data protection"
+          }
+        ]
+      },
+      {
+        "lineageTag": "6472d0b0-5d45-4294-9b70-2fa75967099b",
+        "name": "Store stock should not be negative",
+        "description": "For every StoreStock record, qty_on_hand must be greater than or equal to 0, and reorder_point must be greater than or equal to 0.",
+        "statement": "Prevents invalid inventory states where on-hand stock or reorder threshold is below zero.",
+        "referencedEntities": [
+          {
+            "entity": "StoreStock",
+            "propertyScope": "specific",
+            "properties": [
+              "qty_on_hand",
+              "reorder_point"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": [
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "type",
+            "value": "Range validation"
+          },
+          {
+            "name": "scope",
+            "value": "StoreStock"
+          }
+        ]
+      },
+      {
+        "lineageTag": "f6222cf6-0bfa-4997-aa05-350cf7ab18f3",
+        "name": "Sales total must reconcile",
+        "description": "Ensures the sales header total matches subtotal plus tax.",
+        "statement": "For every Sales record, total must equal subtotal + tax_total.",
+        "referencedEntities": [
+          {
+            "entity": "Sales",
+            "propertyScope": "specific",
+            "properties": [
+              "subtotal",
+              "tax_total",
+              "total"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "8c0f3b83-8589-4206-9e31-c41534873969",
+        "name": "Sale line quantity must be positive",
+        "description": "Prevents zero or negative sale line quantities.",
+        "statement": "Every SaleLine.qty must be greater than 0.",
+        "referencedEntities": [
+          {
+            "entity": "SaleLine",
+            "propertyScope": "specific",
+            "properties": [
+              "qty"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "f409b4eb-ed62-41d0-b026-041578ed8c19",
+        "name": "Employee cannot report to self",
+        "description": "Prevents circular self-management on employee records.",
+        "statement": "For every Employee, manager_employee_id must not equal employee_id.",
+        "referencedEntities": [
+          {
+            "entity": "Employee",
+            "propertyScope": "specific",
+            "properties": [
+              "employee_id",
+              "manager_employee_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [
+          "EmployeeReportsToEmployee"
+        ],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "6208b010-cfee-43dd-918b-25b2ddcf7fc9",
+        "name": "Employee skill certification dates must be ordered",
+        "description": "Prevents certification windows from being inverted.",
+        "statement": "For every EmployeeSkill record, certified_date must be less than or equal to expiry_date.",
+        "referencedEntities": [
+          {
+            "entity": "EmployeeSkill",
+            "propertyScope": "specific",
+            "properties": [
+              "certified_date",
+              "expiry_date"
+            ]
+          }
+        ],
+        "referencedRelationships": [],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "7d33d402-58d0-468e-9df2-aae9911f7744",
+        "name": "Product supplier reference must exist",
+        "description": "Prevents products from pointing to missing suppliers.",
+        "statement": "Every Product.supplier_id must match an existing Supplier.supplier_id.",
+        "referencedEntities": [
+          {
+            "entity": "Product",
+            "propertyScope": "specific",
+            "properties": [
+              "supplier_id"
+            ]
+          },
+          {
+            "entity": "Supplier",
+            "propertyScope": "specific",
+            "properties": [
+              "supplier_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [
+          "ProductSuppliedBySupplier"
+        ],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "d9ecaceb-dd85-42d3-9c82-9fa7532e4ae2",
+        "name": "Inwards goods references must exist",
+        "description": "Prevents inbound receipts from pointing to missing product, supplier, or warehouse records.",
+        "statement": "Every InwardsGoods.product_id, InwardsGoods.supplier_id, and InwardsGoods.warehouse_id must match existing Product.product_id, Supplier.supplier_id, and Warehouse.warehouse_id values.",
+        "referencedEntities": [
+          {
+            "entity": "InwardsGoods",
+            "propertyScope": "specific",
+            "properties": [
+              "product_id",
+              "supplier_id",
+              "warehouse_id"
+            ]
+          },
+          {
+            "entity": "Product",
+            "propertyScope": "specific",
+            "properties": [
+              "product_id"
+            ]
+          },
+          {
+            "entity": "Supplier",
+            "propertyScope": "specific",
+            "properties": [
+              "supplier_id"
+            ]
+          },
+          {
+            "entity": "Warehouse",
+            "propertyScope": "specific",
+            "properties": [
+              "warehouse_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [
+          "InwardsGoodsForProduct",
+          "InwardsGoodsFromSupplier",
+          "InwardsGoodsAtWarehouse"
+        ],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "5b9124a6-1dcf-4400-a62f-600ed88ba7a9",
+        "name": "Store and warehouse managers must exist",
+        "description": "Prevents store and warehouse manager references from pointing to missing employees.",
+        "statement": "Every Store.manager_employee_id and Warehouse.manager_employee_id must match an existing Employee.employee_id.",
+        "referencedEntities": [
+          {
+            "entity": "Store",
+            "propertyScope": "specific",
+            "properties": [
+              "manager_employee_id"
+            ]
+          },
+          {
+            "entity": "Warehouse",
+            "propertyScope": "specific",
+            "properties": [
+              "manager_employee_id"
+            ]
+          },
+          {
+            "entity": "Employee",
+            "propertyScope": "specific",
+            "properties": [
+              "employee_id"
+            ]
+          }
+        ],
+        "referencedRelationships": [
+          "StoreManagedByEmployee",
+          "WarehouseManagedByEmployee"
+        ],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "25e0a633-5472-4d1d-b37d-640d972a071a",
+        "name": "Operational event dates must be present",
+        "description": "Ensures operational events are dated.",
+        "statement": "Every Sales.sale_date, InwardsGoods.receipt_date, PickEvent.pick_date, and Wastage.date must be present.",
+        "referencedEntities": [
+          {
+            "entity": "Sales",
+            "propertyScope": "specific",
+            "properties": [
+              "sale_date"
+            ]
+          },
+          {
+            "entity": "InwardsGoods",
+            "propertyScope": "specific",
+            "properties": [
+              "receipt_date"
+            ]
+          },
+          {
+            "entity": "PickEvent",
+            "propertyScope": "specific",
+            "properties": [
+              "pick_date"
+            ]
+          },
+          {
+            "entity": "Wastage",
+            "propertyScope": "specific",
+            "properties": [
+              "date"
+            ]
+          }
+        ],
+        "referencedRelationships": [
+          "SalesOnDate",
+          "InwardsGoodsOnDate",
+          "PickEventOnDate",
+          "WastageOnDate"
+        ],
+        "synonyms": [],
+        "annotations": []
+      },
+      {
+        "lineageTag": "833ce0c7-70a4-47ae-a580-af96c25b1da7",
+        "name": "Performance KPI score must be between 0 and 100",
+        "description": "Assumes the KPI scorecard uses a normalized 0 to 100 scale.",
+        "statement": "For every PerformanceKPI record, kpi_score must be between 0 and 100.",
+        "referencedEntities": [
+          {
+            "entity": "PerformanceKPI",
+            "propertyScope": "specific",
+            "properties": [
+              "kpi_score"
+            ]
+          }
+        ],
+        "referencedRelationships": [
+          "PerformanceKPIForEmployee"
+        ],
+        "synonyms": [],
+        "annotations": []
+      }
+    ]
+  },
+  "payloads": {
+    "fridge_telemetry_producer.py": [
+      [
+        "telemetry_type",
+        "event_time",
+        "store_id",
+        "fridge_id",
+        "unit_type",
+        "code_name",
+        "model",
+        "temperature_c",
+        "humidity_pct",
+        "door_open",
+        "min_safe_temp_c",
+        "max_safe_temp_c"
+      ]
+    ],
+    "truck_telemetry_producer.py": [
+      [
+        "telemetry_type",
+        "event_time",
+        "truck_id",
+        "rego",
+        "trip_id",
+        "origin_warehouse_id",
+        "destination_store_id",
+        "latitude",
+        "longitude",
+        "speed_kmh",
+        "heading_deg",
+        "cargo_temp_c",
+        "progress_pct",
+        "status"
+      ]
+    ]
+  }
+}

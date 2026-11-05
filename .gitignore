@@ -1,0 +1,36 @@
+# Local configuration and credentials
+.azure/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+~$*
+*.log
+
+# Local research, cloud evidence, tools, and unpublished build artifacts
+.copilot-tracking/
+.tools/
+.azure/local/
+dist/
+infra/*.json
+!infra/*.parameters.example.json
+!infra/bicepconfig.json
+*.local.bicepparam

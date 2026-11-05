@@ -1,0 +1,1189 @@
+﻿employee_id,name,role,department,location_id,location_type,employment_type,hire_date,base_salary_cny,manager_employee_id
+EMP-00001,林欣,CMO,Marketing,HEAD-OFFICE,Head Office,Casual,2019-12-22,219628,
+EMP-00002,钱琳,CMO,Marketing,HEAD-OFFICE,Head Office,Full-Time,2013-05-22,69822,EMP-00001
+EMP-00003,王晴,CMO,Marketing,HEAD-OFFICE,Head Office,Part-Time,2015-02-02,165058,EMP-00001
+EMP-00004,赵宇,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Full-Time,2022-09-17,156252,EMP-00001
+EMP-00005,郑欣,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Full-Time,2019-03-08,155551,EMP-00001
+EMP-00006,周欣,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Casual,2012-07-25,212082,EMP-00001
+EMP-00007,周晴,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Full-Time,2020-03-31,147771,EMP-00001
+EMP-00008,赵宁,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Part-Time,2013-05-15,100329,EMP-00001
+EMP-00009,郑宁,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Casual,2024-06-04,126250,EMP-00001
+EMP-00010,刘明,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Part-Time,2019-10-01,155389,EMP-00001
+EMP-00011,郑明,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Part-Time,2025-07-03,131915,EMP-00001
+EMP-00012,孙悦,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Full-Time,2019-04-15,190553,EMP-00001
+EMP-00013,陈航,Campaign Manager,Marketing,HEAD-OFFICE,Head Office,Full-Time,2019-10-24,133394,EMP-00001
+EMP-00014,李宇,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Part-Time,2014-07-10,142579,EMP-00001
+EMP-00015,王明,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Casual,2014-10-11,173355,EMP-00001
+EMP-00016,林航,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Part-Time,2013-01-04,67246,EMP-00001
+EMP-00017,杨悦,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Casual,2020-03-13,217687,EMP-00001
+EMP-00018,钱欣,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Full-Time,2023-12-08,141665,EMP-00001
+EMP-00019,王晨,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Casual,2012-03-16,152570,EMP-00001
+EMP-00020,陈远,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Full-Time,2014-11-12,110939,EMP-00001
+EMP-00021,郑宇,Digital Analyst,Marketing,HEAD-OFFICE,Head Office,Full-Time,2017-08-01,171236,EMP-00001
+EMP-00022,李晨,Designer,Marketing,HEAD-OFFICE,Head Office,Full-Time,2018-07-28,192050,EMP-00001
+EMP-00023,李欣,Designer,Marketing,HEAD-OFFICE,Head Office,Part-Time,2025-04-20,181040,EMP-00001
+EMP-00024,王琳,Designer,Marketing,HEAD-OFFICE,Head Office,Part-Time,2020-05-08,172359,EMP-00001
+EMP-00025,王晨,Designer,Marketing,HEAD-OFFICE,Head Office,Part-Time,2012-04-18,101649,EMP-00001
+EMP-00026,钱悦,Designer,Marketing,HEAD-OFFICE,Head Office,Casual,2020-10-13,104882,EMP-00001
+EMP-00027,王明,Designer,Marketing,HEAD-OFFICE,Head Office,Casual,2017-03-01,56565,EMP-00001
+EMP-00028,刘明,Designer,Marketing,HEAD-OFFICE,Head Office,Full-Time,2018-01-16,160340,EMP-00001
+EMP-00029,陈晴,Designer,Marketing,HEAD-OFFICE,Head Office,Part-Time,2018-11-08,138658,EMP-00001
+EMP-00030,孙远,CHRO,HR,HEAD-OFFICE,Head Office,Casual,2021-06-02,112592,EMP-00001
+EMP-00031,钱航,CHRO,HR,HEAD-OFFICE,Head Office,Full-Time,2024-03-06,153243,EMP-00001
+EMP-00032,王晴,CHRO,HR,HEAD-OFFICE,Head Office,Part-Time,2019-01-14,163708,EMP-00001
+EMP-00033,林晨,CHRO,HR,HEAD-OFFICE,Head Office,Part-Time,2020-06-07,197091,EMP-00001
+EMP-00034,钱航,CHRO,HR,HEAD-OFFICE,Head Office,Part-Time,2015-01-07,196190,EMP-00001
+EMP-00035,周宁,CHRO,HR,HEAD-OFFICE,Head Office,Casual,2019-08-11,210594,EMP-00001
+EMP-00036,王琳,CHRO,HR,HEAD-OFFICE,Head Office,Full-Time,2018-06-05,56700,EMP-00001
+EMP-00037,刘明,CHRO,HR,HEAD-OFFICE,Head Office,Full-Time,2022-11-05,208034,EMP-00001
+EMP-00038,周航,CHRO,HR,HEAD-OFFICE,Head Office,Casual,2021-12-26,94262,EMP-00001
+EMP-00039,周宇,CHRO,HR,HEAD-OFFICE,Head Office,Part-Time,2013-11-01,177032,EMP-00001
+EMP-00040,林航,HR Business Partner,HR,HEAD-OFFICE,Head Office,Full-Time,2017-11-19,73337,EMP-00001
+EMP-00041,吴明,HR Business Partner,HR,HEAD-OFFICE,Head Office,Casual,2016-02-01,118018,EMP-00001
+EMP-00042,周远,HR Business Partner,HR,HEAD-OFFICE,Head Office,Casual,2017-03-22,216655,EMP-00001
+EMP-00043,陈晴,HR Business Partner,HR,HEAD-OFFICE,Head Office,Part-Time,2022-04-08,95354,EMP-00001
+EMP-00044,赵宁,HR Business Partner,HR,HEAD-OFFICE,Head Office,Casual,2016-10-30,176944,EMP-00001
+EMP-00045,李明,Recruiter,HR,HEAD-OFFICE,Head Office,Part-Time,2019-03-23,80422,EMP-00001
+EMP-00046,李宇,Recruiter,HR,HEAD-OFFICE,Head Office,Full-Time,2014-11-03,61286,EMP-00001
+EMP-00047,赵欣,Recruiter,HR,HEAD-OFFICE,Head Office,Full-Time,2019-07-25,164745,EMP-00001
+EMP-00048,王博,Recruiter,HR,HEAD-OFFICE,Head Office,Full-Time,2019-11-04,107656,EMP-00001
+EMP-00049,王晨,Recruiter,HR,HEAD-OFFICE,Head Office,Full-Time,2013-12-07,212156,EMP-00001
+EMP-00050,陈晨,Payroll,HR,HEAD-OFFICE,Head Office,Full-Time,2020-12-18,96386,EMP-00001
+EMP-00051,王宁,Payroll,HR,HEAD-OFFICE,Head Office,Part-Time,2024-07-19,74312,EMP-00001
+EMP-00052,杨博,Payroll,HR,HEAD-OFFICE,Head Office,Part-Time,2015-06-13,135519,EMP-00001
+EMP-00053,李博,Payroll,HR,HEAD-OFFICE,Head Office,Full-Time,2019-10-31,136702,EMP-00001
+EMP-00054,孙宁,Payroll,HR,HEAD-OFFICE,Head Office,Casual,2021-10-15,152089,EMP-00001
+EMP-00055,杨博,Payroll,HR,HEAD-OFFICE,Head Office,Part-Time,2023-05-30,185264,EMP-00001
+EMP-00056,杨博,Payroll,HR,HEAD-OFFICE,Head Office,Casual,2016-01-06,187031,EMP-00001
+EMP-00057,吴宇,Payroll,HR,HEAD-OFFICE,Head Office,Part-Time,2016-03-11,131818,EMP-00001
+EMP-00058,李晨,Payroll,HR,HEAD-OFFICE,Head Office,Part-Time,2013-03-10,135962,EMP-00001
+EMP-00059,吴欣,CIO,IT,HEAD-OFFICE,Head Office,Casual,2014-10-09,130535,EMP-00001
+EMP-00060,杨晴,CIO,IT,HEAD-OFFICE,Head Office,Full-Time,2021-06-02,115126,EMP-00001
+EMP-00061,钱琳,CIO,IT,HEAD-OFFICE,Head Office,Full-Time,2014-11-17,101291,EMP-00001
+EMP-00062,孙晨,CIO,IT,HEAD-OFFICE,Head Office,Full-Time,2023-10-17,204301,EMP-00001
+EMP-00063,吴宁,CIO,IT,HEAD-OFFICE,Head Office,Full-Time,2020-12-11,146208,EMP-00001
+EMP-00064,刘琳,CIO,IT,HEAD-OFFICE,Head Office,Full-Time,2021-06-11,205175,EMP-00001
+EMP-00065,林宇,CIO,IT,HEAD-OFFICE,Head Office,Part-Time,2012-05-06,159250,EMP-00001
+EMP-00066,陈晴,CIO,IT,HEAD-OFFICE,Head Office,Full-Time,2012-10-31,142067,EMP-00001
+EMP-00067,赵宁,Solution Architect,IT,HEAD-OFFICE,Head Office,Full-Time,2012-01-11,86486,EMP-00001
+EMP-00068,吴航,Solution Architect,IT,HEAD-OFFICE,Head Office,Part-Time,2018-04-07,211792,EMP-00001
+EMP-00069,王博,Solution Architect,IT,HEAD-OFFICE,Head Office,Casual,2014-10-01,104801,EMP-00001
+EMP-00070,刘晨,Solution Architect,IT,HEAD-OFFICE,Head Office,Casual,2015-12-15,135160,EMP-00001
+EMP-00071,李博,Data Engineer,IT,HEAD-OFFICE,Head Office,Casual,2020-07-13,195724,EMP-00001
+EMP-00072,杨博,Data Engineer,IT,HEAD-OFFICE,Head Office,Part-Time,2021-06-19,148142,EMP-00001
+EMP-00073,杨欣,Data Engineer,IT,HEAD-OFFICE,Head Office,Part-Time,2022-03-27,133614,EMP-00001
+EMP-00074,王宇,Data Engineer,IT,HEAD-OFFICE,Head Office,Full-Time,2024-08-25,96415,EMP-00001
+EMP-00075,孙远,Data Engineer,IT,HEAD-OFFICE,Head Office,Part-Time,2019-08-28,85258,EMP-00001
+EMP-00076,孙明,Data Engineer,IT,HEAD-OFFICE,Head Office,Full-Time,2016-12-15,61507,EMP-00001
+EMP-00077,吴远,Data Engineer,IT,HEAD-OFFICE,Head Office,Full-Time,2023-03-29,206007,EMP-00001
+EMP-00078,周欣,Support Engineer,IT,HEAD-OFFICE,Head Office,Full-Time,2013-09-13,98268,EMP-00001
+EMP-00079,钱宁,Support Engineer,IT,HEAD-OFFICE,Head Office,Casual,2019-10-04,156909,EMP-00001
+EMP-00080,孙晨,Support Engineer,IT,HEAD-OFFICE,Head Office,Full-Time,2022-12-13,216925,EMP-00001
+EMP-00081,孙晨,Security Analyst,IT,HEAD-OFFICE,Head Office,Full-Time,2017-10-13,92130,EMP-00001
+EMP-00082,钱明,Security Analyst,IT,HEAD-OFFICE,Head Office,Part-Time,2015-03-16,60661,EMP-00001
+EMP-00083,陈欣,Security Analyst,IT,HEAD-OFFICE,Head Office,Casual,2014-06-25,69200,EMP-00001
+EMP-00084,周妍,Security Analyst,IT,HEAD-OFFICE,Head Office,Full-Time,2023-02-12,217610,EMP-00001
+EMP-00085,王宁,Store Manager,Stores,STR-0001,Store,Casual,2015-07-09,54162,EMP-00001
+EMP-00086,林宇,Store Manager,Stores,STR-0001,Store,Part-Time,2018-04-23,80338,EMP-00001
+EMP-00087,陈明,Store Manager,Stores,STR-0001,Store,Casual,2025-12-11,110138,EMP-00001
+EMP-00088,吴博,Store Manager,Stores,STR-0001,Store,Casual,2022-12-09,97435,EMP-00001
+EMP-00089,吴宇,Assistant Manager,Stores,STR-0001,Store,Full-Time,2023-10-12,73491,EMP-00001
+EMP-00090,林航,Assistant Manager,Stores,STR-0001,Store,Part-Time,2022-05-17,55168,EMP-00001
+EMP-00091,孙晨,Assistant Manager,Stores,STR-0001,Store,Casual,2019-08-02,70005,EMP-00001
+EMP-00092,钱悦,Assistant Manager,Stores,STR-0001,Store,Part-Time,2015-06-17,71155,EMP-00001
+EMP-00093,郑宇,Assistant Manager,Stores,STR-0001,Store,Casual,2019-01-05,127327,EMP-00001
+EMP-00094,吴宇,Department Lead,Stores,STR-0001,Store,Casual,2024-10-09,115991,EMP-00001
+EMP-00095,钱宁,Department Lead,Stores,STR-0001,Store,Full-Time,2022-07-27,95731,EMP-00001
+EMP-00096,周欣,Department Lead,Stores,STR-0001,Store,Part-Time,2019-03-24,75342,EMP-00001
+EMP-00097,孙远,Department Lead,Stores,STR-0001,Store,Full-Time,2015-09-30,127545,EMP-00001
+EMP-00098,刘宁,Department Lead,Stores,STR-0001,Store,Full-Time,2017-05-15,122221,EMP-00001
+EMP-00099,王欣,Department Lead,Stores,STR-0001,Store,Full-Time,2017-01-27,95682,EMP-00001
+EMP-00100,王宇,Checkout Operator,Stores,STR-0001,Store,Part-Time,2019-05-15,49613,EMP-00001
+EMP-00101,林悦,Stocker,Stores,STR-0001,Store,Casual,2021-08-14,118075,EMP-00001
+EMP-00102,陈妍,Stocker,Stores,STR-0001,Store,Casual,2022-11-03,45582,EMP-00001
+EMP-00103,王晴,Baker,Stores,STR-0001,Store,Casual,2015-11-20,80495,EMP-00001
+EMP-00104,陈欣,Baker,Stores,STR-0001,Store,Casual,2024-05-06,110053,EMP-00001
+EMP-00105,陈妍,Baker,Stores,STR-0001,Store,Full-Time,2022-05-17,82235,EMP-00001
+EMP-00106,郑宇,Baker,Stores,STR-0001,Store,Casual,2025-10-21,54599,EMP-00001
+EMP-00107,吴航,Butcher,Stores,STR-0001,Store,Casual,2015-10-11,60154,EMP-00001
+EMP-00108,郑远,Butcher,Stores,STR-0001,Store,Casual,2023-04-20,61107,EMP-00001
+EMP-00109,郑欣,Butcher,Stores,STR-0001,Store,Full-Time,2025-08-05,49577,EMP-00001
+EMP-00110,孙晴,Butcher,Stores,STR-0001,Store,Full-Time,2021-09-13,52689,EMP-00001
+EMP-00111,刘远,Sales Associate,Sales,STR-0001,Store,Part-Time,2018-08-18,71878,EMP-00001
+EMP-00112,林妍,Sales Associate,Sales,STR-0001,Store,Casual,2020-03-14,68327,EMP-00001
+EMP-00113,杨宇,Promotions Lead,Sales,STR-0001,Store,Casual,2022-09-19,85796,EMP-00001
+EMP-00114,赵博,Customer Service,Sales,STR-0001,Store,Casual,2021-02-28,56052,EMP-00001
+EMP-00115,孙宁,Customer Service,Sales,STR-0001,Store,Full-Time,2017-12-12,65858,EMP-00001
+EMP-00116,李宇,Store Manager,Stores,STR-0002,Store,Casual,2019-01-30,117581,EMP-00001
+EMP-00117,郑悦,Store Manager,Stores,STR-0002,Store,Casual,2019-12-17,102222,EMP-00001
+EMP-00118,郑航,Store Manager,Stores,STR-0002,Store,Casual,2022-04-26,55735,EMP-00001
+EMP-00119,郑晴,Assistant Manager,Stores,STR-0002,Store,Part-Time,2024-08-17,58631,EMP-00001
+EMP-00120,刘欣,Department Lead,Stores,STR-0002,Store,Full-Time,2022-01-03,60529,EMP-00001
+EMP-00121,林远,Department Lead,Stores,STR-0002,Store,Casual,2021-04-10,118365,EMP-00001
+EMP-00122,赵航,Checkout Operator,Stores,STR-0002,Store,Full-Time,2017-05-21,92160,EMP-00001
+EMP-00123,钱晨,Checkout Operator,Stores,STR-0002,Store,Casual,2021-12-01,94658,EMP-00001
+EMP-00124,郑宁,Checkout Operator,Stores,STR-0002,Store,Casual,2016-10-05,76082,EMP-00001
+EMP-00125,林欣,Checkout Operator,Stores,STR-0002,Store,Part-Time,2024-08-01,94588,EMP-00001
+EMP-00126,王明,Checkout Operator,Stores,STR-0002,Store,Casual,2021-05-16,64930,EMP-00001
+EMP-00127,杨妍,Checkout Operator,Stores,STR-0002,Store,Part-Time,2019-03-03,126818,EMP-00001
+EMP-00128,郑宁,Stocker,Stores,STR-0002,Store,Casual,2021-02-23,85956,EMP-00001
+EMP-00129,赵妍,Baker,Stores,STR-0002,Store,Casual,2025-09-03,101668,EMP-00001
+EMP-00130,王明,Baker,Stores,STR-0002,Store,Full-Time,2018-12-23,87281,EMP-00001
+EMP-00131,林远,Baker,Stores,STR-0002,Store,Part-Time,2015-03-26,104943,EMP-00001
+EMP-00132,孙明,Baker,Stores,STR-0002,Store,Part-Time,2023-11-09,104264,EMP-00001
+EMP-00133,赵晨,Baker,Stores,STR-0002,Store,Casual,2015-08-04,100332,EMP-00001
+EMP-00134,李晨,Baker,Stores,STR-0002,Store,Part-Time,2016-06-16,97736,EMP-00001
+EMP-00135,刘妍,Butcher,Stores,STR-0002,Store,Part-Time,2023-09-03,82313,EMP-00001
+EMP-00136,钱琳,Butcher,Stores,STR-0002,Store,Casual,2018-06-28,108302,EMP-00001
+EMP-00137,林欣,Butcher,Stores,STR-0002,Store,Casual,2018-03-21,62773,EMP-00001
+EMP-00138,陈欣,Butcher,Stores,STR-0002,Store,Casual,2017-11-14,51379,EMP-00001
+EMP-00139,赵博,Butcher,Stores,STR-0002,Store,Part-Time,2016-10-18,55629,EMP-00001
+EMP-00140,郑悦,Sales Associate,Sales,STR-0002,Store,Full-Time,2015-08-25,87778,EMP-00001
+EMP-00141,钱远,Sales Associate,Sales,STR-0002,Store,Part-Time,2025-03-18,65952,EMP-00001
+EMP-00142,王悦,Sales Associate,Sales,STR-0002,Store,Casual,2016-07-25,92218,EMP-00001
+EMP-00143,杨宁,Sales Associate,Sales,STR-0002,Store,Full-Time,2023-06-17,74923,EMP-00001
+EMP-00144,杨琳,Promotions Lead,Sales,STR-0002,Store,Full-Time,2025-03-04,89729,EMP-00001
+EMP-00145,吴航,Promotions Lead,Sales,STR-0002,Store,Casual,2018-11-20,67935,EMP-00001
+EMP-00146,陈明,Customer Service,Sales,STR-0002,Store,Casual,2020-06-01,64834,EMP-00001
+EMP-00147,杨远,Customer Service,Sales,STR-0002,Store,Part-Time,2022-02-12,61477,EMP-00001
+EMP-00148,吴晨,Customer Service,Sales,STR-0002,Store,Full-Time,2020-09-24,72453,EMP-00001
+EMP-00149,郑航,Store Manager,Stores,STR-0003,Store,Full-Time,2023-02-16,93461,EMP-00001
+EMP-00150,王晨,Store Manager,Stores,STR-0003,Store,Part-Time,2023-05-11,126515,EMP-00001
+EMP-00151,刘博,Store Manager,Stores,STR-0003,Store,Full-Time,2021-06-17,59304,EMP-00001
+EMP-00152,郑晨,Store Manager,Stores,STR-0003,Store,Part-Time,2021-06-17,115840,EMP-00001
+EMP-00153,陈妍,Store Manager,Stores,STR-0003,Store,Part-Time,2018-03-20,47306,EMP-00001
+EMP-00154,孙晨,Assistant Manager,Stores,STR-0003,Store,Casual,2025-11-30,48509,EMP-00001
+EMP-00155,李宇,Department Lead,Stores,STR-0003,Store,Part-Time,2017-07-20,99454,EMP-00001
+EMP-00156,孙远,Department Lead,Stores,STR-0003,Store,Casual,2017-03-05,125891,EMP-00001
+EMP-00157,钱宁,Department Lead,Stores,STR-0003,Store,Part-Time,2024-03-04,99137,EMP-00001
+EMP-00158,李宇,Department Lead,Stores,STR-0003,Store,Full-Time,2016-03-24,54312,EMP-00001
+EMP-00159,刘晨,Checkout Operator,Stores,STR-0003,Store,Full-Time,2020-11-27,57852,EMP-00001
+EMP-00160,周悦,Checkout Operator,Stores,STR-0003,Store,Part-Time,2018-08-17,73281,EMP-00001
+EMP-00161,孙宇,Checkout Operator,Stores,STR-0003,Store,Part-Time,2022-08-10,114491,EMP-00001
+EMP-00162,李宁,Checkout Operator,Stores,STR-0003,Store,Part-Time,2024-10-30,127601,EMP-00001
+EMP-00163,李宁,Checkout Operator,Stores,STR-0003,Store,Casual,2022-09-25,56111,EMP-00001
+EMP-00164,杨宁,Stocker,Stores,STR-0003,Store,Part-Time,2020-06-18,65060,EMP-00001
+EMP-00165,赵欣,Stocker,Stores,STR-0003,Store,Full-Time,2016-10-09,60744,EMP-00001
+EMP-00166,杨博,Baker,Stores,STR-0003,Store,Part-Time,2025-06-29,66502,EMP-00001
+EMP-00167,王妍,Baker,Stores,STR-0003,Store,Part-Time,2025-07-27,110197,EMP-00001
+EMP-00168,钱航,Butcher,Stores,STR-0003,Store,Part-Time,2022-11-01,123017,EMP-00001
+EMP-00169,吴欣,Butcher,Stores,STR-0003,Store,Part-Time,2020-08-05,102323,EMP-00001
+EMP-00170,吴宁,Butcher,Stores,STR-0003,Store,Part-Time,2016-04-29,119579,EMP-00001
+EMP-00171,王博,Butcher,Stores,STR-0003,Store,Part-Time,2020-09-20,81209,EMP-00001
+EMP-00172,李妍,Sales Associate,Sales,STR-0003,Store,Casual,2025-05-19,71649,EMP-00001
+EMP-00173,王明,Sales Associate,Sales,STR-0003,Store,Casual,2017-11-22,83781,EMP-00001
+EMP-00174,郑悦,Sales Associate,Sales,STR-0003,Store,Casual,2016-07-03,73715,EMP-00001
+EMP-00175,李欣,Sales Associate,Sales,STR-0003,Store,Casual,2015-10-06,92507,EMP-00001
+EMP-00176,林欣,Promotions Lead,Sales,STR-0003,Store,Full-Time,2022-03-18,50541,EMP-00001
+EMP-00177,钱欣,Promotions Lead,Sales,STR-0003,Store,Casual,2025-05-11,68361,EMP-00001
+EMP-00178,李宇,Promotions Lead,Sales,STR-0003,Store,Part-Time,2021-01-03,71247,EMP-00001
+EMP-00179,王远,Promotions Lead,Sales,STR-0003,Store,Casual,2022-12-07,71810,EMP-00001
+EMP-00180,孙欣,Customer Service,Sales,STR-0003,Store,Part-Time,2017-08-03,63573,EMP-00001
+EMP-00181,李宁,Store Manager,Stores,STR-0004,Store,Part-Time,2020-01-20,99905,EMP-00001
+EMP-00182,孙晨,Store Manager,Stores,STR-0004,Store,Full-Time,2020-01-06,52187,EMP-00001
+EMP-00183,郑宁,Assistant Manager,Stores,STR-0004,Store,Part-Time,2025-09-11,94894,EMP-00001
+EMP-00184,郑悦,Assistant Manager,Stores,STR-0004,Store,Full-Time,2023-03-07,58348,EMP-00001
+EMP-00185,陈博,Assistant Manager,Stores,STR-0004,Store,Casual,2024-12-27,129606,EMP-00001
+EMP-00186,赵晴,Assistant Manager,Stores,STR-0004,Store,Full-Time,2024-12-28,98012,EMP-00001
+EMP-00187,赵宇,Department Lead,Stores,STR-0004,Store,Full-Time,2015-02-07,52878,EMP-00001
+EMP-00188,杨明,Department Lead,Stores,STR-0004,Store,Full-Time,2021-01-30,54582,EMP-00001
+EMP-00189,郑宇,Department Lead,Stores,STR-0004,Store,Casual,2018-06-12,58098,EMP-00001
+EMP-00190,李宇,Department Lead,Stores,STR-0004,Store,Casual,2021-05-06,50963,EMP-00001
+EMP-00191,王博,Department Lead,Stores,STR-0004,Store,Full-Time,2024-08-26,128241,EMP-00001
+EMP-00192,孙悦,Department Lead,Stores,STR-0004,Store,Part-Time,2017-05-24,129191,EMP-00001
+EMP-00193,李博,Checkout Operator,Stores,STR-0004,Store,Part-Time,2015-03-28,96522,EMP-00001
+EMP-00194,林宁,Checkout Operator,Stores,STR-0004,Store,Part-Time,2016-05-24,71836,EMP-00001
+EMP-00195,陈航,Checkout Operator,Stores,STR-0004,Store,Part-Time,2018-03-31,58118,EMP-00001
+EMP-00196,郑宁,Checkout Operator,Stores,STR-0004,Store,Casual,2022-06-01,115908,EMP-00001
+EMP-00197,王明,Stocker,Stores,STR-0004,Store,Part-Time,2017-02-14,54478,EMP-00001
+EMP-00198,郑晨,Stocker,Stores,STR-0004,Store,Part-Time,2017-09-14,62301,EMP-00001
+EMP-00199,赵远,Stocker,Stores,STR-0004,Store,Full-Time,2017-12-02,102638,EMP-00001
+EMP-00200,王明,Baker,Stores,STR-0004,Store,Full-Time,2021-10-08,100264,EMP-00001
+EMP-00201,周欣,Butcher,Stores,STR-0004,Store,Part-Time,2024-05-02,95063,EMP-00001
+EMP-00202,周明,Butcher,Stores,STR-0004,Store,Casual,2023-10-27,97821,EMP-00001
+EMP-00203,孙琳,Butcher,Stores,STR-0004,Store,Part-Time,2022-01-19,88812,EMP-00001
+EMP-00204,李欣,Butcher,Stores,STR-0004,Store,Casual,2022-02-03,49604,EMP-00001
+EMP-00205,孙宇,Butcher,Stores,STR-0004,Store,Part-Time,2021-09-05,110466,EMP-00001
+EMP-00206,陈宇,Sales Associate,Sales,STR-0004,Store,Casual,2016-01-14,55354,EMP-00001
+EMP-00207,赵航,Promotions Lead,Sales,STR-0004,Store,Part-Time,2017-11-12,53549,EMP-00001
+EMP-00208,周欣,Promotions Lead,Sales,STR-0004,Store,Full-Time,2019-09-28,54054,EMP-00001
+EMP-00209,林博,Promotions Lead,Sales,STR-0004,Store,Full-Time,2020-12-21,87521,EMP-00001
+EMP-00210,钱悦,Customer Service,Sales,STR-0004,Store,Full-Time,2019-07-01,71989,EMP-00001
+EMP-00211,郑明,Customer Service,Sales,STR-0004,Store,Part-Time,2025-06-06,82784,EMP-00001
+EMP-00212,杨悦,Store Manager,Stores,STR-0005,Store,Casual,2016-12-17,46479,EMP-00001
+EMP-00213,林远,Store Manager,Stores,STR-0005,Store,Full-Time,2020-08-13,57215,EMP-00001
+EMP-00214,林明,Store Manager,Stores,STR-0005,Store,Part-Time,2022-01-03,73354,EMP-00001
+EMP-00215,吴明,Store Manager,Stores,STR-0005,Store,Part-Time,2024-10-31,72147,EMP-00001
+EMP-00216,杨晴,Store Manager,Stores,STR-0005,Store,Part-Time,2025-11-09,57174,EMP-00001
+EMP-00217,刘晨,Store Manager,Stores,STR-0005,Store,Casual,2023-07-20,108943,EMP-00001
+EMP-00218,钱博,Assistant Manager,Stores,STR-0005,Store,Part-Time,2021-09-16,76187,EMP-00001
+EMP-00219,李宇,Department Lead,Stores,STR-0005,Store,Casual,2015-06-29,104591,EMP-00001
+EMP-00220,孙明,Department Lead,Stores,STR-0005,Store,Part-Time,2019-10-08,64802,EMP-00001
+EMP-00221,杨远,Checkout Operator,Stores,STR-0005,Store,Part-Time,2024-10-25,61714,EMP-00001
+EMP-00222,赵博,Stocker,Stores,STR-0005,Store,Part-Time,2017-11-10,97390,EMP-00001
+EMP-00223,吴妍,Stocker,Stores,STR-0005,Store,Casual,2021-12-11,112303,EMP-00001
+EMP-00224,孙宁,Stocker,Stores,STR-0005,Store,Full-Time,2024-09-21,119186,EMP-00001
+EMP-00225,孙悦,Stocker,Stores,STR-0005,Store,Part-Time,2015-02-10,99543,EMP-00001
+EMP-00226,刘欣,Baker,Stores,STR-0005,Store,Full-Time,2025-09-07,102545,EMP-00001
+EMP-00227,周晨,Baker,Stores,STR-0005,Store,Part-Time,2017-04-28,64823,EMP-00001
+EMP-00228,吴晴,Baker,Stores,STR-0005,Store,Casual,2018-06-29,54845,EMP-00001
+EMP-00229,吴宇,Butcher,Stores,STR-0005,Store,Full-Time,2016-08-15,98399,EMP-00001
+EMP-00230,林航,Butcher,Stores,STR-0005,Store,Casual,2019-06-26,69465,EMP-00001
+EMP-00231,赵晨,Sales Associate,Sales,STR-0005,Store,Part-Time,2022-05-06,62788,EMP-00001
+EMP-00232,周博,Sales Associate,Sales,STR-0005,Store,Part-Time,2020-03-15,68856,EMP-00001
+EMP-00233,赵明,Promotions Lead,Sales,STR-0005,Store,Casual,2019-03-10,49781,EMP-00001
+EMP-00234,郑远,Promotions Lead,Sales,STR-0005,Store,Part-Time,2019-02-24,63887,EMP-00001
+EMP-00235,陈琳,Promotions Lead,Sales,STR-0005,Store,Full-Time,2019-08-13,64884,EMP-00001
+EMP-00236,郑远,Promotions Lead,Sales,STR-0005,Store,Part-Time,2024-02-13,50168,EMP-00001
+EMP-00237,赵航,Customer Service,Sales,STR-0005,Store,Casual,2025-04-15,60111,EMP-00001
+EMP-00238,李博,Store Manager,Stores,STR-0006,Store,Full-Time,2019-11-10,45010,EMP-00001
+EMP-00239,陈宁,Assistant Manager,Stores,STR-0006,Store,Casual,2025-01-30,117991,EMP-00001
+EMP-00240,王欣,Assistant Manager,Stores,STR-0006,Store,Casual,2015-01-12,63687,EMP-00001
+EMP-00241,钱博,Assistant Manager,Stores,STR-0006,Store,Full-Time,2023-06-17,111573,EMP-00001
+EMP-00242,钱妍,Assistant Manager,Stores,STR-0006,Store,Full-Time,2023-04-05,100904,EMP-00001
+EMP-00243,孙晨,Assistant Manager,Stores,STR-0006,Store,Part-Time,2018-02-09,106980,EMP-00001
+EMP-00244,林宇,Department Lead,Stores,STR-0006,Store,Full-Time,2016-03-26,119131,EMP-00001
+EMP-00245,林宁,Department Lead,Stores,STR-0006,Store,Part-Time,2023-11-19,58448,EMP-00001
+EMP-00246,周晨,Department Lead,Stores,STR-0006,Store,Full-Time,2016-06-28,58488,EMP-00001
+EMP-00247,郑悦,Department Lead,Stores,STR-0006,Store,Full-Time,2021-03-27,50173,EMP-00001
+EMP-00248,王悦,Checkout Operator,Stores,STR-0006,Store,Full-Time,2015-08-21,101536,EMP-00001
+EMP-00249,赵博,Checkout Operator,Stores,STR-0006,Store,Casual,2017-07-22,48947,EMP-00001
+EMP-00250,杨妍,Checkout Operator,Stores,STR-0006,Store,Part-Time,2022-10-11,57152,EMP-00001
+EMP-00251,陈琳,Checkout Operator,Stores,STR-0006,Store,Part-Time,2023-09-17,116941,EMP-00001
+EMP-00252,孙博,Stocker,Stores,STR-0006,Store,Casual,2015-04-11,59648,EMP-00001
+EMP-00253,赵明,Stocker,Stores,STR-0006,Store,Casual,2018-12-10,62389,EMP-00001
+EMP-00254,孙琳,Stocker,Stores,STR-0006,Store,Part-Time,2024-11-24,56714,EMP-00001
+EMP-00255,吴欣,Stocker,Stores,STR-0006,Store,Full-Time,2024-01-05,121771,EMP-00001
+EMP-00256,孙远,Baker,Stores,STR-0006,Store,Full-Time,2020-04-23,112327,EMP-00001
+EMP-00257,孙宇,Baker,Stores,STR-0006,Store,Full-Time,2024-07-26,116216,EMP-00001
+EMP-00258,李悦,Baker,Stores,STR-0006,Store,Full-Time,2018-12-12,70965,EMP-00001
+EMP-00259,孙妍,Baker,Stores,STR-0006,Store,Casual,2024-04-04,126770,EMP-00001
+EMP-00260,王晨,Baker,Stores,STR-0006,Store,Casual,2023-07-14,86828,EMP-00001
+EMP-00261,刘博,Butcher,Stores,STR-0006,Store,Part-Time,2023-02-05,74996,EMP-00001
+EMP-00262,刘妍,Butcher,Stores,STR-0006,Store,Full-Time,2023-04-13,84476,EMP-00001
+EMP-00263,陈航,Butcher,Stores,STR-0006,Store,Casual,2023-06-02,116069,EMP-00001
+EMP-00264,李晴,Butcher,Stores,STR-0006,Store,Casual,2021-05-27,67725,EMP-00001
+EMP-00265,陈明,Sales Associate,Sales,STR-0006,Store,Casual,2025-02-08,78573,EMP-00001
+EMP-00266,赵晨,Promotions Lead,Sales,STR-0006,Store,Casual,2024-09-20,48729,EMP-00001
+EMP-00267,陈晨,Promotions Lead,Sales,STR-0006,Store,Full-Time,2018-06-08,82143,EMP-00001
+EMP-00268,李悦,Customer Service,Sales,STR-0006,Store,Full-Time,2017-10-22,58471,EMP-00001
+EMP-00269,李宁,Customer Service,Sales,STR-0006,Store,Casual,2015-06-03,85416,EMP-00001
+EMP-00270,吴宇,Customer Service,Sales,STR-0006,Store,Full-Time,2023-12-21,88455,EMP-00001
+EMP-00271,李妍,Customer Service,Sales,STR-0006,Store,Part-Time,2022-07-06,74653,EMP-00001
+EMP-00272,郑博,Store Manager,Stores,STR-0007,Store,Full-Time,2018-04-23,70464,EMP-00001
+EMP-00273,杨宁,Store Manager,Stores,STR-0007,Store,Part-Time,2018-10-31,54049,EMP-00001
+EMP-00274,周航,Store Manager,Stores,STR-0007,Store,Casual,2025-02-24,113342,EMP-00001
+EMP-00275,周欣,Store Manager,Stores,STR-0007,Store,Full-Time,2016-02-22,107021,EMP-00001
+EMP-00276,郑晨,Store Manager,Stores,STR-0007,Store,Casual,2021-01-01,105771,EMP-00001
+EMP-00277,刘宇,Store Manager,Stores,STR-0007,Store,Full-Time,2018-07-26,108568,EMP-00001
+EMP-00278,吴宇,Assistant Manager,Stores,STR-0007,Store,Full-Time,2018-01-29,96483,EMP-00001
+EMP-00279,王远,Assistant Manager,Stores,STR-0007,Store,Casual,2017-06-15,126870,EMP-00001
+EMP-00280,陈妍,Assistant Manager,Stores,STR-0007,Store,Casual,2020-03-19,74084,EMP-00001
+EMP-00281,王妍,Assistant Manager,Stores,STR-0007,Store,Full-Time,2021-07-17,111328,EMP-00001
+EMP-00282,赵宇,Department Lead,Stores,STR-0007,Store,Casual,2017-03-11,47141,EMP-00001
+EMP-00283,陈欣,Department Lead,Stores,STR-0007,Store,Part-Time,2016-08-10,91568,EMP-00001
+EMP-00284,赵宁,Department Lead,Stores,STR-0007,Store,Casual,2024-05-31,128550,EMP-00001
+EMP-00285,李远,Checkout Operator,Stores,STR-0007,Store,Full-Time,2019-04-21,117718,EMP-00001
+EMP-00286,刘妍,Checkout Operator,Stores,STR-0007,Store,Full-Time,2024-02-22,84757,EMP-00001
+EMP-00287,王晴,Checkout Operator,Stores,STR-0007,Store,Full-Time,2017-11-13,125567,EMP-00001
+EMP-00288,郑欣,Stocker,Stores,STR-0007,Store,Part-Time,2018-08-19,67782,EMP-00001
+EMP-00289,郑航,Stocker,Stores,STR-0007,Store,Full-Time,2022-10-30,46867,EMP-00001
+EMP-00290,赵明,Stocker,Stores,STR-0007,Store,Part-Time,2015-12-24,108998,EMP-00001
+EMP-00291,钱欣,Stocker,Stores,STR-0007,Store,Part-Time,2019-07-15,102886,EMP-00001
+EMP-00292,孙悦,Baker,Stores,STR-0007,Store,Full-Time,2022-02-01,98513,EMP-00001
+EMP-00293,吴远,Baker,Stores,STR-0007,Store,Full-Time,2021-07-14,67177,EMP-00001
+EMP-00294,李宁,Baker,Stores,STR-0007,Store,Casual,2018-06-25,87108,EMP-00001
+EMP-00295,钱远,Baker,Stores,STR-0007,Store,Part-Time,2025-07-24,80885,EMP-00001
+EMP-00296,钱宇,Butcher,Stores,STR-0007,Store,Casual,2020-11-10,49465,EMP-00001
+EMP-00297,陈博,Butcher,Stores,STR-0007,Store,Part-Time,2016-04-29,70907,EMP-00001
+EMP-00298,吴妍,Butcher,Stores,STR-0007,Store,Full-Time,2020-06-13,71532,EMP-00001
+EMP-00299,钱晴,Butcher,Stores,STR-0007,Store,Part-Time,2023-06-19,122569,EMP-00001
+EMP-00300,陈宁,Sales Associate,Sales,STR-0007,Store,Part-Time,2015-07-19,81581,EMP-00001
+EMP-00301,郑晴,Promotions Lead,Sales,STR-0007,Store,Full-Time,2018-03-24,67994,EMP-00001
+EMP-00302,刘晴,Promotions Lead,Sales,STR-0007,Store,Casual,2024-05-11,67056,EMP-00001
+EMP-00303,王晨,Promotions Lead,Sales,STR-0007,Store,Part-Time,2016-04-07,67088,EMP-00001
+EMP-00304,王远,Customer Service,Sales,STR-0007,Store,Full-Time,2019-10-09,69822,EMP-00001
+EMP-00305,杨宇,Customer Service,Sales,STR-0007,Store,Part-Time,2016-02-03,53725,EMP-00001
+EMP-00306,李悦,Customer Service,Sales,STR-0007,Store,Casual,2023-01-25,56502,EMP-00001
+EMP-00307,李明,Customer Service,Sales,STR-0007,Store,Casual,2017-03-19,61492,EMP-00001
+EMP-00308,陈悦,Store Manager,Stores,STR-0008,Store,Full-Time,2016-09-16,107413,EMP-00001
+EMP-00309,李远,Store Manager,Stores,STR-0008,Store,Full-Time,2025-08-30,73744,EMP-00001
+EMP-00310,杨晨,Assistant Manager,Stores,STR-0008,Store,Full-Time,2024-03-21,53403,EMP-00001
+EMP-00311,王晨,Assistant Manager,Stores,STR-0008,Store,Full-Time,2021-09-17,90608,EMP-00001
+EMP-00312,刘宇,Assistant Manager,Stores,STR-0008,Store,Casual,2015-07-18,90392,EMP-00001
+EMP-00313,林琳,Assistant Manager,Stores,STR-0008,Store,Full-Time,2017-02-20,81997,EMP-00001
+EMP-00314,李晴,Assistant Manager,Stores,STR-0008,Store,Part-Time,2025-04-29,103812,EMP-00001
+EMP-00315,李宁,Assistant Manager,Stores,STR-0008,Store,Part-Time,2019-02-02,111887,EMP-00001
+EMP-00316,刘妍,Department Lead,Stores,STR-0008,Store,Full-Time,2024-09-20,64545,EMP-00001
+EMP-00317,李晨,Department Lead,Stores,STR-0008,Store,Casual,2023-08-17,118442,EMP-00001
+EMP-00318,杨欣,Department Lead,Stores,STR-0008,Store,Full-Time,2016-04-22,58643,EMP-00001
+EMP-00319,王宇,Department Lead,Stores,STR-0008,Store,Part-Time,2024-01-12,50476,EMP-00001
+EMP-00320,孙远,Department Lead,Stores,STR-0008,Store,Full-Time,2020-04-23,71644,EMP-00001
+EMP-00321,刘妍,Department Lead,Stores,STR-0008,Store,Casual,2016-06-14,64795,EMP-00001
+EMP-00322,赵欣,Checkout Operator,Stores,STR-0008,Store,Part-Time,2015-02-15,67516,EMP-00001
+EMP-00323,郑明,Checkout Operator,Stores,STR-0008,Store,Full-Time,2017-02-08,113520,EMP-00001
+EMP-00324,赵晴,Checkout Operator,Stores,STR-0008,Store,Part-Time,2022-03-27,84505,EMP-00001
+EMP-00325,王晴,Checkout Operator,Stores,STR-0008,Store,Part-Time,2024-02-11,110260,EMP-00001
+EMP-00326,林妍,Stocker,Stores,STR-0008,Store,Casual,2023-09-17,107486,EMP-00001
+EMP-00327,陈悦,Stocker,Stores,STR-0008,Store,Part-Time,2019-01-28,114342,EMP-00001
+EMP-00328,陈琳,Stocker,Stores,STR-0008,Store,Part-Time,2023-11-22,92407,EMP-00001
+EMP-00329,刘博,Stocker,Stores,STR-0008,Store,Casual,2020-12-12,81400,EMP-00001
+EMP-00330,刘欣,Baker,Stores,STR-0008,Store,Part-Time,2022-10-18,53805,EMP-00001
+EMP-00331,吴欣,Butcher,Stores,STR-0008,Store,Full-Time,2024-01-19,83126,EMP-00001
+EMP-00332,吴宇,Butcher,Stores,STR-0008,Store,Part-Time,2017-09-01,107066,EMP-00001
+EMP-00333,陈宁,Butcher,Stores,STR-0008,Store,Part-Time,2022-11-24,61521,EMP-00001
+EMP-00334,钱航,Sales Associate,Sales,STR-0008,Store,Casual,2016-05-18,84249,EMP-00001
+EMP-00335,周悦,Sales Associate,Sales,STR-0008,Store,Casual,2020-10-06,58266,EMP-00001
+EMP-00336,孙宇,Promotions Lead,Sales,STR-0008,Store,Part-Time,2021-01-18,93719,EMP-00001
+EMP-00337,孙晴,Customer Service,Sales,STR-0008,Store,Casual,2019-07-07,80366,EMP-00001
+EMP-00338,吴明,Store Manager,Stores,STR-0009,Store,Full-Time,2022-08-21,110630,EMP-00001
+EMP-00339,王欣,Store Manager,Stores,STR-0009,Store,Casual,2016-09-30,106396,EMP-00001
+EMP-00340,孙明,Store Manager,Stores,STR-0009,Store,Part-Time,2017-01-20,92803,EMP-00001
+EMP-00341,孙琳,Store Manager,Stores,STR-0009,Store,Full-Time,2018-08-26,127956,EMP-00001
+EMP-00342,刘明,Store Manager,Stores,STR-0009,Store,Casual,2022-04-21,108347,EMP-00001
+EMP-00343,赵明,Store Manager,Stores,STR-0009,Store,Casual,2022-09-11,73057,EMP-00001
+EMP-00344,吴航,Assistant Manager,Stores,STR-0009,Store,Full-Time,2017-05-14,46336,EMP-00001
+EMP-00345,孙远,Assistant Manager,Stores,STR-0009,Store,Part-Time,2020-06-20,85194,EMP-00001
+EMP-00346,王欣,Assistant Manager,Stores,STR-0009,Store,Full-Time,2023-07-18,66994,EMP-00001
+EMP-00347,王欣,Assistant Manager,Stores,STR-0009,Store,Part-Time,2018-01-18,126629,EMP-00001
+EMP-00348,杨晴,Department Lead,Stores,STR-0009,Store,Full-Time,2022-08-25,83116,EMP-00001
+EMP-00349,周宇,Department Lead,Stores,STR-0009,Store,Casual,2025-10-21,111812,EMP-00001
+EMP-00350,李悦,Department Lead,Stores,STR-0009,Store,Part-Time,2023-08-12,118540,EMP-00001
+EMP-00351,孙宇,Checkout Operator,Stores,STR-0009,Store,Full-Time,2021-06-25,74621,EMP-00001
+EMP-00352,赵博,Checkout Operator,Stores,STR-0009,Store,Full-Time,2016-11-23,83902,EMP-00001
+EMP-00353,郑晴,Stocker,Stores,STR-0009,Store,Casual,2016-11-19,106172,EMP-00001
+EMP-00354,李明,Baker,Stores,STR-0009,Store,Full-Time,2020-04-09,114135,EMP-00001
+EMP-00355,王悦,Butcher,Stores,STR-0009,Store,Full-Time,2016-06-22,67534,EMP-00001
+EMP-00356,刘航,Sales Associate,Sales,STR-0009,Store,Part-Time,2015-06-01,69166,EMP-00001
+EMP-00357,王远,Sales Associate,Sales,STR-0009,Store,Part-Time,2022-11-16,77271,EMP-00001
+EMP-00358,郑悦,Sales Associate,Sales,STR-0009,Store,Casual,2020-11-26,72449,EMP-00001
+EMP-00359,郑悦,Promotions Lead,Sales,STR-0009,Store,Part-Time,2023-12-11,72036,EMP-00001
+EMP-00360,王博,Promotions Lead,Sales,STR-0009,Store,Casual,2019-05-06,49511,EMP-00001
+EMP-00361,吴琳,Customer Service,Sales,STR-0009,Store,Casual,2018-06-15,59439,EMP-00001
+EMP-00362,钱晴,Customer Service,Sales,STR-0009,Store,Full-Time,2020-06-23,69749,EMP-00001
+EMP-00363,周宇,Customer Service,Sales,STR-0009,Store,Casual,2020-11-24,59413,EMP-00001
+EMP-00364,刘欣,Store Manager,Stores,STR-0010,Store,Full-Time,2019-12-12,94831,EMP-00001
+EMP-00365,孙航,Store Manager,Stores,STR-0010,Store,Part-Time,2020-08-06,96677,EMP-00001
+EMP-00366,赵晴,Store Manager,Stores,STR-0010,Store,Part-Time,2018-08-23,128989,EMP-00001
+EMP-00367,赵晨,Store Manager,Stores,STR-0010,Store,Casual,2023-11-14,101868,EMP-00001
+EMP-00368,郑宇,Store Manager,Stores,STR-0010,Store,Full-Time,2017-01-04,72654,EMP-00001
+EMP-00369,李欣,Assistant Manager,Stores,STR-0010,Store,Part-Time,2023-08-05,64508,EMP-00001
+EMP-00370,钱宇,Department Lead,Stores,STR-0010,Store,Full-Time,2025-01-03,64205,EMP-00001
+EMP-00371,陈博,Department Lead,Stores,STR-0010,Store,Casual,2021-08-28,83203,EMP-00001
+EMP-00372,钱琳,Department Lead,Stores,STR-0010,Store,Part-Time,2021-02-09,121592,EMP-00001
+EMP-00373,杨悦,Checkout Operator,Stores,STR-0010,Store,Part-Time,2021-01-10,83602,EMP-00001
+EMP-00374,李悦,Checkout Operator,Stores,STR-0010,Store,Casual,2024-01-22,102447,EMP-00001
+EMP-00375,李琳,Checkout Operator,Stores,STR-0010,Store,Casual,2024-10-03,64710,EMP-00001
+EMP-00376,吴博,Checkout Operator,Stores,STR-0010,Store,Part-Time,2021-02-25,117092,EMP-00001
+EMP-00377,杨远,Checkout Operator,Stores,STR-0010,Store,Part-Time,2022-03-11,116520,EMP-00001
+EMP-00378,杨航,Checkout Operator,Stores,STR-0010,Store,Full-Time,2022-07-07,99147,EMP-00001
+EMP-00379,王欣,Stocker,Stores,STR-0010,Store,Full-Time,2018-02-15,64151,EMP-00001
+EMP-00380,王远,Stocker,Stores,STR-0010,Store,Casual,2020-07-22,54027,EMP-00001
+EMP-00381,王明,Stocker,Stores,STR-0010,Store,Part-Time,2024-04-06,103628,EMP-00001
+EMP-00382,林宁,Stocker,Stores,STR-0010,Store,Casual,2018-03-26,94624,EMP-00001
+EMP-00383,陈晨,Stocker,Stores,STR-0010,Store,Full-Time,2018-08-11,127094,EMP-00001
+EMP-00384,郑博,Stocker,Stores,STR-0010,Store,Full-Time,2025-08-15,49134,EMP-00001
+EMP-00385,钱悦,Baker,Stores,STR-0010,Store,Casual,2021-06-25,86944,EMP-00001
+EMP-00386,钱明,Butcher,Stores,STR-0010,Store,Casual,2015-11-25,65084,EMP-00001
+EMP-00387,钱晨,Butcher,Stores,STR-0010,Store,Part-Time,2020-12-16,70054,EMP-00001
+EMP-00388,陈欣,Butcher,Stores,STR-0010,Store,Casual,2025-12-05,45730,EMP-00001
+EMP-00389,钱宁,Sales Associate,Sales,STR-0010,Store,Part-Time,2024-01-30,92509,EMP-00001
+EMP-00390,钱悦,Sales Associate,Sales,STR-0010,Store,Casual,2016-08-22,81823,EMP-00001
+EMP-00391,林博,Promotions Lead,Sales,STR-0010,Store,Full-Time,2023-06-25,70359,EMP-00001
+EMP-00392,陈博,Customer Service,Sales,STR-0010,Store,Casual,2020-10-20,89772,EMP-00001
+EMP-00393,杨远,Customer Service,Sales,STR-0010,Store,Part-Time,2024-02-13,91093,EMP-00001
+EMP-00394,周宁,Customer Service,Sales,STR-0010,Store,Casual,2019-06-21,85137,EMP-00001
+EMP-00395,林晨,Store Manager,Stores,STR-0011,Store,Part-Time,2016-05-01,60032,EMP-00001
+EMP-00396,李晨,Store Manager,Stores,STR-0011,Store,Full-Time,2016-11-13,115473,EMP-00001
+EMP-00397,李宇,Assistant Manager,Stores,STR-0011,Store,Full-Time,2021-03-25,74009,EMP-00001
+EMP-00398,林博,Department Lead,Stores,STR-0011,Store,Part-Time,2016-03-13,96765,EMP-00001
+EMP-00399,吴明,Department Lead,Stores,STR-0011,Store,Casual,2017-07-24,76434,EMP-00001
+EMP-00400,孙宁,Checkout Operator,Stores,STR-0011,Store,Full-Time,2021-04-10,110198,EMP-00001
+EMP-00401,周晴,Stocker,Stores,STR-0011,Store,Full-Time,2024-05-02,128759,EMP-00001
+EMP-00402,陈宇,Stocker,Stores,STR-0011,Store,Part-Time,2020-06-13,124304,EMP-00001
+EMP-00403,陈明,Stocker,Stores,STR-0011,Store,Part-Time,2021-08-19,111268,EMP-00001
+EMP-00404,王宇,Stocker,Stores,STR-0011,Store,Full-Time,2020-01-18,58050,EMP-00001
+EMP-00405,赵晴,Stocker,Stores,STR-0011,Store,Part-Time,2022-03-12,50804,EMP-00001
+EMP-00406,吴明,Stocker,Stores,STR-0011,Store,Part-Time,2024-10-21,55025,EMP-00001
+EMP-00407,杨悦,Baker,Stores,STR-0011,Store,Casual,2017-01-31,96185,EMP-00001
+EMP-00408,孙妍,Baker,Stores,STR-0011,Store,Part-Time,2022-11-10,98798,EMP-00001
+EMP-00409,刘明,Baker,Stores,STR-0011,Store,Casual,2019-12-03,87253,EMP-00001
+EMP-00410,孙欣,Baker,Stores,STR-0011,Store,Part-Time,2016-04-27,113453,EMP-00001
+EMP-00411,林晨,Baker,Stores,STR-0011,Store,Full-Time,2023-05-11,59401,EMP-00001
+EMP-00412,王博,Baker,Stores,STR-0011,Store,Part-Time,2024-12-15,111602,EMP-00001
+EMP-00413,陈明,Butcher,Stores,STR-0011,Store,Full-Time,2022-04-04,55751,EMP-00001
+EMP-00414,王晨,Butcher,Stores,STR-0011,Store,Casual,2021-01-28,123325,EMP-00001
+EMP-00415,林悦,Butcher,Stores,STR-0011,Store,Casual,2024-07-29,87531,EMP-00001
+EMP-00416,李欣,Sales Associate,Sales,STR-0011,Store,Full-Time,2024-01-22,48212,EMP-00001
+EMP-00417,周远,Sales Associate,Sales,STR-0011,Store,Full-Time,2017-10-22,84181,EMP-00001
+EMP-00418,陈悦,Sales Associate,Sales,STR-0011,Store,Casual,2015-01-27,87496,EMP-00001
+EMP-00419,杨欣,Promotions Lead,Sales,STR-0011,Store,Full-Time,2021-03-30,61701,EMP-00001
+EMP-00420,孙航,Promotions Lead,Sales,STR-0011,Store,Full-Time,2021-08-29,70303,EMP-00001
+EMP-00421,郑宇,Promotions Lead,Sales,STR-0011,Store,Full-Time,2017-05-19,80128,EMP-00001
+EMP-00422,吴晴,Customer Service,Sales,STR-0011,Store,Casual,2017-08-30,69257,EMP-00001
+EMP-00423,刘航,Customer Service,Sales,STR-0011,Store,Full-Time,2021-12-01,53211,EMP-00001
+EMP-00424,陈晨,Customer Service,Sales,STR-0011,Store,Part-Time,2015-01-20,77244,EMP-00001
+EMP-00425,郑航,Store Manager,Stores,STR-0012,Store,Full-Time,2018-06-09,46806,EMP-00001
+EMP-00426,周晴,Store Manager,Stores,STR-0012,Store,Casual,2023-10-03,115870,EMP-00001
+EMP-00427,杨妍,Assistant Manager,Stores,STR-0012,Store,Full-Time,2025-02-10,127413,EMP-00001
+EMP-00428,李博,Assistant Manager,Stores,STR-0012,Store,Part-Time,2025-09-15,98530,EMP-00001
+EMP-00429,陈航,Assistant Manager,Stores,STR-0012,Store,Full-Time,2023-10-25,50869,EMP-00001
+EMP-00430,王宇,Assistant Manager,Stores,STR-0012,Store,Casual,2019-12-16,95124,EMP-00001
+EMP-00431,郑欣,Assistant Manager,Stores,STR-0012,Store,Casual,2023-10-11,106865,EMP-00001
+EMP-00432,王晨,Department Lead,Stores,STR-0012,Store,Casual,2023-05-19,106664,EMP-00001
+EMP-00433,王悦,Department Lead,Stores,STR-0012,Store,Full-Time,2016-04-17,123590,EMP-00001
+EMP-00434,李远,Department Lead,Stores,STR-0012,Store,Full-Time,2016-07-15,120411,EMP-00001
+EMP-00435,林欣,Department Lead,Stores,STR-0012,Store,Casual,2020-03-05,117227,EMP-00001
+EMP-00436,王远,Department Lead,Stores,STR-0012,Store,Full-Time,2020-08-01,67244,EMP-00001
+EMP-00437,刘航,Department Lead,Stores,STR-0012,Store,Full-Time,2025-11-20,103891,EMP-00001
+EMP-00438,王远,Checkout Operator,Stores,STR-0012,Store,Part-Time,2015-03-06,98313,EMP-00001
+EMP-00439,王妍,Checkout Operator,Stores,STR-0012,Store,Part-Time,2025-06-14,45909,EMP-00001
+EMP-00440,孙宁,Stocker,Stores,STR-0012,Store,Casual,2019-05-01,71546,EMP-00001
+EMP-00441,王妍,Stocker,Stores,STR-0012,Store,Full-Time,2017-07-20,59509,EMP-00001
+EMP-00442,李欣,Stocker,Stores,STR-0012,Store,Part-Time,2017-07-22,106509,EMP-00001
+EMP-00443,赵欣,Stocker,Stores,STR-0012,Store,Full-Time,2020-08-06,127766,EMP-00001
+EMP-00444,王明,Stocker,Stores,STR-0012,Store,Part-Time,2017-11-21,98235,EMP-00001
+EMP-00445,孙悦,Baker,Stores,STR-0012,Store,Full-Time,2021-12-13,103642,EMP-00001
+EMP-00446,赵博,Butcher,Stores,STR-0012,Store,Casual,2022-10-08,104803,EMP-00001
+EMP-00447,孙悦,Butcher,Stores,STR-0012,Store,Part-Time,2019-09-14,120264,EMP-00001
+EMP-00448,郑宁,Butcher,Stores,STR-0012,Store,Part-Time,2023-02-27,116575,EMP-00001
+EMP-00449,林晴,Sales Associate,Sales,STR-0012,Store,Full-Time,2016-02-18,74369,EMP-00001
+EMP-00450,李晴,Sales Associate,Sales,STR-0012,Store,Casual,2023-08-25,72020,EMP-00001
+EMP-00451,杨妍,Sales Associate,Sales,STR-0012,Store,Casual,2022-01-05,65008,EMP-00001
+EMP-00452,林宁,Promotions Lead,Sales,STR-0012,Store,Part-Time,2022-01-14,74043,EMP-00001
+EMP-00453,林悦,Promotions Lead,Sales,STR-0012,Store,Full-Time,2019-04-19,61290,EMP-00001
+EMP-00454,吴晴,Customer Service,Sales,STR-0012,Store,Full-Time,2024-07-20,91114,EMP-00001
+EMP-00455,钱晴,Customer Service,Sales,STR-0012,Store,Full-Time,2016-08-06,89238,EMP-00001
+EMP-00456,李悦,Customer Service,Sales,STR-0012,Store,Part-Time,2015-02-10,58592,EMP-00001
+EMP-00457,郑欣,Customer Service,Sales,STR-0012,Store,Full-Time,2018-03-05,75511,EMP-00001
+EMP-00458,陈妍,Store Manager,Stores,STR-0013,Store,Casual,2015-12-27,65416,EMP-00001
+EMP-00459,刘琳,Store Manager,Stores,STR-0013,Store,Full-Time,2025-08-05,86873,EMP-00001
+EMP-00460,孙琳,Store Manager,Stores,STR-0013,Store,Full-Time,2020-08-28,114992,EMP-00001
+EMP-00461,陈悦,Store Manager,Stores,STR-0013,Store,Full-Time,2021-07-11,126292,EMP-00001
+EMP-00462,杨晨,Assistant Manager,Stores,STR-0013,Store,Part-Time,2015-01-31,113491,EMP-00001
+EMP-00463,刘晨,Assistant Manager,Stores,STR-0013,Store,Part-Time,2021-02-10,78138,EMP-00001
+EMP-00464,杨琳,Assistant Manager,Stores,STR-0013,Store,Full-Time,2025-03-23,72416,EMP-00001
+EMP-00465,王妍,Department Lead,Stores,STR-0013,Store,Full-Time,2023-09-26,124685,EMP-00001
+EMP-00466,杨妍,Department Lead,Stores,STR-0013,Store,Part-Time,2017-12-21,111082,EMP-00001
+EMP-00467,吴明,Department Lead,Stores,STR-0013,Store,Full-Time,2017-05-03,106685,EMP-00001
+EMP-00468,孙晨,Department Lead,Stores,STR-0013,Store,Part-Time,2020-10-09,87142,EMP-00001
+EMP-00469,王晴,Checkout Operator,Stores,STR-0013,Store,Casual,2022-03-11,102478,EMP-00001
+EMP-00470,陈航,Checkout Operator,Stores,STR-0013,Store,Part-Time,2019-06-06,96792,EMP-00001
+EMP-00471,刘博,Checkout Operator,Stores,STR-0013,Store,Casual,2017-08-17,75295,EMP-00001
+EMP-00472,李晴,Checkout Operator,Stores,STR-0013,Store,Full-Time,2025-05-04,100533,EMP-00001
+EMP-00473,王晨,Checkout Operator,Stores,STR-0013,Store,Part-Time,2021-07-31,120906,EMP-00001
+EMP-00474,钱远,Checkout Operator,Stores,STR-0013,Store,Part-Time,2025-02-20,86174,EMP-00001
+EMP-00475,王宁,Stocker,Stores,STR-0013,Store,Part-Time,2022-01-23,105973,EMP-00001
+EMP-00476,赵明,Stocker,Stores,STR-0013,Store,Casual,2017-11-01,63921,EMP-00001
+EMP-00477,周欣,Baker,Stores,STR-0013,Store,Part-Time,2025-10-13,116222,EMP-00001
+EMP-00478,钱妍,Baker,Stores,STR-0013,Store,Part-Time,2015-02-27,92973,EMP-00001
+EMP-00479,陈琳,Butcher,Stores,STR-0013,Store,Part-Time,2024-12-15,66980,EMP-00001
+EMP-00480,刘明,Butcher,Stores,STR-0013,Store,Full-Time,2016-01-14,45738,EMP-00001
+EMP-00481,周宇,Butcher,Stores,STR-0013,Store,Part-Time,2022-05-25,60877,EMP-00001
+EMP-00482,杨妍,Butcher,Stores,STR-0013,Store,Part-Time,2018-08-20,76504,EMP-00001
+EMP-00483,赵博,Butcher,Stores,STR-0013,Store,Casual,2023-10-17,70289,EMP-00001
+EMP-00484,孙博,Sales Associate,Sales,STR-0013,Store,Part-Time,2017-01-02,75761,EMP-00001
+EMP-00485,李宁,Sales Associate,Sales,STR-0013,Store,Part-Time,2019-05-07,79823,EMP-00001
+EMP-00486,杨明,Sales Associate,Sales,STR-0013,Store,Part-Time,2022-07-29,74894,EMP-00001
+EMP-00487,周晴,Promotions Lead,Sales,STR-0013,Store,Casual,2018-08-18,81522,EMP-00001
+EMP-00488,吴晨,Customer Service,Sales,STR-0013,Store,Full-Time,2017-08-26,54094,EMP-00001
+EMP-00489,杨悦,Customer Service,Sales,STR-0013,Store,Part-Time,2019-03-06,74673,EMP-00001
+EMP-00490,吴晨,Customer Service,Sales,STR-0013,Store,Part-Time,2024-09-05,82224,EMP-00001
+EMP-00491,郑宇,Store Manager,Stores,STR-0014,Store,Part-Time,2025-02-24,95898,EMP-00001
+EMP-00492,林晴,Store Manager,Stores,STR-0014,Store,Part-Time,2023-10-08,91107,EMP-00001
+EMP-00493,赵晴,Store Manager,Stores,STR-0014,Store,Casual,2020-02-05,66064,EMP-00001
+EMP-00494,王远,Store Manager,Stores,STR-0014,Store,Part-Time,2020-07-03,108957,EMP-00001
+EMP-00495,吴宁,Assistant Manager,Stores,STR-0014,Store,Part-Time,2015-09-12,121804,EMP-00001
+EMP-00496,陈琳,Assistant Manager,Stores,STR-0014,Store,Full-Time,2017-08-10,128366,EMP-00001
+EMP-00497,杨宁,Department Lead,Stores,STR-0014,Store,Casual,2025-08-20,109049,EMP-00001
+EMP-00498,李妍,Department Lead,Stores,STR-0014,Store,Casual,2021-08-28,117939,EMP-00001
+EMP-00499,赵欣,Department Lead,Stores,STR-0014,Store,Full-Time,2015-07-01,46395,EMP-00001
+EMP-00500,杨悦,Department Lead,Stores,STR-0014,Store,Part-Time,2020-01-10,71466,EMP-00001
+EMP-00501,吴宇,Department Lead,Stores,STR-0014,Store,Casual,2023-05-16,88737,EMP-00001
+EMP-00502,杨琳,Department Lead,Stores,STR-0014,Store,Part-Time,2019-07-26,68896,EMP-00001
+EMP-00503,赵明,Checkout Operator,Stores,STR-0014,Store,Part-Time,2017-04-19,67866,EMP-00001
+EMP-00504,王宁,Checkout Operator,Stores,STR-0014,Store,Casual,2019-06-02,100510,EMP-00001
+EMP-00505,陈欣,Checkout Operator,Stores,STR-0014,Store,Full-Time,2024-04-30,62620,EMP-00001
+EMP-00506,周宇,Checkout Operator,Stores,STR-0014,Store,Casual,2020-01-28,75336,EMP-00001
+EMP-00507,周明,Checkout Operator,Stores,STR-0014,Store,Part-Time,2018-01-09,81769,EMP-00001
+EMP-00508,陈博,Checkout Operator,Stores,STR-0014,Store,Casual,2016-06-29,79304,EMP-00001
+EMP-00509,孙远,Stocker,Stores,STR-0014,Store,Casual,2021-08-11,78026,EMP-00001
+EMP-00510,刘宁,Baker,Stores,STR-0014,Store,Casual,2024-11-06,66133,EMP-00001
+EMP-00511,郑悦,Butcher,Stores,STR-0014,Store,Part-Time,2025-09-25,67757,EMP-00001
+EMP-00512,钱远,Sales Associate,Sales,STR-0014,Store,Casual,2018-10-20,53354,EMP-00001
+EMP-00513,林欣,Sales Associate,Sales,STR-0014,Store,Full-Time,2021-08-24,84439,EMP-00001
+EMP-00514,陈明,Sales Associate,Sales,STR-0014,Store,Full-Time,2016-09-07,71891,EMP-00001
+EMP-00515,刘远,Promotions Lead,Sales,STR-0014,Store,Full-Time,2025-05-03,82043,EMP-00001
+EMP-00516,郑琳,Promotions Lead,Sales,STR-0014,Store,Casual,2021-10-31,50954,EMP-00001
+EMP-00517,王悦,Customer Service,Sales,STR-0014,Store,Casual,2018-05-19,51867,EMP-00001
+EMP-00518,王晨,Store Manager,Stores,STR-0015,Store,Full-Time,2025-04-05,54456,EMP-00001
+EMP-00519,刘宁,Store Manager,Stores,STR-0015,Store,Part-Time,2015-02-14,97427,EMP-00001
+EMP-00520,王博,Store Manager,Stores,STR-0015,Store,Full-Time,2018-03-07,121317,EMP-00001
+EMP-00521,周琳,Store Manager,Stores,STR-0015,Store,Part-Time,2019-05-09,88691,EMP-00001
+EMP-00522,王欣,Assistant Manager,Stores,STR-0015,Store,Casual,2023-05-02,117358,EMP-00001
+EMP-00523,孙宁,Assistant Manager,Stores,STR-0015,Store,Casual,2022-04-02,94515,EMP-00001
+EMP-00524,杨琳,Assistant Manager,Stores,STR-0015,Store,Part-Time,2015-01-12,107802,EMP-00001
+EMP-00525,吴宇,Department Lead,Stores,STR-0015,Store,Full-Time,2025-07-28,76213,EMP-00001
+EMP-00526,郑欣,Checkout Operator,Stores,STR-0015,Store,Casual,2025-07-30,72782,EMP-00001
+EMP-00527,赵博,Checkout Operator,Stores,STR-0015,Store,Part-Time,2021-08-05,66933,EMP-00001
+EMP-00528,李晨,Stocker,Stores,STR-0015,Store,Part-Time,2015-09-12,105936,EMP-00001
+EMP-00529,郑欣,Stocker,Stores,STR-0015,Store,Part-Time,2024-02-16,92555,EMP-00001
+EMP-00530,陈宇,Stocker,Stores,STR-0015,Store,Full-Time,2015-10-24,99284,EMP-00001
+EMP-00531,钱悦,Baker,Stores,STR-0015,Store,Full-Time,2015-10-25,85783,EMP-00001
+EMP-00532,周晨,Baker,Stores,STR-0015,Store,Part-Time,2025-11-09,106124,EMP-00001
+EMP-00533,赵航,Baker,Stores,STR-0015,Store,Part-Time,2017-10-10,129586,EMP-00001
+EMP-00534,周晴,Butcher,Stores,STR-0015,Store,Part-Time,2018-06-29,89572,EMP-00001
+EMP-00535,林宇,Butcher,Stores,STR-0015,Store,Full-Time,2017-10-03,120777,EMP-00001
+EMP-00536,吴妍,Butcher,Stores,STR-0015,Store,Part-Time,2015-12-29,98343,EMP-00001
+EMP-00537,赵悦,Sales Associate,Sales,STR-0015,Store,Full-Time,2016-03-29,51501,EMP-00001
+EMP-00538,林宇,Sales Associate,Sales,STR-0015,Store,Casual,2020-07-07,59582,EMP-00001
+EMP-00539,刘悦,Sales Associate,Sales,STR-0015,Store,Casual,2025-04-02,74992,EMP-00001
+EMP-00540,陈宁,Sales Associate,Sales,STR-0015,Store,Part-Time,2024-04-14,72364,EMP-00001
+EMP-00541,陈悦,Promotions Lead,Sales,STR-0015,Store,Full-Time,2018-05-31,70717,EMP-00001
+EMP-00542,孙琳,Promotions Lead,Sales,STR-0015,Store,Part-Time,2022-08-14,57448,EMP-00001
+EMP-00543,钱航,Promotions Lead,Sales,STR-0015,Store,Part-Time,2019-04-05,75635,EMP-00001
+EMP-00544,陈悦,Customer Service,Sales,STR-0015,Store,Full-Time,2024-09-13,85004,EMP-00001
+EMP-00545,陈远,Customer Service,Sales,STR-0015,Store,Full-Time,2015-11-27,82986,EMP-00001
+EMP-00546,钱妍,Customer Service,Sales,STR-0015,Store,Full-Time,2023-01-22,71080,EMP-00001
+EMP-00547,赵妍,Customer Service,Sales,STR-0015,Store,Casual,2019-06-24,66649,EMP-00001
+EMP-00548,刘悦,Store Manager,Stores,STR-0016,Store,Part-Time,2017-09-09,107016,EMP-00001
+EMP-00549,王宇,Store Manager,Stores,STR-0016,Store,Casual,2018-07-08,69737,EMP-00001
+EMP-00550,吴欣,Store Manager,Stores,STR-0016,Store,Full-Time,2021-12-05,94503,EMP-00001
+EMP-00551,郑宁,Store Manager,Stores,STR-0016,Store,Part-Time,2016-08-10,66766,EMP-00001
+EMP-00552,杨航,Assistant Manager,Stores,STR-0016,Store,Casual,2025-10-28,91931,EMP-00001
+EMP-00553,杨博,Assistant Manager,Stores,STR-0016,Store,Part-Time,2017-02-04,84630,EMP-00001
+EMP-00554,吴悦,Assistant Manager,Stores,STR-0016,Store,Casual,2023-11-06,99425,EMP-00001
+EMP-00555,周博,Assistant Manager,Stores,STR-0016,Store,Part-Time,2019-08-22,110409,EMP-00001
+EMP-00556,林悦,Department Lead,Stores,STR-0016,Store,Full-Time,2015-05-20,53631,EMP-00001
+EMP-00557,赵妍,Department Lead,Stores,STR-0016,Store,Full-Time,2022-03-26,107738,EMP-00001
+EMP-00558,杨远,Department Lead,Stores,STR-0016,Store,Full-Time,2024-04-17,59578,EMP-00001
+EMP-00559,王宁,Department Lead,Stores,STR-0016,Store,Full-Time,2024-09-04,123297,EMP-00001
+EMP-00560,孙晴,Department Lead,Stores,STR-0016,Store,Part-Time,2015-10-06,52779,EMP-00001
+EMP-00561,刘晴,Department Lead,Stores,STR-0016,Store,Casual,2022-12-13,108080,EMP-00001
+EMP-00562,李晴,Checkout Operator,Stores,STR-0016,Store,Full-Time,2016-02-18,91449,EMP-00001
+EMP-00563,王宁,Stocker,Stores,STR-0016,Store,Part-Time,2017-12-28,71523,EMP-00001
+EMP-00564,杨悦,Stocker,Stores,STR-0016,Store,Part-Time,2020-01-19,100834,EMP-00001
+EMP-00565,钱航,Baker,Stores,STR-0016,Store,Casual,2019-03-24,66849,EMP-00001
+EMP-00566,孙远,Baker,Stores,STR-0016,Store,Part-Time,2025-06-21,103977,EMP-00001
+EMP-00567,孙晴,Baker,Stores,STR-0016,Store,Part-Time,2021-12-06,107913,EMP-00001
+EMP-00568,刘明,Baker,Stores,STR-0016,Store,Casual,2025-02-01,101870,EMP-00001
+EMP-00569,李妍,Baker,Stores,STR-0016,Store,Part-Time,2018-10-13,127129,EMP-00001
+EMP-00570,王宁,Baker,Stores,STR-0016,Store,Full-Time,2025-01-03,67186,EMP-00001
+EMP-00571,刘晨,Butcher,Stores,STR-0016,Store,Part-Time,2023-08-04,65134,EMP-00001
+EMP-00572,杨博,Sales Associate,Sales,STR-0016,Store,Casual,2016-06-17,85523,EMP-00001
+EMP-00573,林晨,Promotions Lead,Sales,STR-0016,Store,Part-Time,2016-06-08,50449,EMP-00001
+EMP-00574,郑妍,Promotions Lead,Sales,STR-0016,Store,Full-Time,2023-11-04,59508,EMP-00001
+EMP-00575,王欣,Promotions Lead,Sales,STR-0016,Store,Full-Time,2023-02-07,61536,EMP-00001
+EMP-00576,陈悦,Promotions Lead,Sales,STR-0016,Store,Casual,2016-06-07,84616,EMP-00001
+EMP-00577,郑明,Customer Service,Sales,STR-0016,Store,Full-Time,2023-03-02,66830,EMP-00001
+EMP-00578,王琳,Customer Service,Sales,STR-0016,Store,Full-Time,2018-05-18,89403,EMP-00001
+EMP-00579,李晨,Customer Service,Sales,STR-0016,Store,Part-Time,2023-08-12,86908,EMP-00001
+EMP-00580,吴晴,Customer Service,Sales,STR-0016,Store,Part-Time,2019-01-08,85904,EMP-00001
+EMP-00581,陈博,Store Manager,Stores,STR-0017,Store,Part-Time,2023-07-25,79155,EMP-00001
+EMP-00582,孙晨,Store Manager,Stores,STR-0017,Store,Part-Time,2017-02-16,71145,EMP-00001
+EMP-00583,林宁,Store Manager,Stores,STR-0017,Store,Part-Time,2015-06-17,95266,EMP-00001
+EMP-00584,孙欣,Store Manager,Stores,STR-0017,Store,Part-Time,2015-12-03,108183,EMP-00001
+EMP-00585,孙欣,Store Manager,Stores,STR-0017,Store,Full-Time,2022-07-31,128249,EMP-00001
+EMP-00586,周妍,Store Manager,Stores,STR-0017,Store,Part-Time,2018-04-08,110318,EMP-00001
+EMP-00587,陈宁,Assistant Manager,Stores,STR-0017,Store,Part-Time,2024-09-22,48072,EMP-00001
+EMP-00588,孙航,Assistant Manager,Stores,STR-0017,Store,Part-Time,2025-11-08,89165,EMP-00001
+EMP-00589,陈晨,Assistant Manager,Stores,STR-0017,Store,Casual,2024-11-19,50633,EMP-00001
+EMP-00590,孙博,Department Lead,Stores,STR-0017,Store,Full-Time,2021-10-04,53979,EMP-00001
+EMP-00591,王晴,Checkout Operator,Stores,STR-0017,Store,Casual,2019-12-04,80286,EMP-00001
+EMP-00592,孙明,Checkout Operator,Stores,STR-0017,Store,Part-Time,2022-07-02,122599,EMP-00001
+EMP-00593,郑晨,Checkout Operator,Stores,STR-0017,Store,Part-Time,2025-07-26,123257,EMP-00001
+EMP-00594,吴晨,Stocker,Stores,STR-0017,Store,Casual,2022-09-13,124075,EMP-00001
+EMP-00595,郑博,Stocker,Stores,STR-0017,Store,Part-Time,2017-01-10,48926,EMP-00001
+EMP-00596,刘晨,Baker,Stores,STR-0017,Store,Full-Time,2018-07-22,98557,EMP-00001
+EMP-00597,陈悦,Baker,Stores,STR-0017,Store,Full-Time,2015-04-10,48574,EMP-00001
+EMP-00598,吴航,Baker,Stores,STR-0017,Store,Casual,2016-10-05,80725,EMP-00001
+EMP-00599,吴琳,Baker,Stores,STR-0017,Store,Part-Time,2025-05-16,63652,EMP-00001
+EMP-00600,吴宇,Butcher,Stores,STR-0017,Store,Full-Time,2019-06-29,108217,EMP-00001
+EMP-00601,孙航,Butcher,Stores,STR-0017,Store,Part-Time,2018-09-13,60846,EMP-00001
+EMP-00602,林远,Butcher,Stores,STR-0017,Store,Part-Time,2016-09-08,92761,EMP-00001
+EMP-00603,林博,Butcher,Stores,STR-0017,Store,Full-Time,2018-02-25,56088,EMP-00001
+EMP-00604,吴宇,Butcher,Stores,STR-0017,Store,Casual,2024-12-20,52032,EMP-00001
+EMP-00605,王宁,Sales Associate,Sales,STR-0017,Store,Full-Time,2023-10-16,63248,EMP-00001
+EMP-00606,李远,Sales Associate,Sales,STR-0017,Store,Part-Time,2020-03-18,89245,EMP-00001
+EMP-00607,钱宇,Promotions Lead,Sales,STR-0017,Store,Full-Time,2021-01-14,56423,EMP-00001
+EMP-00608,钱博,Promotions Lead,Sales,STR-0017,Store,Full-Time,2019-10-04,67621,EMP-00001
+EMP-00609,林远,Promotions Lead,Sales,STR-0017,Store,Casual,2024-08-11,90472,EMP-00001
+EMP-00610,周宇,Customer Service,Sales,STR-0017,Store,Casual,2018-07-17,50178,EMP-00001
+EMP-00611,赵琳,Customer Service,Sales,STR-0017,Store,Full-Time,2025-04-27,61145,EMP-00001
+EMP-00612,李宇,Customer Service,Sales,STR-0017,Store,Part-Time,2023-12-21,84925,EMP-00001
+EMP-00613,杨宇,Store Manager,Stores,STR-0018,Store,Part-Time,2015-11-15,113747,EMP-00001
+EMP-00614,陈航,Store Manager,Stores,STR-0018,Store,Casual,2017-06-10,74132,EMP-00001
+EMP-00615,钱晨,Store Manager,Stores,STR-0018,Store,Full-Time,2019-07-22,59651,EMP-00001
+EMP-00616,林晴,Store Manager,Stores,STR-0018,Store,Casual,2020-10-30,58330,EMP-00001
+EMP-00617,钱航,Store Manager,Stores,STR-0018,Store,Casual,2016-08-31,80531,EMP-00001
+EMP-00618,刘妍,Store Manager,Stores,STR-0018,Store,Part-Time,2023-12-31,87951,EMP-00001
+EMP-00619,李航,Assistant Manager,Stores,STR-0018,Store,Casual,2024-04-14,90247,EMP-00001
+EMP-00620,李博,Assistant Manager,Stores,STR-0018,Store,Full-Time,2019-11-18,121071,EMP-00001
+EMP-00621,李宁,Assistant Manager,Stores,STR-0018,Store,Casual,2020-04-08,113513,EMP-00001
+EMP-00622,吴欣,Department Lead,Stores,STR-0018,Store,Part-Time,2016-11-22,68220,EMP-00001
+EMP-00623,郑琳,Department Lead,Stores,STR-0018,Store,Part-Time,2022-10-24,91206,EMP-00001
+EMP-00624,赵宇,Department Lead,Stores,STR-0018,Store,Full-Time,2022-11-09,61232,EMP-00001
+EMP-00625,赵宁,Department Lead,Stores,STR-0018,Store,Casual,2022-06-01,106885,EMP-00001
+EMP-00626,林琳,Department Lead,Stores,STR-0018,Store,Casual,2020-12-03,86503,EMP-00001
+EMP-00627,王悦,Checkout Operator,Stores,STR-0018,Store,Full-Time,2016-02-24,115038,EMP-00001
+EMP-00628,杨宁,Checkout Operator,Stores,STR-0018,Store,Full-Time,2022-12-31,88206,EMP-00001
+EMP-00629,周明,Checkout Operator,Stores,STR-0018,Store,Full-Time,2025-02-06,61405,EMP-00001
+EMP-00630,林明,Checkout Operator,Stores,STR-0018,Store,Full-Time,2018-12-24,55811,EMP-00001
+EMP-00631,吴明,Checkout Operator,Stores,STR-0018,Store,Part-Time,2015-10-28,102190,EMP-00001
+EMP-00632,陈琳,Checkout Operator,Stores,STR-0018,Store,Casual,2019-11-07,106533,EMP-00001
+EMP-00633,周欣,Stocker,Stores,STR-0018,Store,Full-Time,2024-03-20,110413,EMP-00001
+EMP-00634,孙悦,Stocker,Stores,STR-0018,Store,Part-Time,2022-07-13,75743,EMP-00001
+EMP-00635,杨明,Baker,Stores,STR-0018,Store,Full-Time,2015-03-27,59493,EMP-00001
+EMP-00636,杨远,Baker,Stores,STR-0018,Store,Casual,2023-02-13,58855,EMP-00001
+EMP-00637,林宁,Butcher,Stores,STR-0018,Store,Casual,2015-01-04,75975,EMP-00001
+EMP-00638,林妍,Butcher,Stores,STR-0018,Store,Casual,2024-02-23,97374,EMP-00001
+EMP-00639,刘欣,Butcher,Stores,STR-0018,Store,Part-Time,2020-12-29,97466,EMP-00001
+EMP-00640,周欣,Butcher,Stores,STR-0018,Store,Full-Time,2015-08-23,102021,EMP-00001
+EMP-00641,杨远,Sales Associate,Sales,STR-0018,Store,Full-Time,2015-11-27,88158,EMP-00001
+EMP-00642,刘晴,Sales Associate,Sales,STR-0018,Store,Full-Time,2016-11-18,56497,EMP-00001
+EMP-00643,郑悦,Promotions Lead,Sales,STR-0018,Store,Full-Time,2023-09-28,93035,EMP-00001
+EMP-00644,钱博,Promotions Lead,Sales,STR-0018,Store,Casual,2015-11-04,87857,EMP-00001
+EMP-00645,李妍,Customer Service,Sales,STR-0018,Store,Full-Time,2018-12-30,56439,EMP-00001
+EMP-00646,钱宇,Customer Service,Sales,STR-0018,Store,Casual,2023-03-17,75196,EMP-00001
+EMP-00647,钱明,Store Manager,Stores,STR-0019,Store,Part-Time,2017-01-01,78894,EMP-00001
+EMP-00648,杨博,Store Manager,Stores,STR-0019,Store,Part-Time,2025-08-21,94295,EMP-00001
+EMP-00649,吴晨,Store Manager,Stores,STR-0019,Store,Part-Time,2016-04-15,75165,EMP-00001
+EMP-00650,郑航,Store Manager,Stores,STR-0019,Store,Full-Time,2019-12-06,72006,EMP-00001
+EMP-00651,周悦,Assistant Manager,Stores,STR-0019,Store,Part-Time,2017-12-21,66862,EMP-00001
+EMP-00652,刘晴,Assistant Manager,Stores,STR-0019,Store,Casual,2023-02-28,70226,EMP-00001
+EMP-00653,周远,Assistant Manager,Stores,STR-0019,Store,Part-Time,2020-10-27,94455,EMP-00001
+EMP-00654,郑宁,Department Lead,Stores,STR-0019,Store,Part-Time,2021-05-05,66570,EMP-00001
+EMP-00655,孙宁,Department Lead,Stores,STR-0019,Store,Full-Time,2015-10-09,63494,EMP-00001
+EMP-00656,吴琳,Department Lead,Stores,STR-0019,Store,Full-Time,2024-02-13,126280,EMP-00001
+EMP-00657,钱琳,Department Lead,Stores,STR-0019,Store,Casual,2018-08-30,105425,EMP-00001
+EMP-00658,孙琳,Department Lead,Stores,STR-0019,Store,Casual,2025-06-01,111291,EMP-00001
+EMP-00659,杨琳,Checkout Operator,Stores,STR-0019,Store,Casual,2017-12-12,85523,EMP-00001
+EMP-00660,林妍,Checkout Operator,Stores,STR-0019,Store,Casual,2016-04-27,81863,EMP-00001
+EMP-00661,刘妍,Checkout Operator,Stores,STR-0019,Store,Part-Time,2021-04-18,65346,EMP-00001
+EMP-00662,赵明,Checkout Operator,Stores,STR-0019,Store,Casual,2025-03-22,109039,EMP-00001
+EMP-00663,王宇,Stocker,Stores,STR-0019,Store,Part-Time,2021-04-24,111543,EMP-00001
+EMP-00664,郑航,Stocker,Stores,STR-0019,Store,Part-Time,2017-02-16,98429,EMP-00001
+EMP-00665,刘琳,Stocker,Stores,STR-0019,Store,Casual,2017-05-21,113776,EMP-00001
+EMP-00666,杨晴,Baker,Stores,STR-0019,Store,Casual,2017-06-07,73409,EMP-00001
+EMP-00667,林晨,Baker,Stores,STR-0019,Store,Casual,2015-11-07,55210,EMP-00001
+EMP-00668,孙欣,Baker,Stores,STR-0019,Store,Full-Time,2020-03-02,91596,EMP-00001
+EMP-00669,郑远,Baker,Stores,STR-0019,Store,Casual,2017-05-11,103859,EMP-00001
+EMP-00670,郑宁,Baker,Stores,STR-0019,Store,Full-Time,2019-06-08,107159,EMP-00001
+EMP-00671,郑晨,Baker,Stores,STR-0019,Store,Casual,2015-10-19,100037,EMP-00001
+EMP-00672,林琳,Butcher,Stores,STR-0019,Store,Full-Time,2024-07-20,119277,EMP-00001
+EMP-00673,陈欣,Butcher,Stores,STR-0019,Store,Part-Time,2023-04-19,95408,EMP-00001
+EMP-00674,李悦,Butcher,Stores,STR-0019,Store,Casual,2021-06-29,100468,EMP-00001
+EMP-00675,赵欣,Sales Associate,Sales,STR-0019,Store,Casual,2018-05-05,72314,EMP-00001
+EMP-00676,赵妍,Sales Associate,Sales,STR-0019,Store,Part-Time,2015-12-10,62196,EMP-00001
+EMP-00677,杨琳,Sales Associate,Sales,STR-0019,Store,Casual,2016-02-07,65251,EMP-00001
+EMP-00678,王琳,Sales Associate,Sales,STR-0019,Store,Full-Time,2023-05-07,78231,EMP-00001
+EMP-00679,周航,Promotions Lead,Sales,STR-0019,Store,Casual,2023-08-15,84206,EMP-00001
+EMP-00680,钱欣,Promotions Lead,Sales,STR-0019,Store,Casual,2020-06-09,76238,EMP-00001
+EMP-00681,李悦,Customer Service,Sales,STR-0019,Store,Part-Time,2016-10-24,90780,EMP-00001
+EMP-00682,孙航,Customer Service,Sales,STR-0019,Store,Part-Time,2025-05-06,49620,EMP-00001
+EMP-00683,郑晴,Customer Service,Sales,STR-0019,Store,Casual,2025-11-26,66693,EMP-00001
+EMP-00684,周博,Customer Service,Sales,STR-0019,Store,Full-Time,2025-09-01,51264,EMP-00001
+EMP-00685,周琳,Store Manager,Stores,STR-0020,Store,Part-Time,2021-09-12,56996,EMP-00001
+EMP-00686,王琳,Assistant Manager,Stores,STR-0020,Store,Part-Time,2019-05-30,65507,EMP-00001
+EMP-00687,王宇,Assistant Manager,Stores,STR-0020,Store,Casual,2024-06-08,104352,EMP-00001
+EMP-00688,杨妍,Assistant Manager,Stores,STR-0020,Store,Full-Time,2019-07-17,59720,EMP-00001
+EMP-00689,刘晨,Assistant Manager,Stores,STR-0020,Store,Casual,2020-05-05,60719,EMP-00001
+EMP-00690,李妍,Assistant Manager,Stores,STR-0020,Store,Casual,2020-08-24,46151,EMP-00001
+EMP-00691,钱宁,Assistant Manager,Stores,STR-0020,Store,Casual,2020-04-15,122421,EMP-00001
+EMP-00692,孙博,Department Lead,Stores,STR-0020,Store,Part-Time,2022-12-18,119975,EMP-00001
+EMP-00693,周晴,Department Lead,Stores,STR-0020,Store,Part-Time,2021-01-15,98385,EMP-00001
+EMP-00694,李宇,Department Lead,Stores,STR-0020,Store,Part-Time,2023-05-22,80438,EMP-00001
+EMP-00695,林博,Department Lead,Stores,STR-0020,Store,Full-Time,2023-05-05,55995,EMP-00001
+EMP-00696,孙晴,Checkout Operator,Stores,STR-0020,Store,Casual,2019-08-31,58096,EMP-00001
+EMP-00697,王宇,Checkout Operator,Stores,STR-0020,Store,Full-Time,2024-11-18,48525,EMP-00001
+EMP-00698,陈明,Checkout Operator,Stores,STR-0020,Store,Part-Time,2021-04-02,46054,EMP-00001
+EMP-00699,王琳,Checkout Operator,Stores,STR-0020,Store,Full-Time,2025-08-13,92110,EMP-00001
+EMP-00700,周航,Checkout Operator,Stores,STR-0020,Store,Full-Time,2017-02-04,127316,EMP-00001
+EMP-00701,刘晴,Checkout Operator,Stores,STR-0020,Store,Part-Time,2024-09-16,80341,EMP-00001
+EMP-00702,周欣,Stocker,Stores,STR-0020,Store,Full-Time,2023-03-17,50590,EMP-00001
+EMP-00703,刘明,Stocker,Stores,STR-0020,Store,Part-Time,2024-06-09,115202,EMP-00001
+EMP-00704,赵宁,Baker,Stores,STR-0020,Store,Full-Time,2015-11-05,66408,EMP-00001
+EMP-00705,王晴,Baker,Stores,STR-0020,Store,Part-Time,2018-07-31,114147,EMP-00001
+EMP-00706,孙琳,Butcher,Stores,STR-0020,Store,Full-Time,2015-03-07,59118,EMP-00001
+EMP-00707,李宁,Butcher,Stores,STR-0020,Store,Casual,2024-10-20,72939,EMP-00001
+EMP-00708,郑妍,Butcher,Stores,STR-0020,Store,Casual,2022-05-26,108545,EMP-00001
+EMP-00709,刘琳,Butcher,Stores,STR-0020,Store,Casual,2018-01-22,124883,EMP-00001
+EMP-00710,刘晴,Sales Associate,Sales,STR-0020,Store,Full-Time,2020-02-06,55699,EMP-00001
+EMP-00711,刘航,Sales Associate,Sales,STR-0020,Store,Casual,2020-04-27,70221,EMP-00001
+EMP-00712,孙悦,Promotions Lead,Sales,STR-0020,Store,Part-Time,2018-10-02,76623,EMP-00001
+EMP-00713,林晨,Promotions Lead,Sales,STR-0020,Store,Part-Time,2022-07-20,71807,EMP-00001
+EMP-00714,李宁,Promotions Lead,Sales,STR-0020,Store,Casual,2023-12-12,57441,EMP-00001
+EMP-00715,李宁,Customer Service,Sales,STR-0020,Store,Casual,2022-08-21,79414,EMP-00001
+EMP-00716,孙明,Customer Service,Sales,STR-0020,Store,Part-Time,2019-09-30,60374,EMP-00001
+EMP-00717,杨晨,Store Manager,Stores,STR-0021,Store,Full-Time,2016-05-24,116860,EMP-00001
+EMP-00718,李晴,Store Manager,Stores,STR-0021,Store,Casual,2025-04-09,67427,EMP-00001
+EMP-00719,杨宁,Store Manager,Stores,STR-0021,Store,Full-Time,2022-01-06,88083,EMP-00001
+EMP-00720,钱宁,Store Manager,Stores,STR-0021,Store,Full-Time,2024-11-29,117177,EMP-00001
+EMP-00721,杨宇,Store Manager,Stores,STR-0021,Store,Part-Time,2023-12-18,62903,EMP-00001
+EMP-00722,孙妍,Assistant Manager,Stores,STR-0021,Store,Part-Time,2020-07-22,64597,EMP-00001
+EMP-00723,钱妍,Assistant Manager,Stores,STR-0021,Store,Full-Time,2016-04-02,122779,EMP-00001
+EMP-00724,钱远,Assistant Manager,Stores,STR-0021,Store,Part-Time,2019-03-05,56707,EMP-00001
+EMP-00725,孙宁,Assistant Manager,Stores,STR-0021,Store,Part-Time,2017-06-27,53473,EMP-00001
+EMP-00726,赵欣,Assistant Manager,Stores,STR-0021,Store,Casual,2022-02-15,63523,EMP-00001
+EMP-00727,赵宇,Department Lead,Stores,STR-0021,Store,Part-Time,2024-11-25,127060,EMP-00001
+EMP-00728,林博,Department Lead,Stores,STR-0021,Store,Full-Time,2020-06-06,123000,EMP-00001
+EMP-00729,周欣,Department Lead,Stores,STR-0021,Store,Full-Time,2024-07-07,50553,EMP-00001
+EMP-00730,周航,Department Lead,Stores,STR-0021,Store,Casual,2018-06-11,83316,EMP-00001
+EMP-00731,周博,Department Lead,Stores,STR-0021,Store,Casual,2025-06-24,129580,EMP-00001
+EMP-00732,周悦,Checkout Operator,Stores,STR-0021,Store,Part-Time,2019-08-25,122938,EMP-00001
+EMP-00733,王琳,Checkout Operator,Stores,STR-0021,Store,Part-Time,2019-12-17,122544,EMP-00001
+EMP-00734,林宁,Checkout Operator,Stores,STR-0021,Store,Part-Time,2015-06-26,100957,EMP-00001
+EMP-00735,孙博,Stocker,Stores,STR-0021,Store,Casual,2018-04-26,80998,EMP-00001
+EMP-00736,李远,Baker,Stores,STR-0021,Store,Part-Time,2016-02-07,70382,EMP-00001
+EMP-00737,周妍,Baker,Stores,STR-0021,Store,Full-Time,2022-04-13,99007,EMP-00001
+EMP-00738,周欣,Baker,Stores,STR-0021,Store,Full-Time,2015-04-03,120224,EMP-00001
+EMP-00739,郑晴,Baker,Stores,STR-0021,Store,Part-Time,2015-10-30,99453,EMP-00001
+EMP-00740,杨宇,Baker,Stores,STR-0021,Store,Part-Time,2020-11-06,62197,EMP-00001
+EMP-00741,赵宇,Butcher,Stores,STR-0021,Store,Part-Time,2023-12-29,45375,EMP-00001
+EMP-00742,李远,Butcher,Stores,STR-0021,Store,Full-Time,2022-07-12,90696,EMP-00001
+EMP-00743,林宇,Butcher,Stores,STR-0021,Store,Casual,2024-10-07,62960,EMP-00001
+EMP-00744,李航,Sales Associate,Sales,STR-0021,Store,Part-Time,2022-01-21,74708,EMP-00001
+EMP-00745,钱明,Sales Associate,Sales,STR-0021,Store,Casual,2024-11-06,91343,EMP-00001
+EMP-00746,周妍,Promotions Lead,Sales,STR-0021,Store,Part-Time,2021-05-08,75641,EMP-00001
+EMP-00747,郑宇,Promotions Lead,Sales,STR-0021,Store,Part-Time,2015-03-17,89556,EMP-00001
+EMP-00748,郑晴,Customer Service,Sales,STR-0021,Store,Full-Time,2016-11-20,59656,EMP-00001
+EMP-00749,赵悦,Store Manager,Stores,STR-0022,Store,Part-Time,2018-10-01,75077,EMP-00001
+EMP-00750,王琳,Store Manager,Stores,STR-0022,Store,Part-Time,2017-04-19,113689,EMP-00001
+EMP-00751,陈晴,Store Manager,Stores,STR-0022,Store,Casual,2024-08-19,86480,EMP-00001
+EMP-00752,吴远,Store Manager,Stores,STR-0022,Store,Full-Time,2024-11-22,94921,EMP-00001
+EMP-00753,周博,Store Manager,Stores,STR-0022,Store,Part-Time,2019-07-07,119365,EMP-00001
+EMP-00754,赵妍,Assistant Manager,Stores,STR-0022,Store,Casual,2015-02-12,56831,EMP-00001
+EMP-00755,杨晨,Assistant Manager,Stores,STR-0022,Store,Part-Time,2016-06-17,60120,EMP-00001
+EMP-00756,孙欣,Assistant Manager,Stores,STR-0022,Store,Full-Time,2020-05-14,99395,EMP-00001
+EMP-00757,李悦,Assistant Manager,Stores,STR-0022,Store,Part-Time,2022-09-20,89502,EMP-00001
+EMP-00758,郑晨,Assistant Manager,Stores,STR-0022,Store,Casual,2025-11-09,111575,EMP-00001
+EMP-00759,李晨,Assistant Manager,Stores,STR-0022,Store,Part-Time,2016-06-30,112529,EMP-00001
+EMP-00760,郑明,Department Lead,Stores,STR-0022,Store,Part-Time,2019-08-01,89117,EMP-00001
+EMP-00761,陈宁,Checkout Operator,Stores,STR-0022,Store,Part-Time,2023-03-16,78074,EMP-00001
+EMP-00762,周宇,Checkout Operator,Stores,STR-0022,Store,Full-Time,2017-12-10,64917,EMP-00001
+EMP-00763,陈晴,Checkout Operator,Stores,STR-0022,Store,Part-Time,2023-09-21,89338,EMP-00001
+EMP-00764,刘琳,Stocker,Stores,STR-0022,Store,Part-Time,2017-04-14,60376,EMP-00001
+EMP-00765,刘悦,Stocker,Stores,STR-0022,Store,Part-Time,2023-06-05,50359,EMP-00001
+EMP-00766,郑晨,Stocker,Stores,STR-0022,Store,Part-Time,2023-05-13,61257,EMP-00001
+EMP-00767,陈琳,Stocker,Stores,STR-0022,Store,Part-Time,2023-05-22,100438,EMP-00001
+EMP-00768,李宇,Stocker,Stores,STR-0022,Store,Full-Time,2025-07-02,125029,EMP-00001
+EMP-00769,林悦,Stocker,Stores,STR-0022,Store,Casual,2023-09-30,76240,EMP-00001
+EMP-00770,吴远,Baker,Stores,STR-0022,Store,Full-Time,2016-12-06,102216,EMP-00001
+EMP-00771,杨晨,Butcher,Stores,STR-0022,Store,Full-Time,2018-04-13,112485,EMP-00001
+EMP-00772,李明,Butcher,Stores,STR-0022,Store,Full-Time,2021-09-27,71055,EMP-00001
+EMP-00773,陈妍,Butcher,Stores,STR-0022,Store,Part-Time,2023-05-01,63518,EMP-00001
+EMP-00774,杨宇,Butcher,Stores,STR-0022,Store,Full-Time,2023-09-01,104308,EMP-00001
+EMP-00775,刘博,Butcher,Stores,STR-0022,Store,Full-Time,2025-09-15,51189,EMP-00001
+EMP-00776,李宇,Sales Associate,Sales,STR-0022,Store,Casual,2022-10-05,50762,EMP-00001
+EMP-00777,杨明,Sales Associate,Sales,STR-0022,Store,Part-Time,2023-02-08,80305,EMP-00001
+EMP-00778,周晨,Sales Associate,Sales,STR-0022,Store,Part-Time,2017-05-01,86147,EMP-00001
+EMP-00779,王宁,Promotions Lead,Sales,STR-0022,Store,Casual,2023-06-27,82952,EMP-00001
+EMP-00780,赵琳,Customer Service,Sales,STR-0022,Store,Casual,2020-03-24,94072,EMP-00001
+EMP-00781,王航,Warehouse Manager,Distribution,WH-BJ,Warehouse,Part-Time,2024-04-03,66844,EMP-00001
+EMP-00782,赵明,Warehouse Manager,Distribution,WH-BJ,Warehouse,Full-Time,2020-07-13,106663,EMP-00001
+EMP-00783,钱琳,Warehouse Manager,Distribution,WH-BJ,Warehouse,Part-Time,2020-07-22,124972,EMP-00001
+EMP-00784,吴博,Warehouse Manager,Distribution,WH-BJ,Warehouse,Full-Time,2015-03-30,131222,EMP-00001
+EMP-00785,陈晨,Warehouse Manager,Distribution,WH-BJ,Warehouse,Casual,2025-01-17,114055,EMP-00001
+EMP-00786,李晴,Warehouse Manager,Distribution,WH-BJ,Warehouse,Part-Time,2016-11-07,88443,EMP-00001
+EMP-00787,孙明,Warehouse Manager,Distribution,WH-BJ,Warehouse,Full-Time,2024-01-01,125671,EMP-00001
+EMP-00788,孙欣,Picker,Distribution,WH-BJ,Warehouse,Casual,2023-08-07,101773,EMP-00001
+EMP-00789,钱欣,Picker,Distribution,WH-BJ,Warehouse,Casual,2020-01-01,90873,EMP-00001
+EMP-00790,孙远,Picker,Distribution,WH-BJ,Warehouse,Casual,2015-03-25,90677,EMP-00001
+EMP-00791,李远,Picker,Distribution,WH-BJ,Warehouse,Casual,2018-07-04,84878,EMP-00001
+EMP-00792,吴妍,Picker,Distribution,WH-BJ,Warehouse,Full-Time,2017-05-20,80487,EMP-00001
+EMP-00793,吴宇,Picker,Distribution,WH-BJ,Warehouse,Full-Time,2017-06-01,61344,EMP-00001
+EMP-00794,郑琳,Picker,Distribution,WH-BJ,Warehouse,Part-Time,2018-01-08,75582,EMP-00001
+EMP-00795,吴晨,Packer,Distribution,WH-BJ,Warehouse,Full-Time,2022-01-29,73155,EMP-00001
+EMP-00796,赵航,Packer,Distribution,WH-BJ,Warehouse,Part-Time,2018-09-16,119916,EMP-00001
+EMP-00797,杨悦,Packer,Distribution,WH-BJ,Warehouse,Full-Time,2020-04-17,111713,EMP-00001
+EMP-00798,钱博,Forklift Operator,Distribution,WH-BJ,Warehouse,Casual,2015-10-24,73144,EMP-00001
+EMP-00799,周远,Forklift Operator,Distribution,WH-BJ,Warehouse,Casual,2025-04-23,135933,EMP-00001
+EMP-00800,陈明,Forklift Operator,Distribution,WH-BJ,Warehouse,Casual,2023-06-13,94744,EMP-00001
+EMP-00801,周宁,Forklift Operator,Distribution,WH-BJ,Warehouse,Casual,2018-02-16,90949,EMP-00001
+EMP-00802,钱博,Forklift Operator,Distribution,WH-BJ,Warehouse,Part-Time,2026-03-10,62899,EMP-00001
+EMP-00803,陈晴,Forklift Operator,Distribution,WH-BJ,Warehouse,Full-Time,2021-05-03,129432,EMP-00001
+EMP-00804,钱明,Forklift Operator,Distribution,WH-BJ,Warehouse,Part-Time,2016-03-29,58189,EMP-00001
+EMP-00805,郑晴,Forklift Operator,Distribution,WH-BJ,Warehouse,Full-Time,2023-11-19,69783,EMP-00001
+EMP-00806,吴明,Inventory Analyst,Distribution,WH-BJ,Warehouse,Part-Time,2025-06-21,117316,EMP-00001
+EMP-00807,王琳,Inventory Analyst,Distribution,WH-BJ,Warehouse,Full-Time,2017-08-27,113882,EMP-00001
+EMP-00808,郑博,Inventory Analyst,Distribution,WH-BJ,Warehouse,Part-Time,2021-10-06,67839,EMP-00001
+EMP-00809,陈欣,Inventory Analyst,Distribution,WH-BJ,Warehouse,Part-Time,2021-10-20,79027,EMP-00001
+EMP-00810,林博,Inventory Analyst,Distribution,WH-BJ,Warehouse,Casual,2025-11-09,86889,EMP-00001
+EMP-00811,刘妍,Fleet Manager,Fleet Management,WH-BJ,Warehouse,Full-Time,2015-05-26,116272,EMP-00001
+EMP-00812,赵宇,Fleet Manager,Fleet Management,WH-BJ,Warehouse,Part-Time,2021-10-28,137058,EMP-00001
+EMP-00813,王博,Fleet Manager,Fleet Management,WH-BJ,Warehouse,Full-Time,2014-08-03,125175,EMP-00001
+EMP-00814,钱琳,Fleet Manager,Fleet Management,WH-BJ,Warehouse,Casual,2014-06-04,142599,EMP-00001
+EMP-00815,王博,Fleet Manager,Fleet Management,WH-BJ,Warehouse,Full-Time,2025-08-12,60257,EMP-00001
+EMP-00816,赵琳,Fleet Manager,Fleet Management,WH-BJ,Warehouse,Full-Time,2025-05-25,109057,EMP-00001
+EMP-00817,吴远,Driver,Fleet Management,WH-BJ,Warehouse,Casual,2022-09-23,102917,EMP-00001
+EMP-00818,周宁,Driver,Fleet Management,WH-BJ,Warehouse,Casual,2020-11-06,123141,EMP-00001
+EMP-00819,王博,Mechanic,Fleet Management,WH-BJ,Warehouse,Casual,2016-08-22,61365,EMP-00001
+EMP-00820,吴宁,Mechanic,Fleet Management,WH-BJ,Warehouse,Part-Time,2022-02-04,92960,EMP-00001
+EMP-00821,陈妍,Route Planner,Fleet Management,WH-BJ,Warehouse,Full-Time,2024-01-31,118113,EMP-00001
+EMP-00822,陈妍,Route Planner,Fleet Management,WH-BJ,Warehouse,Full-Time,2014-10-25,104868,EMP-00001
+EMP-00823,钱宇,Route Planner,Fleet Management,WH-BJ,Warehouse,Full-Time,2014-04-26,87839,EMP-00001
+EMP-00824,郑宁,Route Planner,Fleet Management,WH-BJ,Warehouse,Full-Time,2020-05-02,75548,EMP-00001
+EMP-00825,钱博,Route Planner,Fleet Management,WH-BJ,Warehouse,Part-Time,2014-12-13,139744,EMP-00001
+EMP-00826,杨宁,Warehouse Manager,Distribution,WH-SH,Warehouse,Part-Time,2021-10-20,74750,EMP-00001
+EMP-00827,杨博,Warehouse Manager,Distribution,WH-SH,Warehouse,Full-Time,2020-12-09,102002,EMP-00001
+EMP-00828,周博,Warehouse Manager,Distribution,WH-SH,Warehouse,Full-Time,2020-11-13,76036,EMP-00001
+EMP-00829,王航,Warehouse Manager,Distribution,WH-SH,Warehouse,Full-Time,2019-06-23,121767,EMP-00001
+EMP-00830,郑远,Warehouse Manager,Distribution,WH-SH,Warehouse,Part-Time,2025-10-13,127727,EMP-00001
+EMP-00831,林妍,Picker,Distribution,WH-SH,Warehouse,Part-Time,2023-12-23,55833,EMP-00001
+EMP-00832,陈宇,Picker,Distribution,WH-SH,Warehouse,Casual,2018-01-01,89773,EMP-00001
+EMP-00833,赵晴,Picker,Distribution,WH-SH,Warehouse,Part-Time,2022-03-28,130919,EMP-00001
+EMP-00834,吴明,Picker,Distribution,WH-SH,Warehouse,Casual,2023-07-14,64957,EMP-00001
+EMP-00835,杨晨,Picker,Distribution,WH-SH,Warehouse,Casual,2019-02-05,135309,EMP-00001
+EMP-00836,周远,Picker,Distribution,WH-SH,Warehouse,Full-Time,2014-10-25,84687,EMP-00001
+EMP-00837,吴琳,Packer,Distribution,WH-SH,Warehouse,Full-Time,2026-04-12,74806,EMP-00001
+EMP-00838,吴妍,Packer,Distribution,WH-SH,Warehouse,Part-Time,2017-05-12,56083,EMP-00001
+EMP-00839,赵欣,Forklift Operator,Distribution,WH-SH,Warehouse,Full-Time,2025-10-08,97932,EMP-00001
+EMP-00840,王远,Forklift Operator,Distribution,WH-SH,Warehouse,Casual,2025-03-12,121998,EMP-00001
+EMP-00841,李明,Forklift Operator,Distribution,WH-SH,Warehouse,Full-Time,2016-08-07,128222,EMP-00001
+EMP-00842,周博,Forklift Operator,Distribution,WH-SH,Warehouse,Part-Time,2024-08-19,117175,EMP-00001
+EMP-00843,郑晨,Forklift Operator,Distribution,WH-SH,Warehouse,Full-Time,2016-08-25,83595,EMP-00001
+EMP-00844,孙悦,Forklift Operator,Distribution,WH-SH,Warehouse,Part-Time,2023-10-06,102173,EMP-00001
+EMP-00845,陈宁,Forklift Operator,Distribution,WH-SH,Warehouse,Full-Time,2021-12-30,126638,EMP-00001
+EMP-00846,李宇,Forklift Operator,Distribution,WH-SH,Warehouse,Casual,2019-09-19,59308,EMP-00001
+EMP-00847,赵晴,Inventory Analyst,Distribution,WH-SH,Warehouse,Full-Time,2016-07-11,82845,EMP-00001
+EMP-00848,林晨,Inventory Analyst,Distribution,WH-SH,Warehouse,Full-Time,2024-10-08,97193,EMP-00001
+EMP-00849,陈欣,Fleet Manager,Fleet Management,WH-SH,Warehouse,Part-Time,2022-04-12,131553,EMP-00001
+EMP-00850,赵妍,Fleet Manager,Fleet Management,WH-SH,Warehouse,Full-Time,2016-01-01,127842,EMP-00001
+EMP-00851,郑琳,Fleet Manager,Fleet Management,WH-SH,Warehouse,Casual,2025-10-11,85292,EMP-00001
+EMP-00852,陈悦,Fleet Manager,Fleet Management,WH-SH,Warehouse,Part-Time,2016-05-25,129520,EMP-00001
+EMP-00853,陈明,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2024-01-26,103085,EMP-00001
+EMP-00854,林宇,Driver,Fleet Management,WH-SH,Warehouse,Casual,2020-04-07,140286,EMP-00001
+EMP-00855,刘航,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2014-10-13,94092,EMP-00001
+EMP-00856,钱琳,Driver,Fleet Management,WH-SH,Warehouse,Part-Time,2016-09-01,109192,EMP-00001
+EMP-00857,杨宁,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2015-03-05,82593,EMP-00001
+EMP-00858,林琳,Driver,Fleet Management,WH-SH,Warehouse,Casual,2021-02-08,134903,EMP-00001
+EMP-00859,周琳,Mechanic,Fleet Management,WH-SH,Warehouse,Casual,2025-08-11,128057,EMP-00001
+EMP-00860,杨悦,Mechanic,Fleet Management,WH-SH,Warehouse,Casual,2023-07-12,78672,EMP-00001
+EMP-00861,吴晴,Mechanic,Fleet Management,WH-SH,Warehouse,Part-Time,2014-07-28,78823,EMP-00001
+EMP-00862,孙妍,Mechanic,Fleet Management,WH-SH,Warehouse,Casual,2026-04-12,73145,EMP-00001
+EMP-00863,钱悦,Mechanic,Fleet Management,WH-SH,Warehouse,Part-Time,2016-05-27,120306,EMP-00001
+EMP-00864,陈悦,Route Planner,Fleet Management,WH-SH,Warehouse,Casual,2021-10-25,142998,EMP-00001
+EMP-00865,赵宁,Route Planner,Fleet Management,WH-SH,Warehouse,Full-Time,2016-04-15,138702,EMP-00001
+EMP-00866,李博,Route Planner,Fleet Management,WH-SH,Warehouse,Full-Time,2018-12-11,92447,EMP-00001
+EMP-00867,陈远,Route Planner,Fleet Management,WH-SH,Warehouse,Casual,2015-06-27,134425,EMP-00001
+EMP-00868,杨航,Route Planner,Fleet Management,WH-SH,Warehouse,Casual,2025-04-13,62224,EMP-00001
+EMP-00869,赵远,Route Planner,Fleet Management,WH-SH,Warehouse,Casual,2022-01-07,133734,EMP-00001
+EMP-00870,孙悦,Warehouse Manager,Distribution,WH-ZJ,Warehouse,Full-Time,2024-01-12,131510,EMP-00001
+EMP-00871,杨晴,Warehouse Manager,Distribution,WH-ZJ,Warehouse,Casual,2020-01-11,67542,EMP-00001
+EMP-00872,周宁,Warehouse Manager,Distribution,WH-ZJ,Warehouse,Casual,2021-06-04,92049,EMP-00001
+EMP-00873,周妍,Warehouse Manager,Distribution,WH-ZJ,Warehouse,Casual,2023-06-26,124480,EMP-00001
+EMP-00874,林宁,Warehouse Manager,Distribution,WH-ZJ,Warehouse,Casual,2020-01-30,101760,EMP-00001
+EMP-00875,赵明,Picker,Distribution,WH-ZJ,Warehouse,Full-Time,2020-10-09,131799,EMP-00001
+EMP-00876,钱宁,Picker,Distribution,WH-ZJ,Warehouse,Full-Time,2017-04-11,122145,EMP-00001
+EMP-00877,周博,Picker,Distribution,WH-ZJ,Warehouse,Part-Time,2019-10-21,61461,EMP-00001
+EMP-00878,刘晴,Packer,Distribution,WH-ZJ,Warehouse,Part-Time,2022-12-06,132526,EMP-00001
+EMP-00879,孙宁,Packer,Distribution,WH-ZJ,Warehouse,Part-Time,2021-10-14,78355,EMP-00001
+EMP-00880,吴航,Packer,Distribution,WH-ZJ,Warehouse,Full-Time,2026-03-19,134216,EMP-00001
+EMP-00881,杨琳,Packer,Distribution,WH-ZJ,Warehouse,Casual,2018-05-11,118165,EMP-00001
+EMP-00882,林明,Packer,Distribution,WH-ZJ,Warehouse,Part-Time,2022-03-12,112979,EMP-00001
+EMP-00883,周宁,Packer,Distribution,WH-ZJ,Warehouse,Full-Time,2021-04-29,122299,EMP-00001
+EMP-00884,郑博,Packer,Distribution,WH-ZJ,Warehouse,Full-Time,2023-10-07,58844,EMP-00001
+EMP-00885,王宁,Packer,Distribution,WH-ZJ,Warehouse,Casual,2025-12-04,55414,EMP-00001
+EMP-00886,李宁,Forklift Operator,Distribution,WH-ZJ,Warehouse,Full-Time,2015-07-16,138856,EMP-00001
+EMP-00887,郑琳,Forklift Operator,Distribution,WH-ZJ,Warehouse,Part-Time,2020-11-16,132868,EMP-00001
+EMP-00888,王琳,Forklift Operator,Distribution,WH-ZJ,Warehouse,Full-Time,2023-04-11,88742,EMP-00001
+EMP-00889,陈航,Forklift Operator,Distribution,WH-ZJ,Warehouse,Full-Time,2025-11-27,72088,EMP-00001
+EMP-00890,李远,Forklift Operator,Distribution,WH-ZJ,Warehouse,Full-Time,2017-10-31,124173,EMP-00001
+EMP-00891,周明,Forklift Operator,Distribution,WH-ZJ,Warehouse,Casual,2018-11-06,136234,EMP-00001
+EMP-00892,李宁,Forklift Operator,Distribution,WH-ZJ,Warehouse,Casual,2015-11-14,83705,EMP-00001
+EMP-00893,赵宁,Inventory Analyst,Distribution,WH-ZJ,Warehouse,Part-Time,2020-05-20,104226,EMP-00001
+EMP-00894,王琳,Inventory Analyst,Distribution,WH-ZJ,Warehouse,Part-Time,2020-07-07,55817,EMP-00001
+EMP-00895,孙远,Inventory Analyst,Distribution,WH-ZJ,Warehouse,Casual,2026-01-06,60373,EMP-00001
+EMP-00896,钱琳,Fleet Manager,Fleet Management,WH-ZJ,Warehouse,Casual,2015-02-10,95438,EMP-00001
+EMP-00897,吴航,Fleet Manager,Fleet Management,WH-ZJ,Warehouse,Part-Time,2024-10-28,125461,EMP-00001
+EMP-00898,林宁,Fleet Manager,Fleet Management,WH-ZJ,Warehouse,Full-Time,2014-04-09,95841,EMP-00001
+EMP-00899,吴远,Driver,Fleet Management,WH-ZJ,Warehouse,Casual,2014-09-29,137922,EMP-00001
+EMP-00900,赵晨,Driver,Fleet Management,WH-ZJ,Warehouse,Casual,2025-05-09,63637,EMP-00001
+EMP-00901,郑欣,Driver,Fleet Management,WH-ZJ,Warehouse,Casual,2015-03-27,86725,EMP-00001
+EMP-00902,刘妍,Driver,Fleet Management,WH-ZJ,Warehouse,Part-Time,2024-03-20,67799,EMP-00001
+EMP-00903,周宇,Driver,Fleet Management,WH-ZJ,Warehouse,Casual,2016-01-18,64910,EMP-00001
+EMP-00904,吴晨,Mechanic,Fleet Management,WH-ZJ,Warehouse,Casual,2025-10-19,134944,EMP-00001
+EMP-00905,赵悦,Mechanic,Fleet Management,WH-ZJ,Warehouse,Casual,2020-12-17,119697,EMP-00001
+EMP-00906,钱宇,Mechanic,Fleet Management,WH-ZJ,Warehouse,Part-Time,2015-08-03,107622,EMP-00001
+EMP-00907,林宁,Mechanic,Fleet Management,WH-ZJ,Warehouse,Full-Time,2017-01-10,139602,EMP-00001
+EMP-00908,刘远,Route Planner,Fleet Management,WH-ZJ,Warehouse,Casual,2025-05-25,76733,EMP-00001
+EMP-00909,周欣,Route Planner,Fleet Management,WH-ZJ,Warehouse,Part-Time,2020-03-16,120816,EMP-00001
+EMP-00910,吴宁,Route Planner,Fleet Management,WH-ZJ,Warehouse,Casual,2016-07-14,133244,EMP-00001
+EMP-00911,钱明,Route Planner,Fleet Management,WH-ZJ,Warehouse,Casual,2014-02-05,119749,EMP-00001
+EMP-00912,王晨,Route Planner,Fleet Management,WH-ZJ,Warehouse,Casual,2016-10-14,80429,EMP-00001
+EMP-00913,刘远,Route Planner,Fleet Management,WH-ZJ,Warehouse,Casual,2024-10-26,133398,EMP-00001
+EMP-00914,王妍,Warehouse Manager,Distribution,WH-SC,Warehouse,Part-Time,2014-06-23,116750,EMP-00001
+EMP-00915,周晴,Warehouse Manager,Distribution,WH-SC,Warehouse,Casual,2015-10-12,78248,EMP-00001
+EMP-00916,郑宁,Warehouse Manager,Distribution,WH-SC,Warehouse,Casual,2022-03-06,107948,EMP-00001
+EMP-00917,吴晴,Warehouse Manager,Distribution,WH-SC,Warehouse,Full-Time,2014-06-11,61013,EMP-00001
+EMP-00918,郑琳,Warehouse Manager,Distribution,WH-SC,Warehouse,Full-Time,2018-01-15,137162,EMP-00001
+EMP-00919,钱宁,Warehouse Manager,Distribution,WH-SC,Warehouse,Full-Time,2021-11-15,77480,EMP-00001
+EMP-00920,陈琳,Picker,Distribution,WH-SC,Warehouse,Full-Time,2023-08-26,98648,EMP-00001
+EMP-00921,李琳,Picker,Distribution,WH-SC,Warehouse,Casual,2019-10-07,128771,EMP-00001
+EMP-00922,吴晨,Picker,Distribution,WH-SC,Warehouse,Part-Time,2019-04-11,134286,EMP-00001
+EMP-00923,周妍,Picker,Distribution,WH-SC,Warehouse,Part-Time,2021-12-26,120791,EMP-00001
+EMP-00924,周悦,Picker,Distribution,WH-SC,Warehouse,Part-Time,2015-09-21,109583,EMP-00001
+EMP-00925,孙妍,Packer,Distribution,WH-SC,Warehouse,Full-Time,2022-05-06,82393,EMP-00001
+EMP-00926,李晴,Packer,Distribution,WH-SC,Warehouse,Part-Time,2021-12-14,121252,EMP-00001
+EMP-00927,吴宁,Packer,Distribution,WH-SC,Warehouse,Full-Time,2014-10-22,75325,EMP-00001
+EMP-00928,林悦,Packer,Distribution,WH-SC,Warehouse,Part-Time,2023-04-01,138822,EMP-00001
+EMP-00929,刘晨,Packer,Distribution,WH-SC,Warehouse,Full-Time,2019-07-07,114288,EMP-00001
+EMP-00930,赵明,Packer,Distribution,WH-SC,Warehouse,Full-Time,2025-11-28,69535,EMP-00001
+EMP-00931,周航,Packer,Distribution,WH-SC,Warehouse,Casual,2020-02-01,112703,EMP-00001
+EMP-00932,陈远,Forklift Operator,Distribution,WH-SC,Warehouse,Casual,2019-03-07,95737,EMP-00001
+EMP-00933,钱博,Forklift Operator,Distribution,WH-SC,Warehouse,Full-Time,2015-07-06,131591,EMP-00001
+EMP-00934,王航,Forklift Operator,Distribution,WH-SC,Warehouse,Casual,2015-02-01,138029,EMP-00001
+EMP-00935,赵宇,Inventory Analyst,Distribution,WH-SC,Warehouse,Casual,2021-03-25,65917,EMP-00001
+EMP-00936,钱博,Inventory Analyst,Distribution,WH-SC,Warehouse,Full-Time,2020-04-15,139064,EMP-00001
+EMP-00937,钱晴,Inventory Analyst,Distribution,WH-SC,Warehouse,Full-Time,2023-12-12,111143,EMP-00001
+EMP-00938,王明,Inventory Analyst,Distribution,WH-SC,Warehouse,Part-Time,2025-04-09,135704,EMP-00001
+EMP-00939,刘航,Inventory Analyst,Distribution,WH-SC,Warehouse,Casual,2020-06-19,96188,EMP-00001
+EMP-00940,孙琳,Inventory Analyst,Distribution,WH-SC,Warehouse,Part-Time,2020-09-07,125276,EMP-00001
+EMP-00941,陈博,Fleet Manager,Fleet Management,WH-SC,Warehouse,Full-Time,2024-09-04,85453,EMP-00001
+EMP-00942,孙宇,Fleet Manager,Fleet Management,WH-SC,Warehouse,Casual,2024-11-11,64736,EMP-00001
+EMP-00943,刘晴,Fleet Manager,Fleet Management,WH-SC,Warehouse,Part-Time,2021-05-19,82573,EMP-00001
+EMP-00944,钱欣,Fleet Manager,Fleet Management,WH-SC,Warehouse,Part-Time,2021-05-31,81417,EMP-00001
+EMP-00945,钱宇,Driver,Fleet Management,WH-SC,Warehouse,Casual,2018-09-24,84537,EMP-00001
+EMP-00946,王晴,Driver,Fleet Management,WH-SC,Warehouse,Part-Time,2019-02-11,97815,EMP-00001
+EMP-00947,孙琳,Mechanic,Fleet Management,WH-SC,Warehouse,Part-Time,2024-01-02,128851,EMP-00001
+EMP-00948,郑琳,Mechanic,Fleet Management,WH-SC,Warehouse,Part-Time,2022-04-08,119545,EMP-00001
+EMP-00949,陈欣,Mechanic,Fleet Management,WH-SC,Warehouse,Part-Time,2014-04-11,104138,EMP-00001
+EMP-00950,李航,Mechanic,Fleet Management,WH-SC,Warehouse,Part-Time,2024-02-15,93925,EMP-00001
+EMP-00951,李博,Route Planner,Fleet Management,WH-SC,Warehouse,Part-Time,2019-04-26,124213,EMP-00001
+EMP-00952,杨宁,Route Planner,Fleet Management,WH-SC,Warehouse,Casual,2021-06-13,104597,EMP-00001
+EMP-00953,林明,Route Planner,Fleet Management,WH-SC,Warehouse,Casual,2020-06-09,62656,EMP-00001
+EMP-00954,王航,Warehouse Manager,Distribution,WH-HB,Warehouse,Part-Time,2024-04-11,66498,EMP-00001
+EMP-00955,王晨,Warehouse Manager,Distribution,WH-HB,Warehouse,Full-Time,2020-11-27,67495,EMP-00001
+EMP-00956,钱宁,Warehouse Manager,Distribution,WH-HB,Warehouse,Part-Time,2024-01-22,87608,EMP-00001
+EMP-00957,李悦,Warehouse Manager,Distribution,WH-HB,Warehouse,Part-Time,2022-09-01,130544,EMP-00001
+EMP-00958,周宁,Warehouse Manager,Distribution,WH-HB,Warehouse,Full-Time,2020-11-05,111869,EMP-00001
+EMP-00959,刘远,Warehouse Manager,Distribution,WH-HB,Warehouse,Part-Time,2021-08-20,97080,EMP-00001
+EMP-00960,王欣,Warehouse Manager,Distribution,WH-HB,Warehouse,Full-Time,2020-04-24,114282,EMP-00001
+EMP-00961,陈妍,Warehouse Manager,Distribution,WH-HB,Warehouse,Casual,2022-06-30,116550,EMP-00001
+EMP-00962,郑博,Picker,Distribution,WH-HB,Warehouse,Casual,2018-02-25,77057,EMP-00001
+EMP-00963,吴妍,Picker,Distribution,WH-HB,Warehouse,Casual,2016-09-13,103625,EMP-00001
+EMP-00964,王明,Picker,Distribution,WH-HB,Warehouse,Casual,2022-05-26,82355,EMP-00001
+EMP-00965,王琳,Picker,Distribution,WH-HB,Warehouse,Casual,2020-08-09,93013,EMP-00001
+EMP-00966,刘晨,Packer,Distribution,WH-HB,Warehouse,Part-Time,2016-12-08,61130,EMP-00001
+EMP-00967,吴欣,Packer,Distribution,WH-HB,Warehouse,Part-Time,2016-05-05,102054,EMP-00001
+EMP-00968,郑悦,Forklift Operator,Distribution,WH-HB,Warehouse,Part-Time,2020-12-04,57102,EMP-00001
+EMP-00969,林明,Forklift Operator,Distribution,WH-HB,Warehouse,Full-Time,2019-10-31,120350,EMP-00001
+EMP-00970,吴琳,Inventory Analyst,Distribution,WH-HB,Warehouse,Casual,2024-11-11,100665,EMP-00001
+EMP-00971,孙航,Inventory Analyst,Distribution,WH-HB,Warehouse,Casual,2020-03-06,69441,EMP-00001
+EMP-00972,李宇,Fleet Manager,Fleet Management,WH-HB,Warehouse,Full-Time,2024-04-03,76049,EMP-00001
+EMP-00973,李晨,Fleet Manager,Fleet Management,WH-HB,Warehouse,Part-Time,2020-06-05,129279,EMP-00001
+EMP-00974,王晴,Fleet Manager,Fleet Management,WH-HB,Warehouse,Casual,2017-09-01,90774,EMP-00001
+EMP-00975,李宇,Driver,Fleet Management,WH-HB,Warehouse,Part-Time,2025-06-18,62037,EMP-00001
+EMP-00976,吴宇,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2017-03-10,131997,EMP-00001
+EMP-00977,周航,Mechanic,Fleet Management,WH-HB,Warehouse,Full-Time,2020-03-20,85492,EMP-00001
+EMP-00978,陈宁,Mechanic,Fleet Management,WH-HB,Warehouse,Part-Time,2025-09-08,108440,EMP-00001
+EMP-00979,刘晨,Mechanic,Fleet Management,WH-HB,Warehouse,Part-Time,2017-05-12,81047,EMP-00001
+EMP-00980,孙远,Mechanic,Fleet Management,WH-HB,Warehouse,Casual,2020-06-18,88277,EMP-00001
+EMP-00981,王宁,Route Planner,Fleet Management,WH-HB,Warehouse,Full-Time,2020-02-14,118555,EMP-00001
+EMP-00982,李妍,Route Planner,Fleet Management,WH-HB,Warehouse,Part-Time,2022-03-02,105626,EMP-00001
+EMP-00983,王琳,Route Planner,Fleet Management,WH-HB,Warehouse,Part-Time,2022-04-03,136195,EMP-00001
+EMP-00984,郑宇,Route Planner,Fleet Management,WH-HB,Warehouse,Full-Time,2022-04-11,87696,EMP-00001
+EMP-00985,孙宁,Warehouse Manager,Distribution,WH-SN,Warehouse,Part-Time,2016-09-18,96022,EMP-00001
+EMP-00986,钱明,Warehouse Manager,Distribution,WH-SN,Warehouse,Part-Time,2025-03-07,134546,EMP-00001
+EMP-00987,刘博,Picker,Distribution,WH-SN,Warehouse,Full-Time,2020-05-07,127257,EMP-00001
+EMP-00988,周琳,Picker,Distribution,WH-SN,Warehouse,Full-Time,2022-02-14,130716,EMP-00001
+EMP-00989,钱宇,Picker,Distribution,WH-SN,Warehouse,Casual,2016-01-01,117518,EMP-00001
+EMP-00990,陈悦,Picker,Distribution,WH-SN,Warehouse,Part-Time,2014-12-24,71940,EMP-00001
+EMP-00991,赵晨,Picker,Distribution,WH-SN,Warehouse,Casual,2017-09-19,129437,EMP-00001
+EMP-00992,李航,Packer,Distribution,WH-SN,Warehouse,Casual,2023-08-15,110707,EMP-00001
+EMP-00993,王悦,Packer,Distribution,WH-SN,Warehouse,Casual,2014-12-30,65752,EMP-00001
+EMP-00994,李航,Packer,Distribution,WH-SN,Warehouse,Casual,2018-05-26,118179,EMP-00001
+EMP-00995,吴宁,Packer,Distribution,WH-SN,Warehouse,Casual,2025-12-19,60051,EMP-00001
+EMP-00996,赵远,Packer,Distribution,WH-SN,Warehouse,Part-Time,2025-04-06,121480,EMP-00001
+EMP-00997,李晴,Packer,Distribution,WH-SN,Warehouse,Part-Time,2021-05-19,98058,EMP-00001
+EMP-00998,吴晴,Packer,Distribution,WH-SN,Warehouse,Full-Time,2018-05-27,107477,EMP-00001
+EMP-00999,林宇,Forklift Operator,Distribution,WH-SN,Warehouse,Part-Time,2019-12-24,87349,EMP-00001
+EMP-01000,陈远,Forklift Operator,Distribution,WH-SN,Warehouse,Full-Time,2024-03-13,82881,EMP-00001
+EMP-01001,吴晨,Forklift Operator,Distribution,WH-SN,Warehouse,Part-Time,2017-01-13,130412,EMP-00001
+EMP-01002,王宁,Forklift Operator,Distribution,WH-SN,Warehouse,Part-Time,2016-04-15,125978,EMP-00001
+EMP-01003,王远,Forklift Operator,Distribution,WH-SN,Warehouse,Part-Time,2014-09-17,67720,EMP-00001
+EMP-01004,刘航,Forklift Operator,Distribution,WH-SN,Warehouse,Casual,2025-02-16,88650,EMP-00001
+EMP-01005,赵明,Inventory Analyst,Distribution,WH-SN,Warehouse,Casual,2017-03-19,81109,EMP-00001
+EMP-01006,孙欣,Inventory Analyst,Distribution,WH-SN,Warehouse,Casual,2021-11-24,79007,EMP-00001
+EMP-01007,陈航,Inventory Analyst,Distribution,WH-SN,Warehouse,Full-Time,2024-03-12,80279,EMP-00001
+EMP-01008,孙远,Inventory Analyst,Distribution,WH-SN,Warehouse,Full-Time,2020-08-06,137391,EMP-00001
+EMP-01009,吴悦,Inventory Analyst,Distribution,WH-SN,Warehouse,Full-Time,2022-07-29,124280,EMP-00001
+EMP-01010,周悦,Inventory Analyst,Distribution,WH-SN,Warehouse,Part-Time,2015-11-26,112420,EMP-00001
+EMP-01011,李欣,Fleet Manager,Fleet Management,WH-SN,Warehouse,Casual,2018-07-15,65129,EMP-00001
+EMP-01012,李宁,Fleet Manager,Fleet Management,WH-SN,Warehouse,Full-Time,2021-06-23,117304,EMP-00001
+EMP-01013,郑晨,Fleet Manager,Fleet Management,WH-SN,Warehouse,Full-Time,2016-07-22,137441,EMP-00001
+EMP-01014,吴悦,Driver,Fleet Management,WH-SN,Warehouse,Part-Time,2015-04-29,115026,EMP-00001
+EMP-01015,周宇,Driver,Fleet Management,WH-SN,Warehouse,Part-Time,2023-07-14,131472,EMP-00001
+EMP-01016,周晨,Driver,Fleet Management,WH-SN,Warehouse,Part-Time,2021-10-22,88121,EMP-00001
+EMP-01017,郑欣,Driver,Fleet Management,WH-SN,Warehouse,Casual,2019-03-02,141387,EMP-00001
+EMP-01018,杨琳,Driver,Fleet Management,WH-SN,Warehouse,Part-Time,2017-12-05,92355,EMP-00001
+EMP-01019,赵宁,Mechanic,Fleet Management,WH-SN,Warehouse,Casual,2024-11-10,131218,EMP-00001
+EMP-01020,王博,Mechanic,Fleet Management,WH-SN,Warehouse,Casual,2019-04-30,129952,EMP-00001
+EMP-01021,吴悦,Route Planner,Fleet Management,WH-SN,Warehouse,Part-Time,2014-01-10,136835,EMP-00001
+EMP-01022,周明,Route Planner,Fleet Management,WH-SN,Warehouse,Part-Time,2018-12-01,91905,EMP-00001
+EMP-01023,林悦,Route Planner,Fleet Management,WH-SN,Warehouse,Casual,2014-01-31,106543,EMP-00001
+EMP-01024,陈宁,Route Planner,Fleet Management,WH-SN,Warehouse,Casual,2015-12-24,84089,EMP-00001
+EMP-01025,陈远,Route Planner,Fleet Management,WH-SN,Warehouse,Full-Time,2014-05-19,140759,EMP-00001
+EMP-01026,李远,Route Planner,Fleet Management,WH-SN,Warehouse,Part-Time,2015-08-06,139434,EMP-00001
+EMP-01027,李欣,Warehouse Manager,Distribution,WH-GD,Warehouse,Casual,2020-09-19,114570,EMP-00001
+EMP-01028,赵宇,Warehouse Manager,Distribution,WH-GD,Warehouse,Casual,2019-03-24,106416,EMP-00001
+EMP-01029,陈航,Picker,Distribution,WH-GD,Warehouse,Part-Time,2020-03-26,102688,EMP-00001
+EMP-01030,钱明,Picker,Distribution,WH-GD,Warehouse,Full-Time,2019-05-29,132728,EMP-00001
+EMP-01031,刘宁,Packer,Distribution,WH-GD,Warehouse,Full-Time,2023-12-15,124481,EMP-00001
+EMP-01032,刘远,Packer,Distribution,WH-GD,Warehouse,Casual,2021-02-24,114016,EMP-00001
+EMP-01033,杨晴,Packer,Distribution,WH-GD,Warehouse,Casual,2014-02-22,98607,EMP-00001
+EMP-01034,钱明,Packer,Distribution,WH-GD,Warehouse,Part-Time,2014-11-02,123391,EMP-00001
+EMP-01035,李明,Packer,Distribution,WH-GD,Warehouse,Full-Time,2019-01-02,122000,EMP-00001
+EMP-01036,李悦,Packer,Distribution,WH-GD,Warehouse,Casual,2023-05-06,107435,EMP-00001
+EMP-01037,李远,Packer,Distribution,WH-GD,Warehouse,Full-Time,2015-12-16,96404,EMP-00001
+EMP-01038,钱欣,Forklift Operator,Distribution,WH-GD,Warehouse,Casual,2020-10-29,121856,EMP-00001
+EMP-01039,赵博,Forklift Operator,Distribution,WH-GD,Warehouse,Casual,2018-01-13,122689,EMP-00001
+EMP-01040,周晨,Forklift Operator,Distribution,WH-GD,Warehouse,Casual,2025-03-05,82147,EMP-00001
+EMP-01041,孙欣,Forklift Operator,Distribution,WH-GD,Warehouse,Casual,2022-11-28,127234,EMP-00001
+EMP-01042,林晨,Forklift Operator,Distribution,WH-GD,Warehouse,Full-Time,2019-03-02,133229,EMP-00001
+EMP-01043,赵明,Forklift Operator,Distribution,WH-GD,Warehouse,Casual,2023-05-12,117037,EMP-00001
+EMP-01044,杨宇,Forklift Operator,Distribution,WH-GD,Warehouse,Part-Time,2025-06-08,90591,EMP-00001
+EMP-01045,陈晨,Inventory Analyst,Distribution,WH-GD,Warehouse,Part-Time,2019-02-13,114449,EMP-00001
+EMP-01046,王博,Inventory Analyst,Distribution,WH-GD,Warehouse,Casual,2024-10-02,59194,EMP-00001
+EMP-01047,刘宁,Inventory Analyst,Distribution,WH-GD,Warehouse,Full-Time,2017-03-06,69515,EMP-00001
+EMP-01048,王博,Inventory Analyst,Distribution,WH-GD,Warehouse,Full-Time,2018-07-19,129162,EMP-00001
+EMP-01049,杨远,Inventory Analyst,Distribution,WH-GD,Warehouse,Full-Time,2023-07-08,115590,EMP-00001
+EMP-01050,赵航,Inventory Analyst,Distribution,WH-GD,Warehouse,Casual,2018-03-25,84128,EMP-00001
+EMP-01051,吴悦,Fleet Manager,Fleet Management,WH-GD,Warehouse,Part-Time,2016-09-14,63130,EMP-00001
+EMP-01052,郑晨,Fleet Manager,Fleet Management,WH-GD,Warehouse,Part-Time,2014-09-04,103513,EMP-00001
+EMP-01053,刘妍,Driver,Fleet Management,WH-GD,Warehouse,Casual,2016-04-11,84090,EMP-00001
+EMP-01054,杨远,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-03-05,91379,EMP-00001
+EMP-01055,林悦,Mechanic,Fleet Management,WH-GD,Warehouse,Casual,2014-01-24,128617,EMP-00001
+EMP-01056,杨欣,Mechanic,Fleet Management,WH-GD,Warehouse,Casual,2020-11-12,80430,EMP-00001
+EMP-01057,杨航,Mechanic,Fleet Management,WH-GD,Warehouse,Casual,2023-01-14,105052,EMP-00001
+EMP-01058,杨悦,Mechanic,Fleet Management,WH-GD,Warehouse,Casual,2015-05-10,119254,EMP-00001
+EMP-01059,周晴,Route Planner,Fleet Management,WH-GD,Warehouse,Full-Time,2021-10-09,126669,EMP-00001
+EMP-01060,刘远,Route Planner,Fleet Management,WH-GD,Warehouse,Casual,2017-03-24,82827,EMP-00001
+EMP-01061,林宁,Route Planner,Fleet Management,WH-GD,Warehouse,Full-Time,2025-09-30,129698,EMP-00001
+EMP-01062,孙远,Route Planner,Fleet Management,WH-GD,Warehouse,Casual,2025-09-02,66517,EMP-00001
+EMP-01063,李妍,Route Planner,Fleet Management,WH-GD,Warehouse,Full-Time,2019-08-07,133353,EMP-00001
+EMP-01064,郑妍,Route Planner,Fleet Management,WH-GD,Warehouse,Full-Time,2014-07-24,122828,EMP-00001
+EMP-01065,钱明,Warehouse Manager,Distribution,WH-SD,Warehouse,Full-Time,2022-06-10,114805,EMP-00001
+EMP-01066,郑悦,Warehouse Manager,Distribution,WH-SD,Warehouse,Full-Time,2018-09-09,92802,EMP-00001
+EMP-01067,李宇,Picker,Distribution,WH-SD,Warehouse,Full-Time,2016-01-25,82674,EMP-00001
+EMP-01068,李博,Picker,Distribution,WH-SD,Warehouse,Full-Time,2023-12-21,135652,EMP-00001
+EMP-01069,王琳,Picker,Distribution,WH-SD,Warehouse,Part-Time,2020-08-29,85538,EMP-00001
+EMP-01070,林航,Picker,Distribution,WH-SD,Warehouse,Full-Time,2025-08-02,139753,EMP-00001
+EMP-01071,刘宁,Picker,Distribution,WH-SD,Warehouse,Casual,2016-08-25,138540,EMP-00001
+EMP-01072,吴晨,Packer,Distribution,WH-SD,Warehouse,Part-Time,2023-04-20,91374,EMP-00001
+EMP-01073,钱航,Packer,Distribution,WH-SD,Warehouse,Casual,2026-04-10,85186,EMP-00001
+EMP-01074,陈晨,Packer,Distribution,WH-SD,Warehouse,Part-Time,2014-08-09,97267,EMP-00001
+EMP-01075,李远,Packer,Distribution,WH-SD,Warehouse,Part-Time,2021-03-05,104098,EMP-00001
+EMP-01076,杨宁,Packer,Distribution,WH-SD,Warehouse,Casual,2018-08-18,59704,EMP-00001
+EMP-01077,周远,Packer,Distribution,WH-SD,Warehouse,Part-Time,2018-04-15,81210,EMP-00001
+EMP-01078,孙宁,Packer,Distribution,WH-SD,Warehouse,Part-Time,2017-09-02,119255,EMP-00001
+EMP-01079,吴妍,Packer,Distribution,WH-SD,Warehouse,Full-Time,2021-01-17,78488,EMP-00001
+EMP-01080,孙妍,Forklift Operator,Distribution,WH-SD,Warehouse,Casual,2017-06-08,61180,EMP-00001
+EMP-01081,郑远,Forklift Operator,Distribution,WH-SD,Warehouse,Part-Time,2022-01-07,124075,EMP-00001
+EMP-01082,孙妍,Forklift Operator,Distribution,WH-SD,Warehouse,Casual,2014-05-05,117339,EMP-00001
+EMP-01083,林悦,Forklift Operator,Distribution,WH-SD,Warehouse,Part-Time,2024-05-31,84700,EMP-00001
+EMP-01084,陈妍,Forklift Operator,Distribution,WH-SD,Warehouse,Part-Time,2019-11-28,108189,EMP-00001
+EMP-01085,孙琳,Forklift Operator,Distribution,WH-SD,Warehouse,Casual,2025-11-14,69502,EMP-00001
+EMP-01086,王悦,Inventory Analyst,Distribution,WH-SD,Warehouse,Casual,2024-05-02,56387,EMP-00001
+EMP-01087,刘妍,Inventory Analyst,Distribution,WH-SD,Warehouse,Part-Time,2017-03-11,73634,EMP-00001
+EMP-01088,陈航,Inventory Analyst,Distribution,WH-SD,Warehouse,Full-Time,2019-05-23,111917,EMP-00001
+EMP-01089,陈明,Inventory Analyst,Distribution,WH-SD,Warehouse,Full-Time,2016-11-03,77998,EMP-00001
+EMP-01090,林航,Inventory Analyst,Distribution,WH-SD,Warehouse,Full-Time,2020-04-30,66447,EMP-00001
+EMP-01091,刘博,Inventory Analyst,Distribution,WH-SD,Warehouse,Part-Time,2019-04-17,134185,EMP-00001
+EMP-01092,陈悦,Fleet Manager,Fleet Management,WH-SD,Warehouse,Casual,2016-05-25,74029,EMP-00001
+EMP-01093,周博,Fleet Manager,Fleet Management,WH-SD,Warehouse,Full-Time,2024-10-11,75484,EMP-00001
+EMP-01094,王琳,Fleet Manager,Fleet Management,WH-SD,Warehouse,Part-Time,2021-03-01,140087,EMP-00001
+EMP-01095,王远,Fleet Manager,Fleet Management,WH-SD,Warehouse,Part-Time,2022-07-31,135864,EMP-00001
+EMP-01096,赵博,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2026-03-23,100969,EMP-00001
+EMP-01097,赵远,Driver,Fleet Management,WH-SD,Warehouse,Part-Time,2025-10-10,107249,EMP-00001
+EMP-01098,钱宇,Driver,Fleet Management,WH-SD,Warehouse,Casual,2025-04-23,72414,EMP-00001
+EMP-01099,刘远,Driver,Fleet Management,WH-SD,Warehouse,Part-Time,2022-04-23,95752,EMP-00001
+EMP-01100,刘博,Driver,Fleet Management,WH-SD,Warehouse,Part-Time,2023-03-03,140107,EMP-00001
+EMP-01101,孙航,Mechanic,Fleet Management,WH-SD,Warehouse,Full-Time,2021-07-27,76158,EMP-00001
+EMP-01102,李欣,Mechanic,Fleet Management,WH-SD,Warehouse,Full-Time,2017-03-20,106810,EMP-00001
+EMP-01103,孙悦,Mechanic,Fleet Management,WH-SD,Warehouse,Full-Time,2022-11-23,131392,EMP-00001
+EMP-01104,王妍,Mechanic,Fleet Management,WH-SD,Warehouse,Part-Time,2019-04-25,138573,EMP-00001
+EMP-01105,李博,Mechanic,Fleet Management,WH-SD,Warehouse,Full-Time,2014-02-17,143651,EMP-00001
+EMP-01106,陈航,Route Planner,Fleet Management,WH-SD,Warehouse,Full-Time,2023-07-30,83323,EMP-00001
+EMP-01107,王远,Route Planner,Fleet Management,WH-SD,Warehouse,Casual,2016-06-09,117679,EMP-00001
+EMP-01108,吴妍,Route Planner,Fleet Management,WH-SD,Warehouse,Part-Time,2018-12-21,66141,EMP-00001
+EMP-01109,王晴,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,125635,EMP-00001
+EMP-01110,吴欣,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,115295,EMP-00001
+EMP-01111,吴博,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,159824,EMP-00001
+EMP-01112,杨晨,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,90292,EMP-00001
+EMP-01113,王航,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,115739,EMP-00001
+EMP-01114,刘远,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,139985,EMP-00001
+EMP-01115,杨妍,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,142176,EMP-00001
+EMP-01116,杨晴,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,92903,EMP-00001
+EMP-01117,周欣,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,146828,EMP-00001
+EMP-01118,李明,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,147409,EMP-00001
+EMP-01119,吴博,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,149825,EMP-00001
+EMP-01120,王琳,Driver,Fleet Management,WH-BJ,Warehouse,Full-Time,2020-01-01,98030,EMP-00001
+EMP-01121,周航,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,111933,EMP-00001
+EMP-01122,刘琳,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,172954,EMP-00001
+EMP-01123,郑航,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,150347,EMP-00001
+EMP-01124,王航,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,90089,EMP-00001
+EMP-01125,钱晴,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,127792,EMP-00001
+EMP-01126,王妍,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,173316,EMP-00001
+EMP-01127,林悦,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,179605,EMP-00001
+EMP-01128,孙晨,Driver,Fleet Management,WH-SN,Warehouse,Full-Time,2020-01-01,156537,EMP-00001
+EMP-01129,周航,Driver,Fleet Management,WH-BJ,Warehouse,Full-Time,2020-01-01,154995,EMP-00001
+EMP-01130,赵宁,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,139191,EMP-00001
+EMP-01131,赵宇,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,178198,EMP-00001
+EMP-01132,周明,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,137481,EMP-00001
+EMP-01133,吴欣,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,97471,EMP-00001
+EMP-01134,杨晨,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,114184,EMP-00001
+EMP-01135,林妍,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,161127,EMP-00001
+EMP-01136,钱悦,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,135241,EMP-00001
+EMP-01137,陈晨,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,100477,EMP-00001
+EMP-01138,郑航,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,150065,EMP-00001
+EMP-01139,孙琳,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,93495,EMP-00001
+EMP-01140,赵晨,Driver,Fleet Management,WH-SN,Warehouse,Full-Time,2020-01-01,93008,EMP-00001
+EMP-01141,林妍,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,166807,EMP-00001
+EMP-01142,刘博,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,113570,EMP-00001
+EMP-01143,陈晴,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,129529,EMP-00001
+EMP-01144,周妍,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,118459,EMP-00001
+EMP-01145,周宇,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,107951,EMP-00001
+EMP-01146,赵博,Driver,Fleet Management,WH-BJ,Warehouse,Full-Time,2020-01-01,130673,EMP-00001
+EMP-01147,钱欣,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,165084,EMP-00001
+EMP-01148,杨宁,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,166966,EMP-00001
+EMP-01149,李欣,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,136276,EMP-00001
+EMP-01150,孙博,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,133721,EMP-00001
+EMP-01151,王博,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,151746,EMP-00001
+EMP-01152,陈晴,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,106808,EMP-00001
+EMP-01153,陈宇,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,160809,EMP-00001
+EMP-01154,刘远,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,145825,EMP-00001
+EMP-01155,周晨,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,109745,EMP-00001
+EMP-01156,李宁,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,99228,EMP-00001
+EMP-01157,郑晴,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,155732,EMP-00001
+EMP-01158,周航,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,157489,EMP-00001
+EMP-01159,林远,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,117410,EMP-00001
+EMP-01160,赵悦,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,115940,EMP-00001
+EMP-01161,林欣,Driver,Fleet Management,WH-HB,Warehouse,Full-Time,2020-01-01,167411,EMP-00001
+EMP-01162,钱晨,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,121212,EMP-00001
+EMP-01163,王远,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,124810,EMP-00001
+EMP-01164,吴琳,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,122264,EMP-00001
+EMP-01165,李博,Driver,Fleet Management,WH-SN,Warehouse,Full-Time,2020-01-01,165712,EMP-00001
+EMP-01166,郑航,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,94848,EMP-00001
+EMP-01167,孙博,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,95956,EMP-00001
+EMP-01168,王宇,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,147400,EMP-00001
+EMP-01169,杨宇,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,91873,EMP-00001
+EMP-01170,陈晴,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,93061,EMP-00001
+EMP-01171,李欣,Driver,Fleet Management,WH-BJ,Warehouse,Full-Time,2020-01-01,165090,EMP-00001
+EMP-01172,杨欣,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,173520,EMP-00001
+EMP-01173,杨琳,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,160702,EMP-00001
+EMP-01174,孙航,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,155374,EMP-00001
+EMP-01175,陈琳,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,145885,EMP-00001
+EMP-01176,陈宇,Driver,Fleet Management,WH-SH,Warehouse,Full-Time,2020-01-01,116982,EMP-00001
+EMP-01177,杨悦,Driver,Fleet Management,WH-BJ,Warehouse,Full-Time,2020-01-01,142385,EMP-00001
+EMP-01178,杨博,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,168868,EMP-00001
+EMP-01179,赵琳,Driver,Fleet Management,WH-SN,Warehouse,Full-Time,2020-01-01,165763,EMP-00001
+EMP-01180,刘宁,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,153902,EMP-00001
+EMP-01181,孙明,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,171272,EMP-00001
+EMP-01182,林琳,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,146484,EMP-00001
+EMP-01183,刘悦,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,93601,EMP-00001
+EMP-01184,孙悦,Driver,Fleet Management,WH-ZJ,Warehouse,Full-Time,2020-01-01,92491,EMP-00001
+EMP-01185,李明,Driver,Fleet Management,WH-SC,Warehouse,Full-Time,2020-01-01,137877,EMP-00001
+EMP-01186,孙悦,Driver,Fleet Management,WH-SN,Warehouse,Full-Time,2020-01-01,174368,EMP-00001
+EMP-01187,钱宁,Driver,Fleet Management,WH-GD,Warehouse,Full-Time,2020-01-01,136856,EMP-00001
+EMP-01188,钱博,Driver,Fleet Management,WH-SD,Warehouse,Full-Time,2020-01-01,134370,EMP-00001

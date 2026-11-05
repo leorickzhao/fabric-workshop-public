@@ -1,0 +1,41 @@
+﻿campaign_id,name,channel,start_date,end_date,budget_cny,target_segment,status
+CMP-001,夏日清凉特惠,In-Store,2025-11-09,2026-01-08,975904,Students,Paused
+CMP-002,健康生活优选,Radio,2025-11-17,2025-12-05,288646,Foodies,Paused
+CMP-003,鲜食周优选,Loyalty,2025-11-03,2025-12-31,790284,Budget,Planned
+CMP-004,澄川会员日组合,App Push,2026-02-19,2026-03-27,822794,Students,Planned
+CMP-005,夏日清凉组合,App Push,2025-06-20,2025-07-03,1249197,Students,Paused
+CMP-006,夏日清凉组合,Social,2026-02-11,2026-02-19,578876,Singles,Planned
+CMP-007,家庭囤货回馈,Social,2026-04-10,2026-05-14,316778,Seniors,Active
+CMP-008,夏日清凉组合,Email,2025-07-28,2025-08-21,1223228,Singles,Paused
+CMP-009,健康生活特惠,In-Store,2025-07-08,2025-08-05,738009,Foodies,Planned
+CMP-010,夏日清凉回馈,Loyalty,2025-12-22,2026-01-06,891929,Families,Completed
+CMP-011,家庭囤货特惠,Loyalty,2025-08-11,2025-10-04,529297,Singles,Planned
+CMP-012,家庭囤货特惠,In-Store,2025-08-03,2025-08-15,603732,Budget,Paused
+CMP-013,夏日清凉特惠,Email,2025-07-13,2025-07-28,951562,Singles,Paused
+CMP-014,健康生活组合,Social,2025-07-19,2025-08-10,734244,Seniors,Completed
+CMP-015,鲜食周组合,Email,2025-06-20,2025-07-08,1269494,Seniors,Paused
+CMP-016,鲜食周回馈,App Push,2025-08-06,2025-09-14,414470,Budget,Active
+CMP-017,夏日清凉回馈,TV,2026-03-29,2026-05-17,799646,Seniors,Paused
+CMP-018,澄川会员日优选,Radio,2025-06-19,2025-06-26,531547,Students,Planned
+CMP-019,家庭囤货优选,TV,2025-11-16,2025-11-29,1433251,Health-Conscious,Planned
+CMP-020,鲜食周优选,App Push,2026-03-01,2026-03-08,312914,Singles,Completed
+CMP-021,澄川会员日优选,TV,2026-04-12,2026-06-08,1077525,Foodies,Paused
+CMP-022,健康生活特惠,App Push,2025-09-07,2025-10-29,689429,Families,Paused
+CMP-023,夏日清凉组合,App Push,2026-03-23,2026-04-06,818052,Families,Completed
+CMP-024,澄川会员日组合,Loyalty,2026-02-13,2026-04-07,898213,Seniors,Planned
+CMP-025,澄川会员日回馈,Radio,2025-09-19,2025-10-08,1368720,Health-Conscious,Active
+CMP-026,健康生活回馈,Email,2026-03-05,2026-03-20,459380,Health-Conscious,Planned
+CMP-027,澄川会员日特惠,App Push,2025-11-18,2025-12-03,1444435,Singles,Paused
+CMP-028,澄川会员日特惠,In-Store,2026-03-25,2026-05-03,1201364,Budget,Planned
+CMP-029,鲜食周组合,App Push,2026-04-16,2026-04-28,186863,Families,Active
+CMP-030,澄川会员日优选,Email,2026-04-03,2026-05-21,1292389,Budget,Active
+CMP-031,健康生活优选,In-Store,2025-07-26,2025-08-30,1303883,Health-Conscious,Planned
+CMP-032,夏日清凉组合,Social,2026-01-17,2026-01-26,755658,Students,Completed
+CMP-033,夏日清凉组合,Email,2026-02-27,2026-03-06,570694,Singles,Planned
+CMP-034,家庭囤货组合,Radio,2025-09-27,2025-10-04,161785,Families,Planned
+CMP-035,澄川会员日特惠,In-Store,2026-04-15,2026-05-18,999331,Budget,Completed
+CMP-036,夏日清凉回馈,Loyalty,2025-08-21,2025-09-20,172703,Health-Conscious,Planned
+CMP-037,澄川会员日回馈,Loyalty,2026-04-10,2026-04-18,504688,Students,Completed
+CMP-038,澄川会员日回馈,Email,2025-10-10,2025-10-27,1100383,Foodies,Planned
+CMP-039,家庭囤货特惠,Email,2026-04-14,2026-05-17,338566,Seniors,Planned
+CMP-040,夏日清凉组合,TV,2025-07-21,2025-09-04,1050049,Foodies,Paused

@@ -1,0 +1,19 @@
+﻿supplier_id,name,country,contact_email,lead_time_days,quality_score,tier
+SUP-001,澄川优选乳业,CN,supplier1@example.com,17,0.921,Tier 2
+SUP-002,晨禾牧场,CN,supplier2@example.com,12,0.952,Tier 3
+SUP-003,蓝湾水产,CN,supplier3@example.com,5,0.883,Tier 1
+SUP-004,丰原果蔬,CN,supplier4@example.com,9,0.878,Tier 3
+SUP-005,山泉饮品,CN,supplier5@example.com,5,0.956,Tier 3
+SUP-006,麦穗烘焙,CN,supplier6@example.com,3,0.875,Tier 3
+SUP-007,南岭鲜果,CN,supplier7@example.com,16,0.915,Tier 3
+SUP-008,青禾粮油,CN,supplier8@example.com,19,0.913,Tier 3
+SUP-009,海桥进口食品,NZ,supplier9@example.com,21,0.939,Tier 3
+SUP-010,星港食品,SG,supplier10@example.com,11,0.971,Tier 3
+SUP-011,云麦食品,IT,supplier11@example.com,11,0.871,Tier 1
+SUP-012,远岸鲜食,US,supplier12@example.com,16,0.912,Tier 2
+SUP-013,云岭肉品,CN,supplier13@example.com,9,0.933,Tier 2
+SUP-014,花谷蜂业,CN,supplier14@example.com,17,0.86,Tier 2
+SUP-015,澜海渔场,CN,supplier15@example.com,15,0.855,Tier 2
+SUP-016,金穗日用,CN,supplier16@example.com,10,0.861,Tier 1
+SUP-017,清源家清,CN,supplier17@example.com,20,0.933,Tier 2
+SUP-018,禾野农场,CN,supplier18@example.com,15,0.931,Tier 3

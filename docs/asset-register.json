@@ -1,0 +1,106 @@
+[
+  {
+    "path": "images/instructions/copilotstudio3.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/copilotstudio3.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/instructions/copilotstudio4.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/copilotstudio4.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/instructions/copilotstudio5.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/copilotstudio5.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/instructions/copilotstudio6.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/copilotstudio6.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/instructions/dataagent2.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/dataagent2.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/instructions/eventstream-canvas.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/eventstream-canvas.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/instructions/workshop-cover.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/instructions/workshop-cover.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "images/readme/ontology.png",
+    "source": "https://github.com/cro27/fabric-iq-ontology-workshop/blob/1766aec516ee709d7ef347c56dd0d3b1d7deda08/images/readme/ontology.png",
+    "rights": "Upstream MIT repository; depicted UI/third-party rights unverified",
+    "adaptation": "none",
+    "attribution": "cro27, 2026; source commit recorded",
+    "disposition": "exclude"
+  },
+  {
+    "path": "docs/diagrams/cc-retail-business.drawio.png",
+    "source": "Original CC Retail workshop composition, based on docs/scenario.md and docs/architecture.md",
+    "rights": "Original text nodes and connectors; no third-party icons, screenshots or copied internal artwork",
+    "adaptation": "Original diagram generated for this workshop",
+    "attribution": "CC Retail workshop localization; upstream data/code attribution remains in LICENSE and upstream-provenance.md",
+    "disposition": "allow",
+    "allowed_use": "Workshop documentation, presentation and partner redistribution with repository license/provenance",
+    "checked_on": "2026-11-02",
+    "presentation_copies": [
+      {
+        "artifact": "fabric-iq-ontology-china-workshop.pptx",
+        "slide": 12,
+        "image": "cc-retail-business.drawio.png",
+        "sidecar": "cc-retail-business.drawio.yaml",
+        "sha256": "8fa1dcfe1ca8652f470550274f0495ccf8bbacfb0b3540dd00b5065dc73183ef",
+        "role": "Byte-identical embedded copy, not a second editable authority"
+      }
+    ]
+  },
+  {
+    "path": "docs/diagrams/cc-retail-architecture.drawio.png",
+    "source": "Original composition, based on docs/architecture.md and infra/main.bicep",
+    "rights": "Original text nodes and connectors; service names are descriptive text, not official logo assets",
+    "adaptation": "Original diagram generated for this workshop; unverified private connectivity explicitly marked",
+    "attribution": "CC Retail workshop localization; product facts refer to public Microsoft Learn documentation",
+    "disposition": "allow",
+    "allowed_use": "Workshop documentation, presentation and partner redistribution with repository license/provenance",
+    "checked_on": "2026-11-02",
+    "presentation_copies": [
+      {
+        "artifact": "fabric-iq-ontology-china-workshop.pptx",
+        "slide": 13,
+        "image": "cc-retail-architecture.drawio.png",
+        "sidecar": "cc-retail-architecture.drawio.yaml",
+        "sha256": "767cdb0753bfd816adb6d09eb06c41af0479ef3f95b00b9f01447263a048ab2d",
+        "role": "Byte-identical embedded copy, not a second editable authority"
+      }
+    ]
+  }
+]

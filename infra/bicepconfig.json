@@ -1,0 +1,16 @@
+{
+  "analyzers": {
+    "core": {
+      "enabled": true,
+      "verbose": false,
+      "rules": {
+        "no-unused-params": {"level": "error"},
+        "no-unused-vars": {"level": "error"},
+        "secure-secrets-in-params": {"level": "error"},
+        "outputs-should-not-contain-secrets": {"level": "error"},
+        "use-resource-id-functions": {"level": "error"},
+        "use-parent-property": {"level": "warning"}
+      }
+    }
+  }
+}
