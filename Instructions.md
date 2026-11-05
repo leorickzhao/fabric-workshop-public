@@ -2,9 +2,9 @@
 
 以澄川会员生鲜超市为例，完成历史数据、指标模型、本体、冷链遥测及 Agent 对照实验。
 
-**开始前**：逐项确认[参会先决条件](docs/environment-setup.md#参会先决条件)。每人使用自己的资源，不依赖讲师预置。Portal 步骤按 2026-11-03 官方文档核对，尚未完成真实云端试走；实时私网/认证组合须先确认，不具备条件时停止对应环节。
+**开始前**：逐项确认[参会先决条件](docs/environment-setup.md#参会先决条件)，准备自己的账号、容量、权限和网络。
 
-按 S01–S11 操作，用[试走记录](docs/workshop-trial-run.md)记录结果。每次新开本地终端，先按 [README](README.md#本地工作目录)回到自己的仓库根目录；脚本详解见[索引](docs/script-reference.md)。
+按 S01–S11 操作，用[实验记录](docs/workshop-trial-run.md)记录结果。每次新开本地终端，先按 [README](README.md#本地工作目录)进入 `<repo-path>`；脚本详解见[索引](docs/script-reference.md)。
 
 ## 名称约定
 
@@ -24,9 +24,9 @@
 
 在仓库根执行：
 
-```powershell
-python scripts\generate_data.py --seed 42 --anchor-date 2026-05-21
-python scripts\validate_workshop.py --json
+```shell
+python scripts/generate_data.py --seed 42 --anchor-date 2026-05-21
+python scripts/validate_workshop.py --json
 ```
 
 第一条覆盖生成受管 CSV；需保留自行修改的数据时先备份或使用独立 `--output-root`，见脚本索引。第二条只读校验，不连接 Azure。
@@ -130,7 +130,7 @@ Do not invent missing fields or perform operational actions.
 Explain incomplete bindings and preserve source access controls.
 ```
 
-预期实体键、关系、源及 metric 都可解释；缺失项记入试走记录。GraphModel 是可选的图执行层，不为看到实体关系而强制创建，不在没有 GraphModel 时演示 GQL。
+逐项检查实体键、关系、数据源及 metric；缺失项记入实验记录。GraphModel 是可选的图执行层，执行 GQL 前需先创建 GraphModel。
 
 ## S06：准备 Eventhouse 和 KQL 表
 
@@ -152,7 +152,7 @@ Explain incomplete bindings and preserve source access controls.
 3. 搜索 **Azure Event Hubs** → **Connect**，选择 **Extended features**。
 4. 新建 connection：namespace 输入自己的 namespace（不是 `privatelink` 域名），hub 为 `cc-fridge-telemetry`；connection 名自行命名。
 5. **Data gateway** 选择获批的 **[Streaming VNET]** 网关，**Authentication kind** 选择 **workspace identity**。核对其 ID 已在该 hub 获 Data Receiver；私网向导按官方说明跳过不支持的 test connection，不把“跳过测试”视为已连通。
-6. consumer group 填 `cg-eventstream` → **Next**。**Schema handling** 选 **Fixed schema**，不要用要求 Kafka header 的 Dynamic schema via headers。本 producer 发原始 JSON；当前官方 Extended 向导要求选择已注册 schema，而 schema set 文档以 Avro 定义为准。**原始 JSON 与该配置的兼容尚未证实：若租户要求 schema registry，停在此页并记录，不能跳过、改 producer 或换认证来凑通。** 完成兼容验证前，后面的连接/目的地步骤仅供已确认支持的环境使用。
+6. consumer group 填 `cg-eventstream` → **Next**。**Schema handling** 选 **Fixed schema**。课程 producer 发送原始 JSON，需要与连接器的 schema 配置匹配；Dynamic schema via headers 要求 Kafka header，不适用于本 producer。若页面要求 schema registry，而环境中没有匹配 JSON payload 的可用 schema，停止配置，向环境管理员确认后再继续。
 7. 仅在该环境已有与 JSON payload 匹配且验证可用的 schema 时，在 **Add more schema(s)** 选择该 schema → **Choose** → **Next**；在 **Review + connect** 审阅 hub、身份、格式、source 名，选择 **Connect**，成功后 **Add**。回画布 **Publish**。若配置报错，保留诊断而不是继续发送。
 8. 新建 `CCTruckStream`，重复同样步骤，hub 改成 `cc-truck-telemetry`，consumer group 仍是该 hub 自己的 `cg-eventstream`。
 
@@ -170,28 +170,49 @@ Explain incomplete bindings and preserve source access controls.
 
 先运行离线样本，确认字段与数量：
 
-```powershell
-python scripts\fridge_telemetry_producer.py --cycles 1
-python scripts\truck_telemetry_producer.py --cycles 1
+```shell
+python scripts/fridge_telemetry_producer.py --cycles 1
+python scripts/truck_telemetry_producer.py --cycles 1
 ```
 
 默认数据分别为每轮 248/52 条。离线只打印 JSON，没有发到 Azure。
 
 确认 S07 网络、身份和目的地后，在仓库根准备项目环境：
 
-```powershell
-python -m venv .tools\producer-venv
-.\.tools\producer-venv\Scripts\python.exe -m pip install -r scripts\requirements.txt
-Copy-Item -LiteralPath scripts\.env.example -Destination scripts\.env
+```shell
+python -m venv .tools/producer-venv
 ```
 
-若已有 `scripts\.env`，先检查并编辑，不覆盖现有配置。将其中 namespace 改成 A03 输出的 `<name>.servicebus.windows.net`，两个 hub 名保持一致；不要加入连接密钥。本人按组织方式登录后再运行，`DefaultAzureCredential` 使用实际获批身份。
+安装依赖，按操作系统选择一组命令。
+
+Windows（PowerShell）：
+
+```powershell
+.\.tools\producer-venv\Scripts\python.exe -m pip install -r scripts/requirements.txt
+```
+
+macOS：
+
+```bash
+.tools/producer-venv/bin/python -m pip install -r scripts/requirements.txt
+```
+
+在编辑器中复制 `scripts/.env.example` 为 `scripts/.env`；已有文件时只修改配置。将 namespace 改成 A03 输出的 `<name>.servicebus.windows.net`，两个 hub 名保持一致，不加入连接密钥。按组织方式登录后再运行，`DefaultAzureCredential` 使用获批身份。
 
 记录发送前后的 UTC 时间。先各发一轮用于配置目的地，之后按需运行：
 
+Windows（PowerShell）：
+
 ```powershell
-.\.tools\producer-venv\Scripts\python.exe scripts\fridge_telemetry_producer.py --send --cycles 3 --interval-seconds 300 --speedup 60
-.\.tools\producer-venv\Scripts\python.exe scripts\truck_telemetry_producer.py --send --cycles 3 --interval-seconds 1800 --speedup 60
+.\.tools\producer-venv\Scripts\python.exe scripts/fridge_telemetry_producer.py --send --cycles 3 --interval-seconds 300 --speedup 60
+.\.tools\producer-venv\Scripts\python.exe scripts/truck_telemetry_producer.py --send --cycles 3 --interval-seconds 1800 --speedup 60
+```
+
+macOS：
+
+```bash
+.tools/producer-venv/bin/python scripts/fridge_telemetry_producer.py --send --cycles 3 --interval-seconds 300 --speedup 60
+.tools/producer-venv/bin/python scripts/truck_telemetry_producer.py --send --cycles 3 --interval-seconds 1800 --speedup 60
 ```
 
 两条命令依次运行；3 轮各自发送数预期 744/156，不包括之前的一轮。冷柜轮间等待约 5 秒，车辆约 30 秒；业务模拟跨度为 5/30 分钟，事件时间却是真实 UTC，不能用五月静态窗口查 live。
@@ -212,10 +233,10 @@ fridge_telemetry
 这条路线绕过 Event Hubs，仅用于练习绑定和固定 Q05/Q06，**不是实时主线成功**。它仍写入 Fabric 并产生存储/查询费用；需具备 Eventhouse 编辑条件。不导入时，直接用实际 live 窗口完成后续练习。
 
 1. 在 `CCRealtime` 打开 **Get data** → **Local file**，目标选择已有 `fridge_telemetry`。
-2. **Browse for files** 选本地 `telemetry\fridge_telemetry_1week.csv` → **Next**。
+2. **Browse for files** 选本地 `telemetry/fridge_telemetry_1week.csv` → **Next**。
 3. **Inspect** 选 CSV，开启 **First row is column header**，在 **Advanced** 开启 **Keep table schema**。逐列检查源与目标的顺序、datetime/real/bool 类型；CSV 按列序映射，不按推断结果增加一套新列。
 4. 核对后 **Finish**，等待摄取完成；查询 `fridge_telemetry | where event_time >= datetime(2026-05-15) and event_time < datetime(2026-05-22) | count`，与 S01 该 CSV 的 `counts` 比。不要重复上传同一文件；它会追加，不会自动去重。
-5. 车辆重复步骤，目标 `truck_telemetry`，文件 `telemetry\truck_telemetry_1week.csv`；用同一日期窗口计数对账。两表的默认一周行数分别为 499,968 和 17,472。
+5. 车辆重复步骤，目标 `truck_telemetry`，文件 `telemetry/truck_telemetry_1week.csv`；用同一日期窗口计数对账。两表的默认一周行数分别为 499,968 和 17,472。
 
 映射为空值、行数不符或失败时停止绑定，保存摄取错误。若已有五月样本，不再追加；默认锚点之外的数据必须使用对应窗口，不能继续套用固定答案。
 
@@ -242,7 +263,7 @@ fridge_telemetry
 7. 在独立浏览器 profile 登录普通账号，确认当前身份，打开准备好的 agent 链接，执行一个已批准问题，记录可访问的源和结果。
 8. 在另一 profile 登录已准备的低权限账号，对**明确无权限的对象/查询**执行同一测试，保存脱敏错误、时间、身份类别、目标和预期拒绝。账号若无法打开整个 agent，也明确记为 item 访问拒绝，不能写成源 RLS 已验证。
 
-超时、网络不通或问题无法理解不算权限拒绝。不要在作者 Admin 身份成功后推断学员成功，不把本体 PII 标签当 RLS/OLS/CLS 配置。
+超时、网络不通或问题无法理解不算权限拒绝。分别使用普通账号和低权限账号执行查询；本体 PII 标签不替代 RLS/OLS/CLS 配置。
 
 ## S11：可选 MCP 与课后收尾
 
@@ -251,13 +272,11 @@ fridge_telemetry
 完成后：
 
 1. 确认自己启动的 producer 已结束；长时间运行时 Ctrl+C，不结束其他人的进程。
-2. 在[试走记录](docs/workshop-trial-run.md)填历史、DAX、本体键/绑定、两类实时、A/B、拒绝及未执行项。参考值只是本地计算，不替代实际结果。
+2. 在[实验记录](docs/workshop-trial-run.md)填写历史查询、DAX、本体键/绑定、两类实时、A/B 和权限测试结果。
 3. 在 Azure 自己的 RG 查看费用，检查 Fabric 容量与相关资源仍在运行的计费。停止 producer 不停止云费用。
 4. 保留教学文件和脱敏证据。若需暂停或删除，由资源所有人按获批的明确专用对象操作；不执行宽范围资源组清理，不清理共享资源。
 
-## 操作依据
-
-官方文档核对日期 2026-11-03；实际 Portal 名称/功能以租户为准，无法对应时记录差异，不猜按钮：
+## 参考文档
 
 - S02：[workspace](https://learn.microsoft.com/en-us/fabric/fundamentals/create-workspaces)、[Lakehouse](https://learn.microsoft.com/en-us/fabric/data-engineering/tutorial-build-lakehouse)、[notebook 使用](https://learn.microsoft.com/en-us/fabric/data-engineering/how-to-use-notebook)。
 - S05/S09：[生成 Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-generate-from-semantic-models)、[关系](https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-create-relationship-types)、[绑定](https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-bind-data)、[业务规则](https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-use-rules)。

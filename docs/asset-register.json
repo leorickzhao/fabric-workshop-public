@@ -68,39 +68,19 @@
     "source": "Original CC Retail workshop composition, based on docs/scenario.md and docs/architecture.md",
     "rights": "Original text nodes and connectors; no third-party icons, screenshots or copied internal artwork",
     "adaptation": "Original diagram generated for this workshop",
-    "attribution": "CC Retail workshop localization; upstream data/code attribution remains in LICENSE and upstream-provenance.md",
+    "attribution": "CC Retail workshop; data/code attribution remains in LICENSE and upstream-provenance.md",
     "disposition": "allow",
     "allowed_use": "Workshop documentation, presentation and partner redistribution with repository license/provenance",
-    "checked_on": "2026-11-02",
-    "presentation_copies": [
-      {
-        "artifact": "fabric-iq-ontology-china-workshop.pptx",
-        "slide": 12,
-        "image": "cc-retail-business.drawio.png",
-        "sidecar": "cc-retail-business.drawio.yaml",
-        "sha256": "8fa1dcfe1ca8652f470550274f0495ccf8bbacfb0b3540dd00b5065dc73183ef",
-        "role": "Byte-identical embedded copy, not a second editable authority"
-      }
-    ]
+    "sha256": "19b8b709211432a619ea32e545c19c1f353411719a731fde7a6b5a4b9daaf548"
   },
   {
     "path": "docs/diagrams/cc-retail-architecture.drawio.png",
     "source": "Original composition, based on docs/architecture.md and infra/main.bicep",
     "rights": "Original text nodes and connectors; service names are descriptive text, not official logo assets",
-    "adaptation": "Original diagram generated for this workshop; unverified private connectivity explicitly marked",
-    "attribution": "CC Retail workshop localization; product facts refer to public Microsoft Learn documentation",
+    "adaptation": "Original diagram generated for this workshop",
+    "attribution": "CC Retail workshop; product facts refer to public Microsoft Learn documentation",
     "disposition": "allow",
     "allowed_use": "Workshop documentation, presentation and partner redistribution with repository license/provenance",
-    "checked_on": "2026-11-02",
-    "presentation_copies": [
-      {
-        "artifact": "fabric-iq-ontology-china-workshop.pptx",
-        "slide": 13,
-        "image": "cc-retail-architecture.drawio.png",
-        "sidecar": "cc-retail-architecture.drawio.yaml",
-        "sha256": "767cdb0753bfd816adb6d09eb06c41af0479ef3f95b00b9f01447263a048ab2d",
-        "role": "Byte-identical embedded copy, not a second editable authority"
-      }
-    ]
+    "sha256": "bda4b2bb39e8a16ed2048ac66062cec58ffd81ea43a17a43dd517a26ec2589b0"
   }
 ]

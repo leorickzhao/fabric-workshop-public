@@ -1,6 +1,6 @@
 # 环境准备与 Azure 资源
 
-每位学生使用自己的资源。先核对以下条件；不满足时自行准备后再开始。本文不包含账号注册、容量采购、权限申请或租户开关启用教程。
+每位学员使用自己的账号、订阅和容量，课前逐项准备以下条件。
 
 ## 参会先决条件
 
@@ -29,11 +29,11 @@
 
 ### 本地与数据
 
-- Windows PowerShell、Python 3.11+，可读写课程目录；先运行 `python --version` 确认。
-- Azure CLI 2.53+、Bicep CLI 0.22+ 可用（用于 `.bicepparam`）；用 `az version`、`bicep --version` 核对。`validate_infra.ps1` 也能读取仓库 `.tools\azure-cli\bin\bicep.exe`。
-- 能从[README](../README.md#本地工作目录)设置自己的 `$WorkshopRoot`；以下命令都从仓库根执行。
+- Windows 或 macOS、Python 3.11+，可读写课程目录；用 `python --version` 确认，macOS 也可使用 `python3`。
+- Azure 部分需要 PowerShell 7（`pwsh`）、Azure CLI 2.53+、Bicep CLI 0.22+；用 `pwsh --version`、`az version`、`bicep --version` 核对。
+- 按 [README](../README.md#本地工作目录)进入 `<repo-path>`；以下命令都从仓库根执行。
 - 已取得 `data`、`telemetry`、`scripts`、`notebooks`、`infra`、`ontology`、`docs` 文件；只使用课程合成数据。
-- 可创建项目虚拟环境并安装 `scripts\requirements.txt`；只检查本地数据时不需要 Azure SDK。
+- 可创建项目虚拟环境并安装 `scripts/requirements.txt`；只检查本地数据时不需要 Azure SDK。
 - 可选外部 MCP：已有获批的 Foundry endpoint/model、Ontology MCP URL、用户委托权限及独立 Python 依赖环境；未准备则跳过，不影响主线。
 
 ## 实验中创建什么
@@ -57,21 +57,19 @@ Bicep 不创建 Fabric 容量、workspace、RBAC、VPN、执行机、Foundry 或
 
 ## 连接门槛先于部署
 
-**当前 Entra + 私网端到端组合仍待用户环境验证。先确认可用方案，再创建收费资源。**
+部署前，向环境管理员确认 Event Hubs 到 Fabric 的私网路径、Entra 身份和数据格式配置。
 
-2026-11-03 核对的官方文档提供两类能力：
+- [Event Hubs connector](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/add-source-azure-event-hubs)：使用 Extended features、workspace identity 和获批的 streaming VNet data gateway。
+- 组织采用 [Eventstream managed private endpoint](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/set-up-private-endpoint) 时，需确认所选区域与认证方式受支持，由 Workspace Admin 创建请求并在 Azure 端批准。
+- 课程 producer 发送原始 JSON，必须匹配连接器要求的 schema。[Schema set](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/schema-sets/create-manage-event-schemas) 使用 Avro 定义；没有匹配配置时，停止 S07 并联系环境管理员。
 
-- [Event Hubs connector](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/add-source-azure-event-hubs)：Extended features 支持 workspace identity；私网时文档给出 streaming VNet data gateway 选项。
-- [Eventstream managed private endpoint](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/set-up-private-endpoint)：支持特定区域、需 Workspace Admin，Azure 端须批准请求；该文档没有明确证明它与上述 workspace identity 的组合在所有环境成立。
-- Extended 的 Schema handling 要求关联 schema；[schema set 文档](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/schema-sets/create-manage-event-schemas)描述 Avro 定义。课程 producer 发送原始 JSON，不保证该组合兼容；先验证，要求未满足时停在 S07，不通过切换 SAS 或修改 payload 绕过。
-
-它们不能简单拼成已验证教程。现有模板只创建 Azure VNet 内 PE，既不创建 Fabric managed PE，也不创建 gateway。如果你没有已确认支持的连接路径，**停在这里，记录为“实时连接条件未满足”**；可以继续历史、本体实验，但不能宣称完成整场实时主线。不要切成 Shared Access Key，模板禁用本地认证；不要开放公网或自动购买网关。
+模板只创建 Azure VNet 内的 private endpoint，不创建 Fabric managed private endpoint 或 gateway。连接条件未满足时，先完成历史数据与本体实验，暂不部署实时资源。模板禁用 Shared Access Key 和公网访问，排错时保持这些设置。
 
 若已有获批 streaming VNet gateway 及其接入网络，使用[学员指南 S07](../Instructions.md#s07连接-event-hubs-与-eventstream)的 Extended/workspace identity 路线。若组织选用 managed PE，先按官方支持矩阵确认所用认证组合；仅创建 PE 后不能认定成功。
 
 ## A01：确认自己的 Azure 目标
 
-本节是将来由学生执行的创建指引，不是要求现在执行。先在终端运行 `az account show --query "{subscription:id,tenant:tenantId}" -o table`；未登录时由本人按组织方式登录，不粘贴凭据到教材。
+Windows 和 macOS 均使用 PowerShell 7 执行本节命令。在终端运行 `pwsh`，进入 `<repo-path>` 后，运行 `az account show --query "{subscription:id,tenant:tenantId}" -o table`。未登录时先按组织方式登录 Azure CLI。
 
 确认目标、费用与专用资源后，在同一 PowerShell 终端设置：
 
@@ -88,14 +86,14 @@ az account show --query "{subscription:id,tenant:tenantId}" -o table
 
 ## A02：准备参数与离线编译
 
-1. 在编辑器中复制 `infra\main.example.bicepparam` 为 `infra\workshop.local.bicepparam`。该后缀已忽略，不提交真实配置。
+1. 在编辑器中复制 `infra/main.example.bicepparam` 为 `infra/workshop.local.bicepparam`。该后缀已忽略，不提交真实配置。
 2. 保留 `using './main.bicep'`，将 `location` 改为 `$Location` 的实际值；填入自己的 `namespaceName`，用匿名 `workloadName`。不要将 PowerShell 变量直接写进 bicepparam。
 3. 核对 `throughputUnits`、`partitionCount`、`retentionHours` 和 VNet/subnet 地址，确认不会与已有网络重叠。模板默认值是教学示例，不是容量估算。
 4. 在仓库根执行：
 
 ```powershell
-.\scripts\validate_infra.ps1
-bicep build-params infra\workshop.local.bicepparam --outfile .tools\infra-build\workshop.parameters.json
+pwsh -File scripts/validate_infra.ps1
+bicep build-params infra/workshop.local.bicepparam --outfile .tools/infra-build/workshop.parameters.json
 ```
 
 预期两次编译无错误。首个脚本只编译模板和匿名参数，不验证实际目标参数，更不部署；第二条补编译你的参数。未找到 Bicep 时停止并自行准备工具，不临时修改全局 Python 依赖。
@@ -106,7 +104,7 @@ bicep build-params infra\workshop.local.bicepparam --outfile .tools\infra-build\
 
 ```powershell
 az group create --subscription $SubscriptionId --name $ResourceGroup --location $Location
-az deployment group what-if --subscription $SubscriptionId --resource-group $ResourceGroup --template-file infra\main.bicep --parameters infra\workshop.local.bicepparam --mode Incremental
+az deployment group what-if --subscription $SubscriptionId --resource-group $ResourceGroup --template-file infra/main.bicep --parameters infra/workshop.local.bicepparam --mode Incremental
 ```
 
 审阅全部 create/modify/delete。预期只创建上表的教学对象；出现共享对象修改、意外删除、Policy/配额/名称错误时停止。`what-if` 不证明网络连通或权限正确。
@@ -114,7 +112,7 @@ az deployment group what-if --subscription $SubscriptionId --resource-group $Res
 只有确认预览、费用与目标后，才执行：
 
 ```powershell
-az deployment group create --subscription $SubscriptionId --resource-group $ResourceGroup --name cc-telemetry --template-file infra\main.bicep --parameters infra\workshop.local.bicepparam --mode Incremental
+az deployment group create --subscription $SubscriptionId --resource-group $ResourceGroup --name cc-telemetry --template-file infra/main.bicep --parameters infra/workshop.local.bicepparam --mode Incremental
 az deployment group show --subscription $SubscriptionId --resource-group $ResourceGroup --name cc-telemetry --query properties.outputs -o json
 ```
 
@@ -127,9 +125,18 @@ az deployment group show --subscription $SubscriptionId --resource-group $Resour
 3. 回到 namespace 的 **Networking**，确认公网访问关闭，Azure 侧 private endpoint connection 为 Approved。PE 的 IP 应属于模板 subnet。
 4. 在可接入该 VNet 的 producer 机器执行：
 
+Windows（PowerShell）：
+
 ```powershell
 Resolve-DnsName "$Namespace.servicebus.windows.net"
 Test-NetConnection "$Namespace.servicebus.windows.net" -Port 5671
+```
+
+macOS（在 A01 的 PowerShell 会话中）：
+
+```powershell
+nslookup "$Namespace.servicebus.windows.net"
+nc -vz "$Namespace.servicebus.windows.net" 5671
 ```
 
 应解析到私有地址且 TCP 成功；失败检查学生自备网络和 DNS，不修改成公网。TCP 成功仍不证明应用授权。
@@ -150,13 +157,11 @@ Test-NetConnection "$Namespace.servicebus.windows.net" -Port 5671
 
 producer 轮数有上限，也可 Ctrl+C；停止发送不停止资源计费。Azure Portal → 自己的 RG → **Cost analysis** 查看费用；Fabric 容量由其管理入口查看状态和计费。暂停与删除不同，不保证暂停后零费用。需要清理时，逐项核对专用资源和依赖，由资源所有人按批准范围操作，勿使用宽范围删除脚本。
 
-## 文档依据与验证状态
-
-核对日期：2026-11-03。以上是文档与代码核对，未执行云部署或 Portal 实测。
+## 参考文档
 
 - [Bicep 参数文件](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/parameter-files)
 - [Bicep CLI 部署](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-cli)
 - [Azure 角色分配](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-portal)
 - [创建和管理 workspace identity](https://learn.microsoft.com/en-us/fabric/security/workspace-identity)
-- Eventstream 官方链接见连接门槛；各步实际结果写入[试走记录](workshop-trial-run.md)。
-- 既有离线编译与 Checkov 不可用记录见 [infra/README](../infra/README.md)，不把编译通过称为安全扫描通过。
+- [Azure 模板与资源关系](../infra/README.md)
+- [实验记录](workshop-trial-run.md)

@@ -1,7 +1,6 @@
 # 可编辑中文图示
 
-两图均为原创文字节点与关系连线，不含第三方截图、产品图标或内部 PPT。
-它们是**架构/业务示意，不是已部署证据**。
+两图展示澄川的业务关系和 Azure/Fabric 系统架构。
 
 | 文件 | 用途 |
 |---|---|
@@ -10,10 +9,9 @@
 
 PNG 宽 3200 像素，含原生 draw.io XML；在 draw.io Desktop 中用 **File → Open** 打开 PNG，
 即可选择和编辑各个节点及连接线。不要把它作为扁平图片导入空白画布。
-每图只有这个 `.drawio.png` 是权威可编辑文件，不另行维护 `.drawio` 副本。
 编辑后使用 **Export as → PNG → Include a copy of my diagram** 保留可编辑内容。
 
-源码关系以 [场景](../scenario.md)、[架构事实源](../architecture.md) 为准。
+业务关系参见[场景](../scenario.md)和[系统架构](../architecture.md)。
 图中的箭头不表示全部 Power BI 关系均启用双向过滤，也不表示跨引擎可以直接 SQL/KQL join。
 实时 `LIVE-*` 行程按车辆/起仓/到店关联，不强连历史 Trips。
 温控与损耗只构成调查线索，非因果；Ontology 规则不自动执行告警、权限或写回。

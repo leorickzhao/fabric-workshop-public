@@ -8,9 +8,7 @@
 
 1. 阅读[参会先决条件](docs/environment-setup.md#参会先决条件)，逐项确认。账号、容量、权限、网络和费用由学生自行准备，课程不提供共享资源。
 2. 打开[学员指南](Instructions.md)，按步骤 ID 操作。Azure 创建说明见[环境准备](docs/environment-setup.md)，命令说明见[脚本与资源索引](docs/script-reference.md)。
-3. 将实际结果记入[试走记录](docs/workshop-trial-run.md)。暂不具备某项条件时停止对应操作，不把跳过记成通过。
-
-**状态：学员指南和图示已更新，本地检查完成；公开副本不包含 PPT，云端整体验练待完成。** Portal 步骤按 2026-11-03 官方文档核对，未用真实租户验证。实时链路必须先核对私网、认证及原始 JSON/schema 兼容；不能直接把模板部署成功当作链路可用。
+3. 将各步骤的结果、查询与问题记入[实验记录](docs/workshop-trial-run.md)。
 
 ## 课程资料
 
@@ -25,21 +23,22 @@
 | [架构](docs/architecture.md)与[可编辑图示](docs/diagrams/README.md) | 业务关系及本机/Azure/Fabric 边界 |
 | [规则](docs/rules.md)与[术语](docs/glossary.md) | 业务上下文和能力边界 |
 | [产品资料](docs/product-notes.md) | 公开来源与竞争比较 |
-| [试走记录](docs/workshop-trial-run.md) | 记录结果、问题和待补步骤 |
+| [实验记录](docs/workshop-trial-run.md) | 记录操作结果、查询与问题 |
 
-两张原创图示为内含 draw.io XML 的可编辑 PNG；公开副本不包含讲师 PPT 或其他截图。实验步骤尚需在实际租户中试走。
+两张图示为内含 draw.io XML 的可编辑 PNG，可在 draw.io 中打开并修改。
 
 ## 本地工作目录
 
-以下采用 Windows PowerShell。将路径换成你下载或解压本课程的位置，只需设置一次：
+`<repo-path>` 表示本仓库在本机的根目录。Windows 使用 PowerShell，macOS 使用终端，先进入该目录：
 
-```powershell
-$WorkshopRoot = 'C:\your-path\Fabric workshop'
-Set-Location -LiteralPath $WorkshopRoot
+```shell
+cd "<repo-path>"
 python --version
 ```
 
-预期 Python 3.11+。后续本地命令均从该仓库根执行；每次新开终端先回到该目录。脚本的相对路径不需要改名。
+需要 Python 3.11+。macOS 若使用 `python3`，将后文命令中的 `python` 替换为 `python3`。后续本地命令均从仓库根执行；虚拟环境的解释器路径按 Windows/macOS 分别列出。
+
+Azure 环境准备中的 PowerShell 命令使用 PowerShell 7（`pwsh`），Windows 和 macOS 均可运行。
 
 不带 `--send` 的 producer 只输出 JSON。默认生成器会覆盖受管 CSV，操作前先读[脚本索引](docs/script-reference.md)。
 

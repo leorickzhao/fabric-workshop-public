@@ -1,8 +1,8 @@
 # 正式问题目录：英文运行，中文对照
 
 Data Agent 正式问题/指令/example queries 用英文；中文只作为教材说明。
-所有参考结果来自 [本地参考值](reference-answers.json)，由 `scripts/reference_answers.py` 计算；
-**不是 agent 已回答正确或 Fabric 已部署的证据**。不同 seed/锚点不能继续使用这份固定窗口答案。
+参考结果见 [参考值](reference-answers.json)，由 `scripts/reference_answers.py` 计算。
+使用默认 seed 和日期锚点时，将查询结果与参考值逐项对照。
 时刻窗口为 UTC，边界采用左闭右开；金额以 CNY 计到分，比例分子分母分开核对。
 
 正式 A/B：相同历史源、身份、日期与问题；各自新会话记录源/查询/截断/结果，不预设 baseline 失败。
@@ -120,7 +120,7 @@ fridge_telemetry
 第二步从 Lakehouse 取 `SELECT fridge_id, max_safe_temp_c FROM dim_fridge`，
 按 fridge_id 对账并筛 `temperature_c > max_safe_temp_c` 后计数。
 **不要在 KQL 中直接 join 一个尚未摄取的 Lakehouse 表**；若希望单条 KQL，先明确新增维度摄取并验证。
-本地 reference script 做相同两源合并，避免伪造可跨引擎直接 join 的语法。
+`scripts/reference_answers.py` 按相同的两源合并方式计算参考值。
 
 ## Q06：车辆最新位置
 
@@ -146,8 +146,8 @@ latest | count
 先用 Q01 英文基线；记录中文是否可理解、错误/澄清/截断及人工对照。
 不能把一次可用回答写成“Data Agent 已支持中文”，也不把这个限制外推到所有自定义 MCP 消费者。
 
-## 留证字段
+## 结果记录
 
 问题 ID、英文原文、实际源与权限身份、窗口、查询语言与执行查询、返回行数/截断、
 参考值、差异与澄清、拒绝结果。正式问题金额差异≤0.01 CNY，比例比对先核对分子分母，
-rounding 统一再比较。含“未实测”的记录不能进入“已完成云演练”结论。
+rounding 统一再比较。

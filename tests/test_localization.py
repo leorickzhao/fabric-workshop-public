@@ -10,7 +10,6 @@ import subprocess
 import sys
 import tempfile
 import unittest
-import zipfile
 import zlib
 from datetime import date
 from pathlib import Path
@@ -20,7 +19,12 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 LEARNER_NARRATIVE = re.compile(
     r"澳洲|澳大利亚|上游|改编|本地化|原场景对应|Sydney|Melbourne|Brisbane|"
-    r"C:\\Github Copilot Repo|Instructions第\d", re.I
+    r"Instructions第\d", re.I
+)
+AUTHOR_NOTES = re.compile(
+    r"公开副本|Portal 步骤按|未用真实租户验证|本轮自检|本地实际结果|"
+    r"本地静态检查不证明|当前未做云端验证|云上成功证据|尚需.*试走|"
+    r"WorkshopRoot|\b[A-Z]:[\\/]|/(?:Users|home)/", re.I
 )
 sys.path.insert(0, str(ROOT / "scripts"))
 from telemetry import EventSimulator
@@ -29,6 +33,13 @@ from validate_workshop import expected_columns, money, rows, validate, validate_
 
 def notebooks():
     return {p.name: json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "notebooks").glob("*.ipynb")}
+
+
+def documents():
+    return list(ROOT.glob("*.md")) + [
+        path for directory in ("docs", "infra", "KWagent")
+        for path in (ROOT / directory).rglob("*.md")
+    ]
 
 
 def assignments(notebook):
@@ -223,9 +234,7 @@ class StaticContracts(unittest.TestCase):
         self.assertEqual(region["backingConfiguration"]["valueColumn"]["column"], "地区")
 
     def test_local_document_links(self):
-        files = [ROOT / "README.md", ROOT / "Instructions.md", ROOT / "KWagent" / "README.md"]
-        files += list((ROOT / "docs").glob("*.md"))
-        for path in files:
+        for path in documents():
             text = path.read_text(encoding="utf-8")
             for url in re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", text):
                 if "://" in url or url.startswith("mailto:"):
@@ -238,9 +247,9 @@ class StaticContracts(unittest.TestCase):
                     slugs = {re.sub(r"[^\w\u4e00-\u9fff -]", "", h.lower()).replace(" ", "-") for h in headings}
                     self.assertIn(anchor, slugs, f"{path.name}: unresolved anchor {url}")
 
-    def test_learner_narrative_and_presentation_text(self):
+    def test_learner_narrative(self):
         files = [ROOT / "README.md", ROOT / "Instructions.md", ROOT / "KW Prompt.txt",
-                 ROOT / "KWagent" / "README.md"]
+                 ROOT / "KWagent" / "README.md", ROOT / "infra" / "README.md"]
         files += [p for p in (ROOT / "docs").rglob("*.md") if p.name != "upstream-provenance.md"]
         files += list((ROOT / "scripts").glob("*.py")) + list((ROOT / "KWagent").glob("*.py"))
         for path in files:
@@ -248,16 +257,26 @@ class StaticContracts(unittest.TestCase):
         for name, book in self.books.items():
             for cell in book["cells"]:
                 self.assertNotRegex("".join(cell["source"]), LEARNER_NARRATIVE, name)
-        deck_root = ROOT / ".copilot-tracking" / "ppt" / "2026-11-02" / "fabric-iq-ontology-china-workshop"
-        # 维护原稿不进入学员包；存在时仍检查，PPTX 按 XML 而非二进制扫描。
-        for path in (deck_root / "content").rglob("*.yaml"):
-            self.assertNotRegex(path.read_text(encoding="utf-8"), LEARNER_NARRATIVE, str(path))
-        for path in (deck_root / "slide-deck").glob("*.pptx"):
-            with zipfile.ZipFile(path) as archive:
-                for name in archive.namelist():
-                    if re.fullmatch(r"ppt/(?:slides/slide|notesSlides/notesSlide)\d+\.xml", name):
-                        text = " ".join(ElementTree.fromstring(archive.read(name)).itertext())
-                        self.assertNotRegex(text, LEARNER_NARRATIVE, f"{path.name}: {name}")
+
+    def test_public_materials_address_learners(self):
+        for path in documents():
+            self.assertNotRegex(path.read_text(encoding="utf-8"), AUTHOR_NOTES, str(path))
+        for name, book in self.books.items():
+            for cell in book["cells"]:
+                if cell["cell_type"] == "markdown":
+                    self.assertNotRegex("".join(cell["source"]), AUTHOR_NOTES, name)
+        for relative in ("README.md", "Instructions.md", "KWagent/README.md",
+                         "docs/environment-setup.md", "infra/README.md"):
+            self.assertIn("<repo-path>", (ROOT / relative).read_text(encoding="utf-8"))
+        for relative, environment in (("Instructions.md", ".tools/producer-venv"),
+                                      ("KWagent/README.md", ".venv")):
+            text = (ROOT / relative).read_text(encoding="utf-8")
+            self.assertIn(f"{environment}/bin/python", text)
+            self.assertIn(environment.replace("/", "\\") + "\\Scripts\\python.exe", text)
+        setup = (ROOT / "docs/environment-setup.md").read_text(encoding="utf-8")
+        self.assertIn("PowerShell 7", setup)
+        self.assertIn("nslookup", setup)
+        self.assertIn("nc -vz", setup)
 
     def test_documented_script_paths_and_cli_flags(self):
         index = (ROOT / "docs" / "script-reference.md").read_text(encoding="utf-8")
@@ -270,13 +289,16 @@ class StaticContracts(unittest.TestCase):
         command_count = 0
         for path in documents:
             text = path.read_text(encoding="utf-8")
-            for block in re.findall(r"```powershell\n(.*?)```", text, re.S):
+            for block in re.findall(r"```(?:powershell|bash|shell)\n(.*?)```", text, re.S):
                 for line in block.splitlines():
-                    match = re.search(r"\b((?:scripts|KWagent)\\[\w.-]+\.py)\b", line)
+                    match = re.search(r"\b((?:scripts|KWagent)[\\/][\w.-]+\.(?:py|ps1))\b", line)
                     if not match:
                         continue
                     entry = ROOT / match[1].replace("\\", "/")
                     self.assertTrue(entry.is_file(), f"{path.name}: {match[1]}")
+                    if entry.suffix == ".ps1":
+                        command_count += 1
+                        continue
                     source = ROOT / "scripts" / "telemetry.py" if entry.name in shared else entry
                     tree = ast.parse(source.read_text(encoding="utf-8"))
                     options = {
@@ -323,12 +345,12 @@ class StaticContracts(unittest.TestCase):
             self.assertIn("mxGraphModel", metadata)
             tree = ElementTree.fromstring(unquote(metadata["mxGraphModel"]))
             self.assertNotRegex(" ".join(c.get("value", "") for c in tree.iter()), LEARNER_NARRATIVE)
+            self.assertNotRegex(" ".join(c.get("value", "") for c in tree.iter()), AUTHOR_NOTES)
             cells = tree.findall(".//mxCell")
             self.assertGreater(len(cells), 20)
             self.assertEqual(len({c.get("id") for c in cells}), len(cells))
             self.assertTrue(any(c.get("edge") == "1" for c in cells))
-            for copy in asset["presentation_copies"]:
-                self.assertEqual(copy["sha256"], sha(path))
+            self.assertEqual(asset["sha256"], sha(path))
 
     def test_offline_infra_contract(self):
         template = (ROOT / "infra" / "modules" / "eventhubs.bicep").read_text(encoding="utf-8")

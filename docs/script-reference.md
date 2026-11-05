@@ -6,22 +6,22 @@
 
 | 文件 | 实际作用、输入与输出 | 命令与结果 | 影响与失败处理 |
 |---|---|---|---|
-| `scripts/generate_data.py` | 根据 `workshop_config.py`、seed、日期锚点生成 27 历史 CSV 和两份静态遥测；以带 BOM 的 UTF-8 编码，便于 Excel 直接打开中文 | `python scripts\generate_data.py --seed 42 --anchor-date 2026-05-21`；打印各文件行数 | 不联网；覆盖受管 `data`/`telemetry` 同名文件。自定义实验先用 `--output-root .tools\experiment`；不要并发写同一目录 |
-| `scripts/validate_workshop.py` | 只读检查文件/字段/主外键/日期/金额/遥测，输出 JSON 或 PASS/FAIL | `python scripts\validate_workshop.py --json`；看 `passed`、`counts`、`errors`、`examples`，成功退出 0 | 不写云；失败退出 1。先处理具体错误，不跳过检查 |
-| `scripts/reference_answers.py` | 从 CSV 计算固定 Q01–Q06 参考值，输出 JSON 到 stdout | `python scripts\reference_answers.py`；Q01 应为 56,995 单、subtotal 100,376,744.84 CNY | 不证明 agent 成功；只适用于教材固定窗口。`--root` 可读独立输出，但修改锚点后需同步问题 |
+| `scripts/generate_data.py` | 根据 `workshop_config.py`、seed、日期锚点生成 27 历史 CSV 和两份静态遥测；以带 BOM 的 UTF-8 编码，便于 Excel 直接打开中文 | `python scripts/generate_data.py --seed 42 --anchor-date 2026-05-21`；打印各文件行数 | 不联网；覆盖受管 `data`/`telemetry` 同名文件。自定义实验使用 `--output-root .tools/experiment`；不要并发写同一目录 |
+| `scripts/validate_workshop.py` | 只读检查文件/字段/主外键/日期/金额/遥测，输出 JSON 或 PASS/FAIL | `python scripts/validate_workshop.py --json`；看 `passed`、`counts`、`errors`、`examples`，成功退出 0 | 不写云；失败退出 1。先处理具体错误，不跳过检查 |
+| `scripts/reference_answers.py` | 从 CSV 计算固定 Q01–Q06 参考值，输出 JSON 到 stdout | `python scripts/reference_answers.py`；Q01 应为 56,995 单、subtotal 100,376,744.84 CNY | 使用教材固定窗口。`--root` 可读独立输出，修改锚点后需同步问题 |
 | `scripts/workshop_config.py` | 城市、门店、商品与日期/seed 常量 | 不单独运行，由生成器与校验器读取 | 修改后可能改变全部数据及参考值 |
 | `scripts/telemetry.py` | 共享冷柜/车辆模拟、静态样本写入及 producer CLI 实现 | 由下面两个入口调用 | 非独立部署脚本；离线不加载 Azure SDK，`--send` 分支才连接 |
 
-若使用独立输出：先 `New-Item -ItemType Directory -Force .tools`，生成后用 `python scripts\validate_workshop.py --root .tools\experiment --json`。未指定 `--output-root` 的普通运行仍写仓库数据。
+使用独立输出时，为生成器指定 `--output-root .tools/experiment`，生成后用 `python scripts/validate_workshop.py --root .tools/experiment --json` 校验。未指定 `--output-root` 时写入仓库数据。
 
 ## 遥测发送
 
 | 文件 | 实际作用 | 命令与结果 | 影响与失败处理 |
 |---|---|---|---|
-| `scripts/fridge_telemetry_producer.py` | 每轮为清单内每台冷柜生成一条事件 | `python scripts\fridge_telemetry_producer.py --cycles 1`；JSON 到 stdout，完成统计到 stderr | 默认离线；默认数据一轮 248 事件，增加 `--send` 才上传 |
-| `scripts/truck_telemetry_producer.py` | 每轮为 Active 车辆生成位置/温度事件 | `python scripts\truck_telemetry_producer.py --cycles 1` | 默认离线；默认数据一轮 52 事件；不是所有 73 台车都发送 |
-| `scripts/.env.example` | namespace FQDN、两个 hub 名的配置模板 | S08 复制成 `scripts\.env` 并填真实获批目标 | 非脚本；不填密码或 token，不提交 `.env`；不会自动选择订阅 |
-| `scripts/requirements.txt` | 发送分支的 Azure SDK、身份及 dotenv 依赖 | S08 中 `python -m pip install -r scripts\requirements.txt` | 只在隔离环境安装，不为离线生成安装 SDK |
+| `scripts/fridge_telemetry_producer.py` | 每轮为清单内每台冷柜生成一条事件 | `python scripts/fridge_telemetry_producer.py --cycles 1`；JSON 到 stdout，完成统计到 stderr | 默认离线；默认数据一轮 248 事件，增加 `--send` 才上传 |
+| `scripts/truck_telemetry_producer.py` | 每轮为 Active 车辆生成位置/温度事件 | `python scripts/truck_telemetry_producer.py --cycles 1` | 默认离线；默认数据一轮 52 事件；不是所有 73 台车都发送 |
+| `scripts/.env.example` | namespace FQDN、两个 hub 名的配置模板 | S08 复制成 `scripts/.env` 并填获批目标 | 非脚本；不填密码或 token，不提交 `.env`；不会自动选择订阅 |
+| `scripts/requirements.txt` | 发送分支的 Azure SDK、身份及 dotenv 依赖 | S08 中 `python -m pip install -r scripts/requirements.txt` | 只在隔离环境安装，不为离线生成安装 SDK |
 | `scripts/test_fridge_EH.py` | 旧文件名的冷柜 producer 兼容入口 | 等价 `fridge_telemetry_producer.py`，不用于主线 | 不是接收/端到端测试；带 `--send` 同样会上传 |
 | `scripts/test_truck_EH.py` | 旧文件名的车辆 producer 兼容入口 | 等价 `truck_telemetry_producer.py`，不用于主线 | 不是读取 Event Hubs 的诊断脚本 |
 | `scripts/test_fridge.py` | 已停用的 IoT Hub 诊断入口 | 不运行；直接退出并提示使用冷柜 producer | 不读取设备密钥，不创建 IoT Hub |
@@ -43,7 +43,7 @@
 
 | 文件 | 作用与关系 | 输入/输出与运行方式 |
 |---|---|---|
-| `scripts/validate_infra.ps1` | 离线编译主模板及匿名参数，**不部署、不登录、不执行 what-if** | `.\scripts\validate_infra.ps1`；输出 `.tools\infra-build\main.json` / `main.parameters.json`；成功打印 `PASS: offline Bicep...`；缺编译器或编译失败明确停止 |
+| `scripts/validate_infra.ps1` | 离线编译主模板及匿名参数，**不部署、不登录、不执行 what-if** | `pwsh -File scripts/validate_infra.ps1`；输出 `.tools/infra-build/main.json` / `main.parameters.json`；缺编译器或编译失败时停止 |
 | `infra/main.bicep` | RG scope 入口，先消息模块，再把 namespace ID 传给网络模块 | 区域/资源名/TU/分区/保留/地址；输出非秘密 FQDN、资源 ID、hub/consumer group 名 |
 | `infra/modules/eventhubs.bicep` | 创建 namespace、两个 hub、各自 consumer group | 不分配角色，不输出密钥；Entra-only、TLS1.2、公网关闭 |
 | `infra/modules/private-network.bicep` | 创建 VNet/subnet、namespace PE、私有 DNS 与关联 | 依赖 namespace ID；不提供本机 VPN 或 Fabric 网络接入 |
@@ -55,4 +55,4 @@
 
 - `tests/test_localization.py`：标准库本地回归。`python -m unittest discover -s tests -p test_localization.py -v` 会在 `.tools` 下生成临时夹具；不是 Azure/Fabric 连通测试。
 - `KWagent/agent.py`：可选 Python MCP 客户端，使用已有 Foundry 模型和用户委托身份；需单独环境，见 [KWagent 指南](../KWagent/README.md)。不要套用 Event Hubs 的应用身份。
-- PPT/图示的构建辅助工具属于维护工作，不是学员实验必需条件；编辑图示见[图示说明](diagrams/README.md)。
+- 图示编辑方法见[图示说明](diagrams/README.md)。
