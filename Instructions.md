@@ -1,10 +1,10 @@
-# GCR Partner Fabric Ontology Workshop：学员指南
+# Fabric IQ Ontology 操作指南
 
 以澄川会员生鲜超市为例，完成历史数据、指标模型、本体、冷链遥测及 Agent 对照实验。
 
-**开始前**：逐项确认[参会先决条件](docs/environment-setup.md#参会先决条件)，准备自己的账号、容量、权限和网络。
+**开始前**：逐项确认[运行先决条件](docs/environment-setup.md#运行先决条件)，准备自己的账号、容量、权限和网络。
 
-按 S01–S11 操作，用[实验记录](docs/workshop-trial-run.md)记录结果。每次新开本地终端，先按 [README](README.md#本地工作目录)进入 `<repo-path>`；脚本详解见[索引](docs/script-reference.md)。
+按 S01–S11 操作。每次新开本地终端，先按 [README](README.md#本地工作目录)进入 `<repo-path>`；脚本详解见[索引](docs/script-reference.md)。
 
 ## 名称约定
 
@@ -39,9 +39,9 @@ python scripts/validate_workshop.py --json
 2. 左侧 **Workspaces** → **New workspace**，填写自己的 `CCWorkshop-<your-suffix>`。
 3. 在创建面板 **Advanced** 中选择符合条件的已有容量；若当前界面将容量选择放在创建后，进入 **Workspace settings** 的 **License info / Capacity** 核对并关联同一容量，再继续。没有可用容量时停止，不选择购买或试用来替代未确认条件。
 4. 选择 **Apply**。进入刚创建的 workspace，确认名称和容量符合记录。
-5. workspace → **New item**，搜索 **Lakehouse**，名称填 `CCLakehouse`，选择 **Create**。本课程采用 notebook 的默认表路径；若启用了 Lakehouse schemas，确认当前 schema 和后续表名能解析，不随意把 metadata 中 `dbo` 当作所有环境通用值。
+5. workspace → **New item**，搜索 **Lakehouse**，名称填 `CCLakehouse`，选择 **Create**。本示例采用 notebook 的默认表路径；若启用了 Lakehouse schemas，确认当前 schema 和后续表名能解析，不随意把 metadata 中 `dbo` 当作所有环境通用值。
 6. 打开 Lakehouse，在 Explorer 的 **Files** 下创建文件夹 `CC`，再在其中创建 `raw`。打开 `raw` → **Upload** → **Upload files**，选择本地 `data` 目录里的全部 27 CSV。
-7. 核对位置是 **Files/CC/raw**，没有多一层 `data`，没有上传 `telemetry` 样本；检查文件名/数量。不要用 **Load to tables** 自动推断生成另一套表，本课程下一步显式建表。
+7. 核对位置是 **Files/CC/raw**，没有多一层 `data`，没有上传 `telemetry` 样本；检查文件名/数量。不要用 **Load to tables** 自动推断生成另一套表，下一步会显式建表。
 
 预期 workspace 中有自己的 Lakehouse，Files 下有 27 CSV；此时还不是 Delta 表。无上传入口、容量不可用或组织要求额外上传服务时，先处理条件，不继续假定上传成功。
 
@@ -52,13 +52,13 @@ python scripts/validate_workshop.py --json
 3. 第一份 notebook 的参数单元确认 `LAKEHOUSE="CCLakehouse"`、`ANCHOR_DATE="2026-05-21"`。核对专用目标后，仅将 `CONFIRM_DEDICATED_WORKSHOP` 改为 `True`。首次运行保留 `ALLOW_REBUILD_DATE_DIMENSION=False`。
 4. 逐单元运行到日期维度结束，等待 Spark 启动和每个单元完成。不要执行尾部 Markdown 中的 KQL 命令；它们留给 S06。
 5. 回 Lakehouse 刷新 **Tables**，应有 27 张历史业务表及额外 `dim_date`。若日期表已存在触发停止，先核对是否重复执行；不要为绕过错误直接允许重建。
-6. 打开 `02_ingest_csvs`，确认默认 Lakehouse 与 `RAW_PATH="Files/CC/raw"`。它会**逐表覆盖**，确认目标仅用于教学后才把 `ALLOW_TABLE_REPLACE` 改为 `True`。
-7. 从参数单元开始逐段运行。检查每张表的写入计数与 S01 的 `counts` 一致；`stores` 对应 `dim_store` 等映射见[脚本索引](docs/script-reference.md#notebook)。
+6. 打开 `02_ingest_csvs`，确认默认 Lakehouse 与 `RAW_PATH="Files/CC/raw"`。它会**逐表覆盖** 27 张业务表，确认目标是专用示例资源后才把 `ALLOW_TABLE_REPLACE` 从默认的 `False` 改为 `True`。重跑前无需先清空表；此 notebook 不修改 `dim_date` 或原始 CSV。
+7. 从参数单元开始逐段运行。默认 `VERIFY_FULL_CONTENT=False` 时，只比较每张表转换后的 CSV 与写入表的行数，输出 `count only verified`；行数相同不代表内容相同。需要核对完整内容时，在运行前设为 `True`，会比较全部行（包括重复行），但会增加 Spark 负载和容量消耗。无论哪种方式，都要将导入行数与 S01 的 `counts` 比较；`stores` 对应 `dim_store` 等映射见[脚本索引](docs/script-reference.md#notebook)。
 8. 运行末尾固定窗口商品查询，检查有商品名、数量、收入。可选 OPTIMIZE/Z-ORDER 单元不属于必做项，不为此实验额外消耗容量。
 
-字段缺失、多列或顺序不符、日期/金额转换异常时立即停止。导入不是 27 表的整体事务：已成功表不会回滚，先记录失败表与已完成表，再修复输入并确认覆盖范围。`CREATE TABLE IF NOT EXISTS` 也不是更新已有 schema 的迁移操作。
+字段缺失、多列或顺序不符、日期/金额转换异常，或行数、已启用的内容核对不匹配时立即停止。导入不是 27 表的整体事务：已成功表不会回滚；行数和内容在写入后核对，失败也不会撤销当前表已提交的覆盖。先记录失败表与已完成表，再修复输入并确认覆盖范围。`CREATE TABLE IF NOT EXISTS` 也不是更新已有 schema 的迁移操作。
 
-默认使用未分区路线；`01_create_schema.ipynb` 是替代方案，不能紧接着在同一 Lakehouse 运行。金额为 `DECIMAL(18,2)`；`sale_time` 是时刻字符串，行程为 UTC timestamp。
+默认使用未分区路线；`01_create_schema.ipynb` 是替代方案，不能紧接着在同一 Lakehouse 运行。金额为 `DECIMAL(18,2)`；`sale_time` 是时刻字符串，行程中如 `2026-05-21T09:30+00:00` 的带偏移时间按 UTC timestamp 解析。
 
 ## S04：生成并检查 CCRetail 模型
 
@@ -93,7 +93,7 @@ CALCULATETABLE(
 
 预期 Q01：56,995 单，subtotal 与 collected 均为 100,376,744.84 CNY，tax 为 0。金额与[参考值](docs/reference-answers.json)对到分；显示格式可能取整，应查原始返回值。
 
-同名模型会停止，不自动删除。中途配置失败可能留下部分模型；记录失败单元，核对权限/字段后再选择恢复或新的教学名称，不盲目整本重跑。此时不承诺完整财年 YTD。
+同名模型会停止，不自动删除。中途配置失败可能留下部分模型；记录失败单元，核对权限/字段后再选择恢复或新的示例名称，不盲目整本重跑。此时不承诺完整财年 YTD。
 
 ## S05：建立 baseline 与 Ontology
 
@@ -130,7 +130,7 @@ Do not invent missing fields or perform operational actions.
 Explain incomplete bindings and preserve source access controls.
 ```
 
-逐项检查实体键、关系、数据源及 metric；缺失项记入实验记录。GraphModel 是可选的图执行层，执行 GQL 前需先创建 GraphModel。
+逐项检查实体键、关系、数据源及 metric；发现缺失项时记录具体绑定以便排查。GraphModel 是可选的图执行层，执行 GQL 前需先创建 GraphModel。
 
 ## S06：准备 Eventhouse 和 KQL 表
 
@@ -152,14 +152,14 @@ Explain incomplete bindings and preserve source access controls.
 3. 搜索 **Azure Event Hubs** → **Connect**，选择 **Extended features**。
 4. 新建 connection：namespace 输入自己的 namespace（不是 `privatelink` 域名），hub 为 `cc-fridge-telemetry`；connection 名自行命名。
 5. **Data gateway** 选择获批的 **[Streaming VNET]** 网关，**Authentication kind** 选择 **workspace identity**。核对其 ID 已在该 hub 获 Data Receiver；私网向导按官方说明跳过不支持的 test connection，不把“跳过测试”视为已连通。
-6. consumer group 填 `cg-eventstream` → **Next**。**Schema handling** 选 **Fixed schema**。课程 producer 发送原始 JSON，需要与连接器的 schema 配置匹配；Dynamic schema via headers 要求 Kafka header，不适用于本 producer。若页面要求 schema registry，而环境中没有匹配 JSON payload 的可用 schema，停止配置，向环境管理员确认后再继续。
+6. consumer group 填 `cg-eventstream` → **Next**。**Schema handling** 选 **Fixed schema**。示例 producer 发送原始 JSON，需要与连接器的 schema 配置匹配；Dynamic schema via headers 要求 Kafka header，不适用于本 producer。若页面要求 schema registry，而环境中没有匹配 JSON payload 的可用 schema，停止配置，向环境管理员确认后再继续。
 7. 仅在该环境已有与 JSON payload 匹配且验证可用的 schema 时，在 **Add more schema(s)** 选择该 schema → **Choose** → **Next**；在 **Review + connect** 审阅 hub、身份、格式、source 名，选择 **Connect**，成功后 **Add**。回画布 **Publish**。若配置报错，保留诊断而不是继续发送。
 8. 新建 `CCTruckStream`，重复同样步骤，hub 改成 `cc-truck-telemetry`，consumer group 仍是该 hub 自己的 `cg-eventstream`。
 
 ### 为两条流分别配置目的地
 
 1. 冷柜 Eventstream 的 **Edit** 模式 → **Add destination** → **Eventhouse**，选择 **Direct ingestion**。
-2. 填 destination 名，workspace 选自己的教学空间，Eventhouse 选 `CCEventhouse` → **Save**，检查连线 → **Publish**。
+2. 填 destination 名，workspace 选自己的专用空间，Eventhouse 选 `CCEventhouse` → **Save**，检查连线 → **Publish**。
 3. 在 **Live view** 的目的地节点选择 **Configure**，进入 **Get data**。database 选 `CCRealtime`，表选已有 `fridge_telemetry`，填写 data connection 名 → **Next**。
 4. **Inspect the data** 选 JSON；**Edit columns** 按同名字段映射到 S06 的列，检查 datetime/real/bool 类型，忽略 `telemetry_type` 等额外字段 → **Apply** → **Finish**，审阅 Summary → **Close**。
 5. 车辆流重复操作，目的表改为 `truck_telemetry`。不要两条流都送到冷柜表。
@@ -265,16 +265,16 @@ fridge_telemetry
 
 超时、网络不通或问题无法理解不算权限拒绝。分别使用普通账号和低权限账号执行查询；本体 PII 标签不替代 RLS/OLS/CLS 配置。
 
-## S11：可选 MCP 与课后收尾
+## S11：可选 MCP 与资源收尾
 
 已有获批的 Foundry 模型和 Ontology MCP 目标时，按 [KWagent 指南](KWagent/README.md)建立独立环境；否则跳过。MCP 使用用户委托身份，不能套用 Event Hubs 发送身份，主线不要求创建 Foundry。
 
 完成后：
 
 1. 确认自己启动的 producer 已结束；长时间运行时 Ctrl+C，不结束其他人的进程。
-2. 在[实验记录](docs/workshop-trial-run.md)填写历史查询、DAX、本体键/绑定、两类实时、A/B 和权限测试结果。
+2. 核对历史查询、DAX、本体键/绑定、两类实时、A/B 和权限测试结果，保留必要的脱敏诊断信息。
 3. 在 Azure 自己的 RG 查看费用，检查 Fabric 容量与相关资源仍在运行的计费。停止 producer 不停止云费用。
-4. 保留教学文件和脱敏证据。若需暂停或删除，由资源所有人按获批的明确专用对象操作；不执行宽范围资源组清理，不清理共享资源。
+4. 保留示例文件和脱敏证据。若需暂停或删除，由资源所有人按获批的明确专用对象操作；不执行宽范围资源组清理，不清理共享资源。
 
 ## 参考文档
 

@@ -55,13 +55,13 @@ Define margin as total sale-line profit divided by untaxed sales subtotal, not t
 WITH line_profit AS (
   SELECT sale_id, SUM(profit) AS profit FROM fact_sale_lines GROUP BY sale_id
 )
-SELECT st.`地区`, SUM(lp.profit) AS profit_cny, SUM(s.subtotal) AS subtotal_cny,
+SELECT st.`province`, SUM(lp.profit) AS profit_cny, SUM(s.subtotal) AS subtotal_cny,
        SUM(lp.profit) / NULLIF(SUM(s.subtotal),0) AS margin
 FROM fact_sales s
 JOIN line_profit lp ON s.sale_id=lp.sale_id
 JOIN dim_store st ON s.store_id=st.store_id
 WHERE s.sale_date BETWEEN '2026-04-22' AND '2026-05-21'
-GROUP BY st.`地区` ORDER BY st.`地区`;
+GROUP BY st.`province` ORDER BY st.`province`;
 ```
 
 按模型切片用 `[Profit Margin %]`，不能直接把 `AVG(profit/unit_price)` 当同一指标。

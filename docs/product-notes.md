@@ -6,7 +6,7 @@
 
 Fabric IQ 以业务对象/关系/指标表达跨分析源的业务语义；Ontology 保存定义与源 bindings，
 不是另一套数仓或任意查询引擎。Power BI DAX 继续由源模型拥有，可把已治理的指标语义供 AI 使用。
-本课程从门店、冷柜、商品与配送链切入，把历史经营和实时业务遥测放到同一调查语境。
+本示例从门店、冷柜、商品与配送链切入，把历史经营和实时业务遥测放到同一调查语境。
 Graph 是可选能力，只有新图 schema 不会自动产生实例；有 GraphModel 才讨论 GQL。
 
 | 能力/限制 | 说明与参考文档 |
@@ -29,4 +29,4 @@ Graph 是可选能力，只有新图 schema 不会自动产生实例；有 Graph
 | Snowflake | [Semantic Views](https://docs.snowflake.com/en/user-guide/views-semantic/overview/)、[Power BI 导入](https://docs.snowflake.com/en/user-guide/views-semantic/power-bi-ingestion)：实体/关系/metrics，部分 DAX 转译 | Fabric 源拥有 DAX 与导入/转译路径的区别 |
 
 Fabric 的组合优势在于：**原生 OneLake、复用源模型指标语义、结合历史与业务实时数据、面向多个 agent 消费入口**。
-本课程通过同源查询、结果对账和访问控制测试比较使用体验，不进行性能、成本或准确率排名。
+本示例通过同源查询、结果对账和访问控制测试比较使用体验，不进行性能、成本或准确率排名。

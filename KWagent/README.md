@@ -1,7 +1,7 @@
 # 可选外部 Ontology MCP 客户端
 
 此 Python CLI 使用 Microsoft Agent Framework、已有 Foundry 模型和 Fabric Ontology MCP。
-本客户端是可选实验，不影响主线课程。
+本客户端是可选示例，不影响主流程。
 
 先确认 MCP preview 的付费容量、用户委托身份、源权限与网络要求。
 当前 Ontology MCP 不支持 Service Principal，不能套用 Event Hubs 的应用身份。

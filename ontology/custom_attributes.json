@@ -265,12 +265,12 @@
           }
         },
         {
-          "name": "地区",
+          "name": "province",
           "dataType": "string",
           "backingConfiguration": {
             "valueColumn": {
               "table": "dim_customer",
-              "column": "地区"
+              "column": "province"
             }
           }
         },

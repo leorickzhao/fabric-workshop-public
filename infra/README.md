@@ -1,7 +1,7 @@
 # Azure 资源模板
 
 入口为 [main.bicep](main.bicep)，参数示例为 [main.example.bicepparam](main.example.bicepparam)。
-在专用教学资源组中部署；已有资源可按[环境准备](../docs/environment-setup.md)核对后复用。
+在专用示例资源组中部署；已有资源可按[环境准备](../docs/environment-setup.md)核对后复用。
 
 ## 资源与关系
 

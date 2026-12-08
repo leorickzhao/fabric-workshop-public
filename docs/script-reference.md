@@ -34,10 +34,14 @@
 |---|---|---|---|
 | `01_create_schema_nopart.ipynb` | 默认路线：27 历史表结构及额外 `dim_date` | Lakehouse、`ANCHOR_DATE`、`CONFIRM_DEDICATED_WORKSHOP` | 首次建空表；日期已存在时停止，不自动重建 |
 | `01_create_schema.ipynb` | 替代路线：部分事实表物理分区 | 与默认路线二选一，在隔离目标比较 | 不是自动迁移；不要同目标连续跑两版 |
-| `02_ingest_csvs.ipynb` | 将 `Files/CC/raw` 的 27 CSV 严格转换并逐表覆盖 | `ALLOW_TABLE_REPLACE`、真实路径与 schema | 字段/转换不匹配停止；已经写入的表不回滚 |
+| `02_ingest_csvs.ipynb` | 将 `Files/CC/raw` 的 27 CSV 严格转换并逐表覆盖 | `LAKEHOUSE`、`RAW_PATH`、`ALLOW_TABLE_REPLACE`、`VERIFY_FULL_CONTENT` 与 schema | 覆盖须确认；逐表写入，不保证整体回滚 |
 | `03_build_semantic_model.ipynb` | 安装 Fabric 依赖、创建 Direct Lake 模型、显示名、关系、DAX 和视图 | `DATASET`、`LAKEHOUSE`、`WORKSPACE`、`CONFIRM_NEW_WORKSHOP_MODEL` | 同名模型停止；部分配置失败不代表整个模型自动回滚，不盲目再跑 |
 
 文件位于 [notebooks](../notebooks)。schema notebook 末尾另含 KQL 建表文本，必须在 Eventhouse 中运行，不是 Spark 代码。
+
+`02_ingest_csvs.ipynb` 使用 `yyyy-MM-dd'T'HH:mmXXX` 解析带偏移的行程时间。`ALLOW_TABLE_REPLACE` 默认是 `False`；仅在确认专用目标后设为 `True`，会覆盖映射的 27 张业务表，无需预先清空，也不修改 `dim_date` 或原始 CSV。
+
+默认 `VERIFY_FULL_CONTENT=False` 只比较转换后输入和写入表的行数，还需与 S01 的 `counts` 对照；行数相同不能证明内容相同。设为 `True` 会比较全部行（包括重复行），但增加 Spark 负载和容量消耗。行数或内容在写入后核对，核对失败不会回滚当前已提交的覆盖或之前成功写入的表。
 
 ## Azure 模板与校验
 

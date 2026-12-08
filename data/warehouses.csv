@@ -1,4 +1,4 @@
-﻿warehouse_id,name,地区,address,city,latitude,longitude,size_sqm,warehouse_type,manager_employee_id
+﻿warehouse_id,name,province,address,city,latitude,longitude,size_sqm,warehouse_type,manager_employee_id
 WH-BJ,澄川北京配送中心,北京市,北京教学物流园模拟路337号,北京,39.787648,116.330795,11358,Multi-temp,EMP-00781
 WH-SH,澄川上海配送中心,上海市,上海教学物流园模拟路389号,上海,31.347971,121.450183,15164,Ambient,EMP-00826
 WH-ZJ,澄川杭州配送中心,浙江省,杭州教学物流园模拟路268号,杭州,30.304718,120.219946,21746,Ambient,EMP-00870
