@@ -1,4 +1,4 @@
-﻿store_id,name,site_name,city,地区,address,postcode,latitude,longitude,size_sqm,opened_date,manager_employee_id
+﻿store_id,name,site_name,city,province,address,postcode,latitude,longitude,size_sqm,opened_date,manager_employee_id
 STR-0001,澄川朝阳教学店,朝阳教学店,北京,北京市,模拟朝阳路1号,472528,39.892203,116.440744,3358,2023-01-12,EMP-00085
 STR-0002,澄川海淀教学店,海淀教学店,北京,北京市,模拟海淀路2号,279451,39.880985,116.422225,4687,2024-05-09,EMP-00116
 STR-0003,澄川大兴教学店,大兴教学店,北京,北京市,模拟大兴路3号,821590,39.878674,116.38448,4781,2012-12-04,EMP-00149

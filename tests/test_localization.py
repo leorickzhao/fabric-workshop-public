@@ -11,8 +11,12 @@ import sys
 import tempfile
 import unittest
 import zlib
+from collections import Counter
 from datetime import date
+from functools import reduce
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import MagicMock, Mock
 from urllib.parse import unquote
 from xml.etree import ElementTree
 
@@ -102,7 +106,7 @@ class StaticContracts(unittest.TestCase):
         self.assertEqual(self.ddl["fact_sales"]["sale_time"], "STRING")
         self.assertEqual(self.ddl["fact_sales"]["subtotal"], "DECIMAL(18,2)")
         for table in ("dim_store", "dim_warehouse", "dim_customer"):
-            self.assertIn("地区", self.ddl[table])
+            self.assertIn("province", self.ddl[table])
             self.assertNotIn("state", self.ddl[table])
 
     def test_all_csv_columns_and_types(self):
@@ -133,12 +137,12 @@ class StaticContracts(unittest.TestCase):
                         validate_date(column, value)
         expected_regions = {"北京市", "上海市", "浙江省", "四川省", "湖北省", "陕西省", "广东省", "山东省"}
         for name in ("stores", "warehouses", "customers"):
-            values = {row["地区"] for row in rows(ROOT / "data" / f"{name}.csv")}
+            values = {row["province"] for row in rows(ROOT / "data" / f"{name}.csv")}
             self.assertTrue(values <= expected_regions, name)
-        store_regions = {row["地区"] for row in rows(ROOT / "data" / "stores.csv")}
+        store_regions = {row["province"] for row in rows(ROOT / "data" / "stores.csv")}
         self.assertEqual(store_regions, expected_regions)
         xi_an = next(row for row in rows(ROOT / "data" / "stores.csv") if row["city"] == "西安")
-        self.assertEqual(xi_an["地区"], "陕西省")
+        self.assertEqual(xi_an["province"], "陕西省")
         answers = json.loads((ROOT / "docs" / "reference-answers.json").read_text(encoding="utf-8"))
         self.assertEqual(set(answers["Q02"]), expected_regions)
         self.assertEqual(
@@ -170,6 +174,11 @@ class StaticContracts(unittest.TestCase):
         for left, lc, right, rc in model["RELATIONSHIPS"]:
             self.assertIn(lc, columns[left])
             self.assertIn(rc, columns[right])
+        for table, categories in model["DATA_CATEGORIES"].items():
+            for column in categories:
+                self.assertIn(column, columns[table], f"{table}.{column}")
+        for table in ("Warehouse", "Store", "Customer"):
+            self.assertEqual(model["DATA_CATEGORIES"][table]["Province"], "StateOrProvince")
         profit = next(expr for _, name, expr, _, _ in model["MEASURES"] if name == "Profit Margin %")
         self.assertIn("[Total Subtotal]", profit)
 
@@ -230,8 +239,8 @@ class StaticContracts(unittest.TestCase):
         self.assertEqual(fridge["additionalBackingTables"][0]["table"]["databaseName"], "CCRealtime")
         self.assertEqual(next(p["dataType"] for p in fridge["properties"] if p["name"] == "door_open"), "boolean")
         customer = next(e for e in metadata["entities"] if e["name"] == "Customer")
-        region = next(p for p in customer["properties"] if p["name"] == "地区")
-        self.assertEqual(region["backingConfiguration"]["valueColumn"]["column"], "地区")
+        region = next(p for p in customer["properties"] if p["name"] == "province")
+        self.assertEqual(region["backingConfiguration"]["valueColumn"]["column"], "province")
 
     def test_local_document_links(self):
         for path in documents():
@@ -365,6 +374,172 @@ class StaticContracts(unittest.TestCase):
         self.assertNotRegex(script, r"(?m)^\s*(?:&\s*)?az\s+(login|deployment|account)")
         for file in (ROOT / "infra").rglob("*.bicep"):
             self.assertNotIn("listKeys(", file.read_text(encoding="utf-8"))
+
+
+class Notebook02ImportContracts(unittest.TestCase):
+    class TimestampType:
+        pass
+
+    class StringType:
+        pass
+
+    @classmethod
+    def setUpClass(cls):
+        cells = notebooks()["02_ingest_csvs.ipynb"]["cells"]
+        sources = ["".join(cell["source"]) for cell in cells if cell["cell_type"] == "code"]
+        cls.parameters = next(source for source in sources if "ALLOW_TABLE_REPLACE =" in source)
+        source = next(source for source in sources if "def load(" in source)
+        node = next(node for node in ast.parse(source).body
+                    if isinstance(node, ast.FunctionDef) and node.name == "load")
+        cls.load_code = compile(ast.Module(body=[node], type_ignores=[]), "<notebook-02-load>", "exec")
+
+    def importer(self, verify=False, fields=None):
+        if fields is None:
+            fields = [
+                ("departure_time", self.TimestampType()),
+                ("sale_time", self.StringType()),
+                ("duration", object()),
+            ]
+        schema = SimpleNamespace(fields=[
+            SimpleNamespace(name=name, dataType=kind, nullable=True) for name, kind in fields
+        ])
+        raw = MagicMock(name="raw")
+        raw.columns = [field.name for field in schema.fields]
+        raw.filter.return_value.limit.return_value.count.return_value = 0
+        typed = raw.select.return_value.cache.return_value
+        typed.count.return_value = 3
+        target = MagicMock(name="target")
+        target.schema = schema
+        actual = MagicMock(name="actual")
+        actual.count.return_value = 3
+        spark = MagicMock(name="spark")
+        spark.read.option.return_value = spark.read
+        spark.read.csv.return_value = raw
+        spark.table.side_effect = [target, actual]
+        columns = {field.name: MagicMock(name=field.name) for field in schema.fields}
+        functions = MagicMock(name="functions")
+        functions.col.side_effect = columns.__getitem__
+        output = Mock()
+        namespace = {
+            "spark": spark, "F": functions, "reduce": reduce, "print": output,
+            "TimestampType": self.TimestampType, "StringType": self.StringType,
+            "RAW_PATH": "Files/CC/raw", "VERIFY_FULL_CONTENT": verify,
+        }
+        exec(self.load_code, namespace)
+        return SimpleNamespace(load=namespace["load"], spark=spark, raw=raw, typed=typed,
+                               actual=actual, columns=columns, functions=functions,
+                               fields=schema.fields, output=output)
+
+    def test_default_guard_stops_before_spark_access(self):
+        spark = MagicMock(name="spark")
+        namespace = {"spark": spark}
+        with self.assertRaisesRegex(RuntimeError, "ALLOW_TABLE_REPLACE"):
+            exec(compile(self.parameters, "<notebook-02-parameters>", "exec"), namespace)
+        self.assertIs(namespace["VERIFY_FULL_CONTENT"], False)
+        spark.conf.set.assert_not_called()
+        spark.sql.assert_not_called()
+
+    def test_timestamp_selection_and_other_casts(self):
+        ctx = self.importer()
+        ctx.load("trips", "fact_trips")
+
+        departure = ctx.columns["departure_time"]
+        sale_time = ctx.columns["sale_time"]
+        duration = ctx.columns["duration"]
+        parsed = ctx.functions.to_timestamp.return_value
+        ctx.functions.to_timestamp.assert_called_once_with(
+            departure, "yyyy-MM-dd'T'HH:mm[:ss[.SSSSSSSSS]]XXX"
+        )
+        departure.cast.assert_not_called()
+        sale_time.cast.assert_called_once_with(ctx.fields[1].dataType)
+        duration.cast.assert_called_once_with(ctx.fields[2].dataType)
+        ctx.raw.select.assert_called_once_with(
+            parsed.alias.return_value,
+            sale_time.cast.return_value.alias.return_value,
+            duration.cast.return_value.alias.return_value,
+        )
+        ctx.spark.read.csv.assert_called_once_with("Files/CC/raw/trips.csv")
+        ctx.typed.write.mode.assert_called_once_with("overwrite")
+        writer = ctx.typed.write.mode.return_value.option
+        writer.assert_called_once_with("overwriteSchema", False)
+        writer.return_value.saveAsTable.assert_called_once_with("fact_trips")
+        ctx.typed.unpersist.assert_called_once_with()
+
+    def test_invalid_timestamp_stops_before_write(self):
+        ctx = self.importer(fields=[("departure_time", self.TimestampType())])
+        ctx.raw.filter.return_value.limit.return_value.count.return_value = 1
+        with self.assertRaisesRegex(ValueError, "invalid cast"):
+            ctx.load("trips", "fact_trips")
+
+        departure = ctx.columns["departure_time"]
+        parsed = ctx.functions.to_timestamp.return_value
+        departure.isNotNull.return_value.__and__.assert_called_once_with(parsed.isNull.return_value)
+        ctx.raw.filter.assert_called_once_with(departure.isNotNull.return_value.__and__.return_value)
+        ctx.raw.select.assert_not_called()
+        ctx.spark.table.assert_called_once_with("fact_trips")
+
+    def test_count_only_and_full_content_modes(self):
+        for verify in (False, True):
+            with self.subTest(full_content=verify):
+                ctx = self.importer(verify=verify)
+                ctx.typed.exceptAll.return_value.limit.return_value.count.return_value = 0
+                ctx.actual.exceptAll.return_value.limit.return_value.count.return_value = 0
+                ctx.load("trips", "fact_trips")
+                label = "full content" if verify else "count only"
+                ctx.output.assert_called_once_with(f"fact_trips: 3 rows ({label} verified)")
+                if verify:
+                    ctx.typed.exceptAll.assert_called_once_with(ctx.actual)
+                    ctx.actual.exceptAll.assert_called_once_with(ctx.typed)
+                else:
+                    ctx.typed.exceptAll.assert_not_called()
+                    ctx.actual.exceptAll.assert_not_called()
+                ctx.typed.unpersist.assert_called_once_with()
+
+    def test_mismatches_and_write_failures_release_cache(self):
+        with self.subTest("same count and distinct values, different duplicates"):
+            source = Counter(["A", "A", "B"])
+            written = Counter(["A", "B", "B"])
+            self.assertEqual(set(source), set(written))
+            self.assertEqual(sum(source.values()), sum(written.values()))
+            ctx = self.importer(verify=True)
+            ctx.typed.exceptAll.return_value.limit.return_value.count.return_value = sum(
+                (source - written).values()
+            )
+            ctx.actual.exceptAll.return_value.limit.return_value.count.return_value = sum(
+                (written - source).values()
+            )
+            with self.assertRaisesRegex(RuntimeError, "content differs"):
+                ctx.load("trips", "fact_trips")
+            ctx.typed.exceptAll.assert_called_once_with(ctx.actual)
+            ctx.typed.unpersist.assert_called_once_with()
+
+        with self.subTest("reverse comparison detects a mismatch"):
+            ctx = self.importer(verify=True)
+            ctx.typed.exceptAll.return_value.limit.return_value.count.return_value = 0
+            ctx.actual.exceptAll.return_value.limit.return_value.count.return_value = 1
+            with self.assertRaisesRegex(RuntimeError, "content differs"):
+                ctx.load("trips", "fact_trips")
+            ctx.actual.exceptAll.assert_called_once_with(ctx.typed)
+            ctx.typed.unpersist.assert_called_once_with()
+
+        with self.subTest("written row count differs"):
+            ctx = self.importer(verify=True)
+            ctx.actual.count.return_value = 2
+            with self.assertRaisesRegex(RuntimeError, "wrote 2, expected 3"):
+                ctx.load("trips", "fact_trips")
+            ctx.typed.exceptAll.assert_not_called()
+            ctx.typed.unpersist.assert_called_once_with()
+
+        for stage in ("write", "comparison"):
+            with self.subTest(f"{stage} raises"):
+                ctx = self.importer(verify=True)
+                if stage == "write":
+                    ctx.typed.write.mode.return_value.option.return_value.saveAsTable.side_effect = RuntimeError(stage)
+                else:
+                    ctx.typed.exceptAll.side_effect = RuntimeError(stage)
+                with self.assertRaisesRegex(RuntimeError, stage):
+                    ctx.load("trips", "fact_trips")
+                ctx.typed.unpersist.assert_called_once_with()
 
 
 class GeneratedContracts(unittest.TestCase):

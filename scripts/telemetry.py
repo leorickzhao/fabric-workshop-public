@@ -46,7 +46,7 @@ class EventSimulator:
             self.warehouses = {w["warehouse_id"]: w for w in read_csv(root, "warehouses")}
             self.stores = {}
             for store in read_csv(root, "stores"):
-                self.stores.setdefault(store["地区"], []).append(store)
+                self.stores.setdefault(store["province"], []).append(store)
         if not self.items:
             raise ValueError(f"No {kind} entities available in {root / 'data'}")
 
@@ -90,7 +90,7 @@ class EventSimulator:
         key = item["truck_id"]
         if key not in self.state:
             warehouse = self.warehouses[item["home_warehouse_id"]]
-            destination = rng.choice(self.stores[warehouse["地区"]])
+            destination = rng.choice(self.stores[warehouse["province"]])
             self.sequence += 1
             self.state[key] = {"origin": warehouse, "destination": destination, "progress": 0.0,
                                "trip": f"LIVE-{self.sequence:08d}", "speed": rng.uniform(35, 65)}

@@ -73,7 +73,7 @@ def validate_date(column, value):
 
 def expected_columns():
     baseline = json.loads((ROOT / "docs" / "upstream-contract.json").read_text(encoding="utf-8-sig"))
-    localized_columns = {"state": "地区"}
+    localized_columns = {"state": "province"}
     return {Path(name).stem: [localized_columns.get(col, col).replace("_aud", "_cny")
                               for col in value["columns"]]
             for name, value in baseline["csv"].items()}
@@ -126,7 +126,7 @@ def validate(root=ROOT, anchor=DEFAULT_ANCHOR):
                 except (ValueError, ArithmeticError) as error:
                     fail("date_or_amount", f"{name}.{column}: {value!r} ({error})")
             if name in {"stores", "warehouses"}:
-                city = next((c for c in CAPITALS if c[1] == row["地区"]), None)
+                city = next((c for c in CAPITALS if c[1] == row["province"]), None)
                 if city is None or row["city"] != city[0]:
                     fail("geography", f"{name}: {key} has invalid region/city")
                 elif not (abs(float(row["latitude"]) - city[3]) < 0.3 and
@@ -176,9 +176,9 @@ def validate(root=ROOT, anchor=DEFAULT_ANCHOR):
         fail("scenario_counts", "requires 22 stores and 8 warehouses")
     expected_stores = {"北京市": 4, "上海市": 4, "浙江省": 3, "四川省": 3, "湖北省": 2,
                        "陕西省": 2, "广东省": 2, "山东省": 2}
-    if Counter(row["地区"] for row in dimensions.get("stores", {}).values()) != expected_stores:
+    if Counter(row["province"] for row in dimensions.get("stores", {}).values()) != expected_stores:
         fail("store_regions", "region distribution differs")
-    if {r["地区"] for r in dimensions.get("warehouses", {}).values()} != set(expected_stores):
+    if {r["province"] for r in dimensions.get("warehouses", {}).values()} != set(expected_stores):
         fail("warehouse_regions", "requires 8 unique regions")
 
     # 以分累计，避免二进制浮点造成误判；阈值为 1 分。

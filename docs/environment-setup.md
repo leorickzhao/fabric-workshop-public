@@ -1,8 +1,8 @@
 # 环境准备与 Azure 资源
 
-每位学员使用自己的账号、订阅和容量，课前逐项准备以下条件。
+使用自己的账号、订阅和容量，运行前逐项准备以下条件。
 
-## 参会先决条件
+## 运行先决条件
 
 ### 账号、许可与权限
 
@@ -16,29 +16,29 @@
 - 为语义模型配置所需的写权限和容量设置，能在 Fabric notebook 使用 `semantic-link-labs`。直接通过 Data Agent 查询模型的 Read 要求与 Ontology 的 Read + Build 要求不同。
 - Azure 资源部署权限，以及在指定 hub 范围管理所需角色分配、审批 private endpoint 的权限或已有获批执行人。
 - producer 身份具备目标 hub 的 Azure Event Hubs Data Sender；Fabric 接收身份具备 Data Receiver。新建 hub 后按下文配置。
-- 两个可切换的查询身份：普通学员账号，以及对明确测试对象没有访问权的低权限账号。不得共用密码或提交 token。
+- 两个可切换的查询身份：普通查询账号，以及对明确测试对象没有访问权的低权限账号。不得共用密码或提交 token。
 
 ### 网络与成本
 
-- producer 所在机器已有到教学 VNet 的获批网络路径和私有 DNS 解析能力；VPN/ExpressRoute/执行机由学生自行准备，本模板不创建它们。
+- producer 所在机器已有到示例 VNet 的获批网络路径和私有 DNS 解析能力；VPN/ExpressRoute/执行机须自行准备，本模板不创建它们。
 - Fabric 到 Event Hubs 的私网路径及 Entra 认证组合已经确认，见[连接门槛](#连接门槛先于部署)。
 - 浏览器、Python、依赖包下载和 Fabric notebook 的网络符合组织要求。
-- 文件上传所依赖的组织服务已可用；若当前上传流程要求 OneDrive，需事先配置好，不在课堂注册或开通。
+- 文件上传所依赖的组织服务已可用；若当前上传流程要求 OneDrive，需事先配置好。
 - 已确认 Fabric 容量、Event Hubs TU、保留、private endpoint、DNS、网关及其他网络费用，知道如何查看和停止相应计费；预算告警不是硬支出上限。
-- 仅操作明确的专用教学资源；共享资源不在覆盖或清理范围。
+- 仅操作明确的专用示例资源；共享资源不在覆盖或清理范围。
 
 ### 本地与数据
 
-- Windows 或 macOS、Python 3.11+，可读写课程目录；用 `python --version` 确认，macOS 也可使用 `python3`。
+- Windows 或 macOS、Python 3.11+，可读写项目目录；用 `python --version` 确认，macOS 也可使用 `python3`。
 - Azure 部分需要 PowerShell 7（`pwsh`）、Azure CLI 2.53+、Bicep CLI 0.22+；用 `pwsh --version`、`az version`、`bicep --version` 核对。
 - 按 [README](../README.md#本地工作目录)进入 `<repo-path>`；以下命令都从仓库根执行。
-- 已取得 `data`、`telemetry`、`scripts`、`notebooks`、`infra`、`ontology`、`docs` 文件；只使用课程合成数据。
+- 已取得 `data`、`telemetry`、`scripts`、`notebooks`、`infra`、`ontology`、`docs` 文件；只使用示例合成数据。
 - 可创建项目虚拟环境并安装 `scripts/requirements.txt`；只检查本地数据时不需要 Azure SDK。
 - 可选外部 MCP：已有获批的 Foundry endpoint/model、Ontology MCP URL、用户委托权限及独立 Python 依赖环境；未准备则跳过，不影响主线。
 
 ## 实验中创建什么
 
-账号、订阅、容量及外部接入条件是自备条件。下列对象是在学生自己的环境里按指南创建的实验对象，不要求课前已全部存在。
+账号、订阅、容量及外部接入条件须自行准备。下列对象可按指南在自己的环境中创建，不要求预先全部存在。
 
 | 对象/资源类型 | 作用与关系 | 创建入口 |
 |---|---|---|
@@ -48,12 +48,12 @@
 | 每个 hub 的 `consumergroups` | `cg-eventstream`，为接收方保留独立消费进度 | Event Hubs 模块 |
 | `Microsoft.Network/virtualNetworks` 与 subnet | 放置 Azure 侧 private endpoint | 网络模块 |
 | `Microsoft.Network/privateEndpoints` | 为 namespace 建立 Azure VNet 内访问入口 | 网络模块，依赖 namespace ID |
-| `privateDnsZones`、`virtualNetworkLinks`、private DNS zone group | 将 namespace 名解析到 PE，关联教学 VNet | 网络模块 |
-| Fabric workspace 与 identity | 承载课程 item；接收身份可用于 Extended Event Hubs 连接 | Fabric Portal |
-| Lakehouse、语义模型、Ontology、两个 Data Agent | 历史数据、指标、业务上下文及对照查询 | [学员指南](../Instructions.md) |
-| Eventhouse/KQL database、表、Eventstream | 接收、存储和查询实时事件 | 学员指南 |
+| `privateDnsZones`、`virtualNetworkLinks`、private DNS zone group | 将 namespace 名解析到 PE，关联示例 VNet | 网络模块 |
+| Fabric workspace 与 identity | 承载示例 item；接收身份可用于 Extended Event Hubs 连接 | Fabric Portal |
+| Lakehouse、语义模型、Ontology、两个 Data Agent | 历史数据、指标、业务上下文及对照查询 | [操作指南](../Instructions.md) |
+| Eventhouse/KQL database、表、Eventstream | 接收、存储和查询实时事件 | 操作指南 |
 
-Bicep 不创建 Fabric 容量、workspace、RBAC、VPN、执行机、Foundry 或 streaming VNet gateway。Fabric SaaS 不部署在学生的 Azure RG/VNet 内。逐文件作用见[脚本索引](script-reference.md)。
+Bicep 不创建 Fabric 容量、workspace、RBAC、VPN、执行机、Foundry 或 streaming VNet gateway。Fabric SaaS 不部署在用户的 Azure RG/VNet 内。逐文件作用见[脚本索引](script-reference.md)。
 
 ## 连接门槛先于部署
 
@@ -61,11 +61,11 @@ Bicep 不创建 Fabric 容量、workspace、RBAC、VPN、执行机、Foundry 或
 
 - [Event Hubs connector](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/add-source-azure-event-hubs)：使用 Extended features、workspace identity 和获批的 streaming VNet data gateway。
 - 组织采用 [Eventstream managed private endpoint](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/set-up-private-endpoint) 时，需确认所选区域与认证方式受支持，由 Workspace Admin 创建请求并在 Azure 端批准。
-- 课程 producer 发送原始 JSON，必须匹配连接器要求的 schema。[Schema set](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/schema-sets/create-manage-event-schemas) 使用 Avro 定义；没有匹配配置时，停止 S07 并联系环境管理员。
+- 示例 producer 发送原始 JSON，必须匹配连接器要求的 schema。[Schema set](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/schema-sets/create-manage-event-schemas) 使用 Avro 定义；没有匹配配置时，停止 S07 并联系环境管理员。
 
 模板只创建 Azure VNet 内的 private endpoint，不创建 Fabric managed private endpoint 或 gateway。连接条件未满足时，先完成历史数据与本体实验，暂不部署实时资源。模板禁用 Shared Access Key 和公网访问，排错时保持这些设置。
 
-若已有获批 streaming VNet gateway 及其接入网络，使用[学员指南 S07](../Instructions.md#s07连接-event-hubs-与-eventstream)的 Extended/workspace identity 路线。若组织选用 managed PE，先按官方支持矩阵确认所用认证组合；仅创建 PE 后不能认定成功。
+若已有获批 streaming VNet gateway 及其接入网络，使用[操作指南 S07](../Instructions.md#s07连接-event-hubs-与-eventstream)的 Extended/workspace identity 路线。若组织选用 managed PE，先按官方支持矩阵确认所用认证组合；仅创建 PE 后不能认定成功。
 
 ## A01：确认自己的 Azure 目标
 
@@ -88,7 +88,7 @@ az account show --query "{subscription:id,tenant:tenantId}" -o table
 
 1. 在编辑器中复制 `infra/main.example.bicepparam` 为 `infra/workshop.local.bicepparam`。该后缀已忽略，不提交真实配置。
 2. 保留 `using './main.bicep'`，将 `location` 改为 `$Location` 的实际值；填入自己的 `namespaceName`，用匿名 `workloadName`。不要将 PowerShell 变量直接写进 bicepparam。
-3. 核对 `throughputUnits`、`partitionCount`、`retentionHours` 和 VNet/subnet 地址，确认不会与已有网络重叠。模板默认值是教学示例，不是容量估算。
+3. 核对 `throughputUnits`、`partitionCount`、`retentionHours` 和 VNet/subnet 地址，确认不会与已有网络重叠。模板默认值是示例，不是容量估算。
 4. 在仓库根执行：
 
 ```powershell
@@ -107,7 +107,7 @@ az group create --subscription $SubscriptionId --name $ResourceGroup --location 
 az deployment group what-if --subscription $SubscriptionId --resource-group $ResourceGroup --template-file infra/main.bicep --parameters infra/workshop.local.bicepparam --mode Incremental
 ```
 
-审阅全部 create/modify/delete。预期只创建上表的教学对象；出现共享对象修改、意外删除、Policy/配额/名称错误时停止。`what-if` 不证明网络连通或权限正确。
+审阅全部 create/modify/delete。预期只创建上表的专用示例对象；出现共享对象修改、意外删除、Policy/配额/名称错误时停止。`what-if` 不证明网络连通或权限正确。
 
 只有确认预览、费用与目标后，才执行：
 
@@ -139,9 +139,9 @@ nslookup "$Namespace.servicebus.windows.net"
 nc -vz "$Namespace.servicebus.windows.net" 5671
 ```
 
-应解析到私有地址且 TCP 成功；失败检查学生自备网络和 DNS，不修改成公网。TCP 成功仍不证明应用授权。
+应解析到私有地址且 TCP 成功；失败检查自备网络和 DNS，不修改成公网。TCP 成功仍不证明应用授权。
 
-角色配置只由具备权限且获批的学生/管理员执行：
+角色配置只由具备权限且获批的用户或管理员执行：
 
 1. 在 namespace → **Event Hubs** 打开冷柜 hub，选择 **Access control (IAM)** → **Add** → **Add role assignment**。
 2. 选择 **Azure Event Hubs Data Sender** → **Next**，成员选择实际 producer 用户/受管身份，核对对象 ID，**Review + assign**。不得给低权限测试账号此角色。
@@ -153,7 +153,7 @@ nc -vz "$Namespace.servicebus.windows.net" 5671
 
 ## 费用、停止与保留
 
-费用包括容量运行时间、Event Hubs TU/保留、PE、DNS 及学生自备接入资源。价格按实际区域与合同查询：[Fabric](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/)、[Event Hubs](https://azure.microsoft.com/en-us/pricing/details/event-hubs/)。
+费用包括容量运行时间、Event Hubs TU/保留、PE、DNS 及自备接入资源。价格按实际区域与合同查询：[Fabric](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/)、[Event Hubs](https://azure.microsoft.com/en-us/pricing/details/event-hubs/)。
 
 producer 轮数有上限，也可 Ctrl+C；停止发送不停止资源计费。Azure Portal → 自己的 RG → **Cost analysis** 查看费用；Fabric 容量由其管理入口查看状态和计费。暂停与删除不同，不保证暂停后零费用。需要清理时，逐项核对专用资源和依赖，由资源所有人按批准范围操作，勿使用宽范围删除脚本。
 
@@ -164,4 +164,3 @@ producer 轮数有上限，也可 Ctrl+C；停止发送不停止资源计费。A
 - [Azure 角色分配](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-portal)
 - [创建和管理 workspace identity](https://learn.microsoft.com/en-us/fabric/security/workspace-identity)
 - [Azure 模板与资源关系](../infra/README.md)
-- [实验记录](workshop-trial-run.md)

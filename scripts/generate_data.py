@@ -83,7 +83,7 @@ for i, (city, region, region_code, lat, lon) in enumerate(CAPITALS, start=1):
         f"WH-MGR-{i:03d}",                          # 员工生成后回填真实经理键
     ])
 write_csv("warehouses",
-    ["warehouse_id", "name", "地区", "address", "city",
+    ["warehouse_id", "name", "province", "address", "city",
      "latitude", "longitude", "size_sqm", "warehouse_type", "manager_employee_id"],
     warehouses)
 
@@ -118,7 +118,7 @@ for city, region, _region_code, lat, lon in CAPITALS:
         store_lookup.append((store_id, region, slat, slon))
         sid_counter += 1
 write_csv("stores",
-    ["store_id", "name", "site_name", "city", "地区", "address", "postcode",
+    ["store_id", "name", "site_name", "city", "province", "address", "postcode",
      "latitude", "longitude", "size_sqm", "opened_date", "manager_employee_id"],
     stores)
 
@@ -491,7 +491,7 @@ for i in range(1, 2001):
     ])
 write_csv("customers",
     ["customer_id","name","email","date_of_birth","gender",
-     "postcode","地区","joined_date","loyalty_tier","preferred_channel"],
+     "postcode","province","joined_date","loyalty_tier","preferred_channel"],
     customers)
 
 print("Sales (this may take a moment)...")
@@ -653,9 +653,9 @@ for row in sales:
     row[5] = random.choice(sales_staff[row[1]])
 for row in picks:
     row[2] = random.choice(pick_staff[row[1]])
-write_csv("stores", ["store_id","name","site_name","city","地区","address","postcode",
+write_csv("stores", ["store_id","name","site_name","city","province","address","postcode",
                     "latitude","longitude","size_sqm","opened_date","manager_employee_id"], stores)
-write_csv("warehouses", ["warehouse_id","name","地区","address","city","latitude","longitude",
+write_csv("warehouses", ["warehouse_id","name","province","address","city","latitude","longitude",
                         "size_sqm","warehouse_type","manager_employee_id"], warehouses)
 write_csv("drivers", ["driver_id","employee_id","name","license_class","license_issued",
                      "home_warehouse_id","shift"], drivers)

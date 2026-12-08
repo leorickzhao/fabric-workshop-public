@@ -25,7 +25,7 @@
 
 静态 CSV 用于固定日期的 KQL 练习；实时遥测使用 producer 发送时的 UTC 窗口。
 图模型/GraphModel 与外部 MCP 消费者为可选虚线分支，不是主线必购。
-Operations Agent/Activator 不由本课程 Ontology rule 自动启动。
+Operations Agent/Activator 不由示例中的 Ontology rule 自动启动。
 
 ## 核心业务关系
 

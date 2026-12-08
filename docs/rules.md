@@ -16,7 +16,7 @@
 | 8 | Fridge telemetry values must be valid | 湿度0–100、事件有日期；温度越界是调查线索，模拟异常保留，不自动丢弃/告警 |
 | 9 | PII must be masked before exposure | 描述隐私目标；必须配置并验证实际源权限/脱敏，标签和语句本身不执行保护 |
 | 10 | Store stock should not be negative | 在库量和补货阈值非负 |
-| 11 | Sales total must reconcile | 含税 total=subtotal+tax_total；本教学税率0，不代表税法 |
+| 11 | Sales total must reconcile | 含税 total=subtotal+tax_total；本示例税率0，不代表税法 |
 | 12 | Sale line quantity must be positive | 销售明细数量大于0 |
 | 13 | Employee cannot report to self | 员工不能是自己的经理；根员工经理键允许空 |
 | 14 | Employee skill certification dates must be ordered | 技能起始日期≤到期日期；模拟标签不代表真实资质 |

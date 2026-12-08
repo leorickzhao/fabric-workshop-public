@@ -1,4 +1,4 @@
-﻿customer_id,name,email,date_of_birth,gender,postcode,地区,joined_date,loyalty_tier,preferred_channel
+﻿customer_id,name,email,date_of_birth,gender,postcode,province,joined_date,loyalty_tier,preferred_channel
 CUS-00001,赵妍,customer1@example.com,1979-01-25,Female,293605,广东省,2024-05-27,Silver,None
 CUS-00002,钱宁,customer2@example.com,1958-07-28,Non-binary,852593,北京市,2025-06-03,Silver,SMS
 CUS-00003,吴明,customer3@example.com,1950-11-11,Male,681579,上海市,2018-04-02,Bronze,None

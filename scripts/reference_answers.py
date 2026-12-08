@@ -21,13 +21,13 @@ def calculate(root: Path = ROOT):
             totals["sale_count"] += 1
             for col in ("subtotal", "tax_total", "total"):
                 totals[col] += money(row[col])
-            region_subtotal[stores[row["store_id"]]["地区"]] += money(row["subtotal"])
+            region_subtotal[stores[row["store_id"]]["province"]] += money(row["subtotal"])
     if not sales:
         raise ValueError("参考问题只支持默认固定窗口；此数据无匹配销售，请同步问题/窗口后再计算。")
     profits = Counter()
     for row in rows(root / "data" / "sale_lines.csv"):
         if row["sale_id"] in sales:
-            profits[stores[sales[row["sale_id"]]["store_id"]]["地区"]] += money(row["profit"])
+            profits[stores[sales[row["sale_id"]]["store_id"]]["province"]] += money(row["profit"])
     waste = Counter()
     for row in rows(root / "data" / "wastage.csv"):
         if "2026-04-01" <= row["date"] <= "2026-05-21" and products[row["product_id"]]["storage_type"] == "frozen":
