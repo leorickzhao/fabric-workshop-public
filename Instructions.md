@@ -58,7 +58,7 @@ python scripts/validate_workshop.py --json
 
 字段缺失、多列或顺序不符、日期/金额转换异常，或行数、已启用的内容核对不匹配时立即停止。导入不是 27 表的整体事务：已成功表不会回滚；行数和内容在写入后核对，失败也不会撤销当前表已提交的覆盖。先记录失败表与已完成表，再修复输入并确认覆盖范围。`CREATE TABLE IF NOT EXISTS` 也不是更新已有 schema 的迁移操作。
 
-默认使用未分区路线；`01_create_schema.ipynb` 是替代方案，不能紧接着在同一 Lakehouse 运行。金额为 `DECIMAL(18,2)`；`sale_time` 是时刻字符串，行程中如 `2026-05-21T09:30+00:00` 的带偏移时间按 UTC timestamp 解析。
+默认使用未分区路线；`01_create_schema.ipynb` 是替代方案，不能紧接着在同一 Lakehouse 运行。金额为 `DECIMAL(18,2)`；`sale_time` 是时刻字符串，行程中如 `2026-05-21T09:30+00:00` 的带偏移时间按 UTC timestamp 解析，秒和 1–9 位小数秒可选，Spark 保留微秒精度。
 
 ## S04：生成并检查 CCRetail 模型
 

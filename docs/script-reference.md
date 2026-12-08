@@ -39,7 +39,7 @@
 
 文件位于 [notebooks](../notebooks)。schema notebook 末尾另含 KQL 建表文本，必须在 Eventhouse 中运行，不是 Spark 代码。
 
-`02_ingest_csvs.ipynb` 使用 `yyyy-MM-dd'T'HH:mmXXX` 解析带偏移的行程时间。`ALLOW_TABLE_REPLACE` 默认是 `False`；仅在确认专用目标后设为 `True`，会覆盖映射的 27 张业务表，无需预先清空，也不修改 `dim_date` 或原始 CSV。
+`02_ingest_csvs.ipynb` 使用 `yyyy-MM-dd'T'HH:mm[:ss[.SSSSSSSSS]]XXX` 解析带偏移的行程时间，秒和 1–9 位小数秒可选；Spark 保留微秒精度。`ALLOW_TABLE_REPLACE` 默认是 `False`；仅在确认专用目标后设为 `True`，会覆盖映射的 27 张业务表，无需预先清空，也不修改 `dim_date` 或原始 CSV。
 
 默认 `VERIFY_FULL_CONTENT=False` 只比较转换后输入和写入表的行数，还需与 S01 的 `counts` 对照；行数相同不能证明内容相同。设为 `True` 会比较全部行（包括重复行），但增加 Spark 负载和容量消耗。行数或内容在写入后核对，核对失败不会回滚当前已提交的覆盖或之前成功写入的表。
 

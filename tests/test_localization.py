@@ -447,7 +447,9 @@ class Notebook02ImportContracts(unittest.TestCase):
         sale_time = ctx.columns["sale_time"]
         duration = ctx.columns["duration"]
         parsed = ctx.functions.to_timestamp.return_value
-        ctx.functions.to_timestamp.assert_called_once_with(departure, "yyyy-MM-dd'T'HH:mmXXX")
+        ctx.functions.to_timestamp.assert_called_once_with(
+            departure, "yyyy-MM-dd'T'HH:mm[:ss[.SSSSSSSSS]]XXX"
+        )
         departure.cast.assert_not_called()
         sale_time.cast.assert_called_once_with(ctx.fields[1].dataType)
         duration.cast.assert_called_once_with(ctx.fields[2].dataType)
